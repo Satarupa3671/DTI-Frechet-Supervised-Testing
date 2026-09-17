@@ -1,0 +1,19 @@
+"scenario","classifier","error","n_train_per_group","n_test_per_group","diagnostic_scope","replicate"
+"mean_risk","mean/variance",0,30,30,"ancillary held-out feature classification; not an inferential test",1
+"mean_risk","residual",0.15,30,30,"ancillary held-out feature classification; not an inferential test",1
+"mean_risk","angle-based",0.4,30,30,"ancillary held-out feature classification; not an inferential test",1
+"mean_risk","mean/variance",0,30,30,"ancillary held-out feature classification; not an inferential test",2
+"mean_risk","residual",0.0166666666666667,30,30,"ancillary held-out feature classification; not an inferential test",2
+"mean_risk","angle-based",0.866666666666667,30,30,"ancillary held-out feature classification; not an inferential test",2
+"radial","mean/variance",0.45,30,30,"ancillary held-out feature classification; not an inferential test",1
+"radial","residual",0.25,30,30,"ancillary held-out feature classification; not an inferential test",1
+"radial","angle-based",0.516666666666667,30,30,"ancillary held-out feature classification; not an inferential test",1
+"radial","mean/variance",0.383333333333333,30,30,"ancillary held-out feature classification; not an inferential test",2
+"radial","residual",0.35,30,30,"ancillary held-out feature classification; not an inferential test",2
+"radial","angle-based",0.483333333333333,30,30,"ancillary held-out feature classification; not an inferential test",2
+"directional","mean/variance",0.383333333333333,30,30,"ancillary held-out feature classification; not an inferential test",1
+"directional","residual",0.5,30,30,"ancillary held-out feature classification; not an inferential test",1
+"directional","angle-based",0.15,30,30,"ancillary held-out feature classification; not an inferential test",1
+"directional","mean/variance",0.433333333333333,30,30,"ancillary held-out feature classification; not an inferential test",2
+"directional","residual",0.583333333333333,30,30,"ancillary held-out feature classification; not an inferential test",2
+"directional","angle-based",0.0833333333333333,30,30,"ancillary held-out feature classification; not an inferential test",2

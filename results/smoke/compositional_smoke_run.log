@@ -1,0 +1,72 @@
+Generating compositional-sphere outputs aligned with the SPD script...
+Effective workers: 1; checkpoints: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpV0o83D/dti-compositional-smoke-aacc630d0049/compositional_sphere_positive_control_smoke_output/checkpoints; nuisance-grid exponent: 0.40
+Precomputing the shared projected Brownian-bridge reference...
+  independent nuisance training: scenario=mean_risk, n_eval=24, N_train=60
+  independent nuisance training: scenario=radial, n_eval=24, N_train=60
+  independent nuisance training: scenario=directional, n_eval=24, N_train=60
+Compositional evidence profiles: 9 independent tasks; workers=1
+Checkpointed stage evidence_profiles: 1/9 tasks complete.
+Checkpointed stage evidence_profiles: 2/9 tasks complete.
+Checkpointed stage evidence_profiles: 3/9 tasks complete.
+Checkpointed stage evidence_profiles: 4/9 tasks complete.
+Checkpointed stage evidence_profiles: 5/9 tasks complete.
+Checkpointed stage evidence_profiles: 6/9 tasks complete.
+Checkpointed stage evidence_profiles: 7/9 tasks complete.
+Checkpointed stage evidence_profiles: 8/9 tasks complete.
+Checkpointed stage evidence_profiles: 9/9 tasks complete.
+Compositional size/power: n_eval_per_group=20, scenario=null, workers=1
+  independent nuisance training: scenario=null, n_eval=20, N_train=60
+Compositional size/power: n_eval_per_group=20, scenario=mean_risk, workers=1
+  independent nuisance training: scenario=mean_risk, n_eval=20, N_train=60
+Compositional size/power: n_eval_per_group=20, scenario=radial, workers=1
+  independent nuisance training: scenario=radial, n_eval=20, N_train=60
+Compositional size/power: n_eval_per_group=20, scenario=directional, workers=1
+  independent nuisance training: scenario=directional, n_eval=20, N_train=60
+Compositional size/power: n_eval_per_group=30, scenario=null, workers=1
+  independent nuisance training: scenario=null, n_eval=30, N_train=60
+Compositional size/power: n_eval_per_group=30, scenario=mean_risk, workers=1
+  independent nuisance training: scenario=mean_risk, n_eval=30, N_train=60
+Compositional size/power: n_eval_per_group=30, scenario=radial, workers=1
+  independent nuisance training: scenario=radial, n_eval=30, N_train=60
+Compositional size/power: n_eval_per_group=30, scenario=directional, workers=1
+  independent nuisance training: scenario=directional, n_eval=30, N_train=60
+Compositional classification study: 9 independent tasks; workers=1
+Checkpointed stage classification: 1/9 tasks complete.
+Checkpointed stage classification: 2/9 tasks complete.
+Checkpointed stage classification: 3/9 tasks complete.
+Checkpointed stage classification: 4/9 tasks complete.
+Checkpointed stage classification: 5/9 tasks complete.
+Checkpointed stage classification: 6/9 tasks complete.
+Checkpointed stage classification: 7/9 tasks complete.
+Checkpointed stage classification: 8/9 tasks complete.
+Checkpointed stage classification: 9/9 tasks complete.
+  independent nuisance training: scenario=null, n_eval=24, N_train=60
+  independent nuisance training: scenario=mean_risk, n_eval=24, N_train=60
+  independent nuisance training: scenario=radial, n_eval=24, N_train=60
+  independent nuisance training: scenario=directional, n_eval=24, N_train=60
+Compositional imbalanced-X study: 20 independent tasks; workers=1
+Checkpointed stage confounding: 1/20 tasks complete.
+Checkpointed stage confounding: 2/20 tasks complete.
+Checkpointed stage confounding: 3/20 tasks complete.
+Checkpointed stage confounding: 4/20 tasks complete.
+Checkpointed stage confounding: 5/20 tasks complete.
+Checkpointed stage confounding: 6/20 tasks complete.
+Checkpointed stage confounding: 7/20 tasks complete.
+Checkpointed stage confounding: 8/20 tasks complete.
+Checkpointed stage confounding: 9/20 tasks complete.
+Checkpointed stage confounding: 10/20 tasks complete.
+Checkpointed stage confounding: 11/20 tasks complete.
+Checkpointed stage confounding: 12/20 tasks complete.
+Checkpointed stage confounding: 13/20 tasks complete.
+Checkpointed stage confounding: 14/20 tasks complete.
+Checkpointed stage confounding: 15/20 tasks complete.
+Checkpointed stage confounding: 16/20 tasks complete.
+Checkpointed stage confounding: 17/20 tasks complete.
+Checkpointed stage confounding: 18/20 tasks complete.
+Checkpointed stage confounding: 19/20 tasks complete.
+Checkpointed stage confounding: 20/20 tasks complete.
+Operating-characteristics LaTeX table written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpV0o83D/dti-compositional-smoke-aacc630d0049/compositional_sphere_positive_control_smoke_output/tables/compositional_operating_characteristics_table.tex
+Classification diagnostic LaTeX table written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpV0o83D/dti-compositional-smoke-aacc630d0049/compositional_sphere_positive_control_smoke_output/tables/compositional_classification_diagnostic_table.tex
+Covariate-confounding LaTeX table written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpV0o83D/dti-compositional-smoke-aacc630d0049/compositional_sphere_positive_control_smoke_output/tables/compositional_covariate_confounding_table.tex
+Done. Figures written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpV0o83D/dti-compositional-smoke-aacc630d0049/compositional_sphere_positive_control_smoke_output/figures
+Tables written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpV0o83D/dti-compositional-smoke-aacc630d0049/compositional_sphere_positive_control_smoke_output/tables

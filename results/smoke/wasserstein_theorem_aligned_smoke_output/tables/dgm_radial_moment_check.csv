@@ -1,0 +1,6 @@
+"law","expected_R2","continuous_R2_cdf","main_inferential_DGM"
+"concentrated",1,TRUE,TRUE
+"moderate",1,TRUE,TRUE
+"radial_group1",1,TRUE,TRUE
+"radial_group2",1,TRUE,TRUE
+"showcase_group2",1,FALSE,FALSE

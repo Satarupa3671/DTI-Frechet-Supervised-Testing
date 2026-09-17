@@ -1,0 +1,65 @@
+"scenario","test","replicate","reject","p_value","n_eval_per_group","n_train_per_group_test2"
+"null","Unadjusted energy",1,1,0.05,30,231
+"null","mean/variance",1,1,0.05,30,231
+"null","residual",1,0,0.11,30,231
+"null","angle-based",1,0,0.18,30,231
+"null","Unadjusted energy",2,1,0.05,30,231
+"null","mean/variance",2,1,0.05,30,231
+"null","residual",2,0,0.126,30,231
+"null","angle-based",2,0,0.12,30,231
+"null","Unadjusted energy",3,1,0.05,30,231
+"null","mean/variance",3,1,0.05,30,231
+"null","residual",3,0,0.06,30,231
+"null","angle-based",3,0,0.21,30,231
+"null","Unadjusted energy",4,1,0.05,30,231
+"null","mean/variance",4,1,0.05,30,231
+"null","residual",4,0,0.344,30,231
+"null","angle-based",4,0,0.2,30,231
+"mean_risk","Unadjusted energy",1,1,0.05,30,231
+"mean_risk","mean/variance",1,1,0.05,30,231
+"mean_risk","residual",1,0,0.994,30,231
+"mean_risk","angle-based",1,1,0.01,30,231
+"mean_risk","Unadjusted energy",2,1,0.05,30,231
+"mean_risk","mean/variance",2,1,0.05,30,231
+"mean_risk","residual",2,0,0.506,30,231
+"mean_risk","angle-based",2,0,0.17,30,231
+"mean_risk","Unadjusted energy",3,1,0.05,30,231
+"mean_risk","mean/variance",3,1,0.05,30,231
+"mean_risk","residual",3,0,0.916,30,231
+"mean_risk","angle-based",3,1,0.01,30,231
+"mean_risk","Unadjusted energy",4,1,0.05,30,231
+"mean_risk","mean/variance",4,1,0.05,30,231
+"mean_risk","residual",4,0,0.174,30,231
+"mean_risk","angle-based",4,1,0.03,30,231
+"radial","Unadjusted energy",1,1,0.05,30,231
+"radial","mean/variance",1,0,0.15,30,231
+"radial","residual",1,1,0.002,30,231
+"radial","angle-based",1,0,0.4,30,231
+"radial","Unadjusted energy",2,1,0.05,30,231
+"radial","mean/variance",2,0,0.1,30,231
+"radial","residual",2,1,0.002,30,231
+"radial","angle-based",2,0,0.19,30,231
+"radial","Unadjusted energy",3,1,0.05,30,231
+"radial","mean/variance",3,0,0.7,30,231
+"radial","residual",3,1,0.002,30,231
+"radial","angle-based",3,0,0.09,30,231
+"radial","Unadjusted energy",4,1,0.05,30,231
+"radial","mean/variance",4,1,0.05,30,231
+"radial","residual",4,1,0.002,30,231
+"radial","angle-based",4,0,0.21,30,231
+"directional","Unadjusted energy",1,1,0.05,30,231
+"directional","mean/variance",1,1,0.05,30,231
+"directional","residual",1,0,0.472,30,231
+"directional","angle-based",1,0,0.09,30,231
+"directional","Unadjusted energy",2,1,0.05,30,231
+"directional","mean/variance",2,1,0.05,30,231
+"directional","residual",2,0,0.348,30,231
+"directional","angle-based",2,1,0.03,30,231
+"directional","Unadjusted energy",3,1,0.05,30,231
+"directional","mean/variance",3,0,0.4,30,231
+"directional","residual",3,0,0.35,30,231
+"directional","angle-based",3,1,0.01,30,231
+"directional","Unadjusted energy",4,1,0.05,30,231
+"directional","mean/variance",4,0,0.65,30,231
+"directional","residual",4,0,0.22,30,231
+"directional","angle-based",4,1,0.01,30,231

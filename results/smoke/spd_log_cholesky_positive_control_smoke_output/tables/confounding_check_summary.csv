@@ -1,0 +1,17 @@
+"scenario","test","n_eval_per_group","n_train_per_group_test2","rejection_probability","mc_se","replicate_count"
+"null","Unadjusted energy",30,231,1,0,4
+"null","mean/variance",30,231,1,0,4
+"null","residual",30,231,0,0,4
+"null","angle-based",30,231,0,0,4
+"mean_risk","Unadjusted energy",30,231,1,0,4
+"mean_risk","mean/variance",30,231,1,0,4
+"mean_risk","residual",30,231,0,0,4
+"mean_risk","angle-based",30,231,0.75,0.21650635094611,4
+"radial","Unadjusted energy",30,231,1,0,4
+"radial","mean/variance",30,231,0.25,0.21650635094611,4
+"radial","residual",30,231,1,0,4
+"radial","angle-based",30,231,0,0,4
+"directional","Unadjusted energy",30,231,1,0,4
+"directional","mean/variance",30,231,0.5,0.25,4
+"directional","residual",30,231,0,0,4
+"directional","angle-based",30,231,0.75,0.21650635094611,4

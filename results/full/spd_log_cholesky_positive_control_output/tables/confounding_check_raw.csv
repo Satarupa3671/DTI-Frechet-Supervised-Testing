@@ -1,0 +1,3201 @@
+"scenario","test","replicate","reject","p_value","n_eval_per_group","n_train_per_group_test2"
+"null","Unadjusted energy",1,1,0.002,300,9192
+"null","mean/variance",1,1,0.00249791840133222,300,9192
+"null","residual",1,0,0.84310784460777,300,9192
+"null","angle-based",1,0,0.49870025994801,300,9192
+"null","Unadjusted energy",2,1,0.002,300,9192
+"null","mean/variance",2,0,0.296419650291424,300,9192
+"null","residual",2,0,0.876106194690266,300,9192
+"null","angle-based",2,0,0.312337532493501,300,9192
+"null","Unadjusted energy",3,1,0.002,300,9192
+"null","mean/variance",3,0,0.310574521232306,300,9192
+"null","residual",3,0,0.790660466976651,300,9192
+"null","angle-based",3,0,0.162167566486703,300,9192
+"null","Unadjusted energy",4,1,0.002,300,9192
+"null","mean/variance",4,0,0.43796835970025,300,9192
+"null","residual",4,0,0.760161991900405,300,9192
+"null","angle-based",4,0,0.293941211757648,300,9192
+"null","Unadjusted energy",5,1,0.002,300,9192
+"null","mean/variance",5,0,0.343047460449625,300,9192
+"null","residual",5,0,0.225138743062847,300,9192
+"null","angle-based",5,0,0.308338332333533,300,9192
+"null","Unadjusted energy",6,1,0.002,300,9192
+"null","mean/variance",6,1,0.0208159866777685,300,9192
+"null","residual",6,0,0.540522973851307,300,9192
+"null","angle-based",6,0,0.481103779244151,300,9192
+"null","Unadjusted energy",7,1,0.002,300,9192
+"null","mean/variance",7,0,0.761865112406328,300,9192
+"null","residual",7,0,0.496725163741813,300,9192
+"null","angle-based",7,0,0.355128974205159,300,9192
+"null","Unadjusted energy",8,1,0.002,300,9192
+"null","mean/variance",8,1,0.048293089092423,300,9192
+"null","residual",8,0,0.395130243487826,300,9192
+"null","angle-based",8,0,0.46630673865227,300,9192
+"null","Unadjusted energy",9,1,0.002,300,9192
+"null","mean/variance",9,0,0.422148209825146,300,9192
+"null","residual",9,0,0.381330933453327,300,9192
+"null","angle-based",9,0,0.638472305538892,300,9192
+"null","Unadjusted energy",10,1,0.002,300,9192
+"null","mean/variance",10,0,0.139883430474604,300,9192
+"null","residual",10,0,0.302234888255587,300,9192
+"null","angle-based",10,0,0.551889622075585,300,9192
+"null","Unadjusted energy",11,1,0.002,300,9192
+"null","mean/variance",11,0,0.655287260616153,300,9192
+"null","residual",11,0,0.263586820658967,300,9192
+"null","angle-based",11,0,0.371525694861028,300,9192
+"null","Unadjusted energy",12,1,0.002,300,9192
+"null","mean/variance",12,0,0.283930058284763,300,9192
+"null","residual",12,0,0.495925203739813,300,9192
+"null","angle-based",12,0,0.328334333133373,300,9192
+"null","Unadjusted energy",13,1,0.002,300,9192
+"null","mean/variance",13,0,0.483763530391341,300,9192
+"null","residual",13,0,0.52282385880706,300,9192
+"null","angle-based",13,0,0.553689262147571,300,9192
+"null","Unadjusted energy",14,1,0.002,300,9192
+"null","mean/variance",14,0,0.110741049125729,300,9192
+"null","residual",14,0,0.786110694465277,300,9192
+"null","angle-based",14,0,0.340331933613277,300,9192
+"null","Unadjusted energy",15,1,0.002,300,9192
+"null","mean/variance",15,0,0.471273938384679,300,9192
+"null","residual",15,0,0.554272286385681,300,9192
+"null","angle-based",15,0,0.358928214357129,300,9192
+"null","Unadjusted energy",16,1,0.002,300,9192
+"null","mean/variance",16,1,0.0241465445462115,300,9192
+"null","residual",16,0,0.0920953952302385,300,9192
+"null","angle-based",16,0,0.318536292741452,300,9192
+"null","Unadjusted energy",17,1,0.002,300,9192
+"null","mean/variance",17,0,0.417152373022481,300,9192
+"null","residual",17,0,0.498575071246438,300,9192
+"null","angle-based",17,0,0.507298540291942,300,9192
+"null","Unadjusted energy",18,1,0.002,300,9192
+"null","mean/variance",18,0,0.105745212323064,300,9192
+"null","residual",18,0,0.720013999300035,300,9192
+"null","angle-based",18,0,0.675664867026595,300,9192
+"null","Unadjusted energy",19,1,0.002,300,9192
+"null","mean/variance",19,0,0.0532889258950874,300,9192
+"null","residual",19,0,0.985450727463627,300,9192
+"null","angle-based",19,0,0.436112777444511,300,9192
+"null","Unadjusted energy",20,1,0.002,300,9192
+"null","mean/variance",20,0,0.19067443796836,300,9192
+"null","residual",20,0,0.796110194490276,300,9192
+"null","angle-based",20,0,0.230753849230154,300,9192
+"null","Unadjusted energy",21,1,0.002,300,9192
+"null","mean/variance",21,0,0.111573688592839,300,9192
+"null","residual",21,0,0.765811709414529,300,9192
+"null","angle-based",21,0,0.25994801039792,300,9192
+"null","Unadjusted energy",22,1,0.002,300,9192
+"null","mean/variance",22,0,0.353871773522065,300,9192
+"null","residual",22,0,0.650717464126794,300,9192
+"null","angle-based",22,0,0.183363327334533,300,9192
+"null","Unadjusted energy",23,1,0.002,300,9192
+"null","mean/variance",23,1,0.0324729392173189,300,9192
+"null","residual",23,0,0.455177241137943,300,9192
+"null","angle-based",23,0,0.412117576484703,300,9192
+"null","Unadjusted energy",24,1,0.002,300,9192
+"null","mean/variance",24,0,0.863447127393838,300,9192
+"null","residual",24,0,0.274586270686466,300,9192
+"null","angle-based",24,0,0.241351729654069,300,9192
+"null","Unadjusted energy",25,1,0.002,300,9192
+"null","mean/variance",25,0,0.0940882597835137,300,9192
+"null","residual",25,0,0.826958652067397,300,9192
+"null","angle-based",25,0,0.50749850029994,300,9192
+"null","Unadjusted energy",26,1,0.002,300,9192
+"null","mean/variance",26,0,0.518734388009992,300,9192
+"null","residual",26,1,0.0469476526173691,300,9192
+"null","angle-based",26,0,0.175964807038592,300,9192
+"null","Unadjusted energy",27,1,0.002,300,9192
+"null","mean/variance",27,0,0.342214820982515,300,9192
+"null","residual",27,0,0.868406579671016,300,9192
+"null","angle-based",27,0,0.156168766246751,300,9192
+"null","Unadjusted energy",28,1,0.002,300,9192
+"null","mean/variance",28,0,0.0840965861781848,300,9192
+"null","residual",28,0,0.254937253137343,300,9192
+"null","angle-based",28,0,0.541491701659668,300,9192
+"null","Unadjusted energy",29,1,0.002,300,9192
+"null","mean/variance",29,0,0.0682764363030808,300,9192
+"null","residual",29,0,0.658817059147043,300,9192
+"null","angle-based",29,0,0.190761847630474,300,9192
+"null","Unadjusted energy",30,1,0.002,300,9192
+"null","mean/variance",30,0,0.186511240632806,300,9192
+"null","residual",30,0,0.338833058347083,300,9192
+"null","angle-based",30,0,0.275344931013797,300,9192
+"null","Unadjusted energy",31,1,0.002,300,9192
+"null","mean/variance",31,1,0.0499583680266445,300,9192
+"null","residual",31,0,0.304584770761462,300,9192
+"null","angle-based",31,0,0.782043591281744,300,9192
+"null","Unadjusted energy",32,1,0.002,300,9192
+"null","mean/variance",32,0,0.144879267277269,300,9192
+"null","residual",32,0,0.739563021848908,300,9192
+"null","angle-based",32,0,0.307738452309538,300,9192
+"null","Unadjusted energy",33,1,0.002,300,9192
+"null","mean/variance",33,0,0.172356369691923,300,9192
+"null","residual",33,0,0.254187290635468,300,9192
+"null","angle-based",33,0,0.267146570685863,300,9192
+"null","Unadjusted energy",34,1,0.002,300,9192
+"null","mean/variance",34,0,0.830141548709409,300,9192
+"null","residual",34,0,0.208139593020349,300,9192
+"null","angle-based",34,0,0.427914417116577,300,9192
+"null","Unadjusted energy",35,1,0.002,300,9192
+"null","mean/variance",35,0,0.332223147377186,300,9192
+"null","residual",35,1,0.0458477076146193,300,9192
+"null","angle-based",35,0,0.131773645270946,300,9192
+"null","Unadjusted energy",36,1,0.002,300,9192
+"null","mean/variance",36,0,0.0766028309741882,300,9192
+"null","residual",36,0,0.890355482225889,300,9192
+"null","angle-based",36,0,0.500899820035993,300,9192
+"null","Unadjusted energy",37,1,0.002,300,9192
+"null","mean/variance",37,0,0.141548709408826,300,9192
+"null","residual",37,0,0.334183290835458,300,9192
+"null","angle-based",37,0,0.291541691661668,300,9192
+"null","Unadjusted energy",38,1,0.002,300,9192
+"null","mean/variance",38,0,0.119067443796836,300,9192
+"null","residual",38,0,0.713364331783411,300,9192
+"null","angle-based",38,0,0.326934613077385,300,9192
+"null","Unadjusted energy",39,1,0.002,300,9192
+"null","mean/variance",39,0,0.119067443796836,300,9192
+"null","residual",39,0,0.204289785510724,300,9192
+"null","angle-based",39,0,0.263347330533893,300,9192
+"null","Unadjusted energy",40,1,0.002,300,9192
+"null","mean/variance",40,0,0.407993338884263,300,9192
+"null","residual",40,0,0.664516774161292,300,9192
+"null","angle-based",40,0,0.148370325934813,300,9192
+"null","Unadjusted energy",41,1,0.002,300,9192
+"null","mean/variance",41,0,0.59533721898418,300,9192
+"null","residual",41,0,0.568621568921554,300,9192
+"null","angle-based",41,0,0.345130973805239,300,9192
+"null","Unadjusted energy",42,1,0.002,300,9192
+"null","mean/variance",42,0,0.473771856786012,300,9192
+"null","residual",42,1,0.0371981400929954,300,9192
+"null","angle-based",42,0,0.332733453309338,300,9192
+"null","Unadjusted energy",43,1,0.002,300,9192
+"null","mean/variance",43,0,0.373022481265612,300,9192
+"null","residual",43,1,0.0283985800709965,300,9192
+"null","angle-based",43,0,0.462307538492302,300,9192
+"null","Unadjusted energy",44,1,0.002,300,9192
+"null","mean/variance",44,1,0.0341382181515404,300,9192
+"null","residual",44,0,0.721713914304285,300,9192
+"null","angle-based",44,0,0.133373325334933,300,9192
+"null","Unadjusted energy",45,1,0.002,300,9192
+"null","mean/variance",45,0,0.926727726894255,300,9192
+"null","residual",45,0,0.832058397080146,300,9192
+"null","angle-based",45,0,0.202159568086383,300,9192
+"null","Unadjusted energy",46,1,0.002,300,9192
+"null","mean/variance",46,0,0.29225645295587,300,9192
+"null","residual",46,0,0.697115144242788,300,9192
+"null","angle-based",46,0,0.51129774045191,300,9192
+"null","Unadjusted energy",47,1,0.002,300,9192
+"null","mean/variance",47,0,0.0807660283097419,300,9192
+"null","residual",47,0,0.387930603469826,300,9192
+"null","angle-based",47,0,0.538292341531694,300,9192
+"null","Unadjusted energy",48,1,0.002,300,9192
+"null","mean/variance",48,0,0.771856786011657,300,9192
+"null","residual",48,0,0.7965601719914,300,9192
+"null","angle-based",48,0,0.167766446710658,300,9192
+"null","Unadjusted energy",49,1,0.002,300,9192
+"null","mean/variance",49,0,0.833472106577852,300,9192
+"null","residual",49,0,0.148092595370231,300,9192
+"null","angle-based",49,0,0.494301139772046,300,9192
+"null","Unadjusted energy",50,1,0.002,300,9192
+"null","mean/variance",50,0,0.389675270607827,300,9192
+"null","residual",50,0,0.19814009299535,300,9192
+"null","angle-based",50,0,0.41871625674865,300,9192
+"null","Unadjusted energy",51,1,0.002,300,9192
+"null","mean/variance",51,0,0.0957535387177352,300,9192
+"null","residual",51,1,0.00689965501724914,300,9192
+"null","angle-based",51,0,0.402119576084783,300,9192
+"null","Unadjusted energy",52,1,0.002,300,9192
+"null","mean/variance",52,0,0.739383846794338,300,9192
+"null","residual",52,0,0.614369281535923,300,9192
+"null","angle-based",52,0,0.575284943011398,300,9192
+"null","Unadjusted energy",53,1,0.002,300,9192
+"null","mean/variance",53,0,0.104912572855953,300,9192
+"null","residual",53,0,0.180490975451227,300,9192
+"null","angle-based",53,0,0.499100179964007,300,9192
+"null","Unadjusted energy",54,1,0.002,300,9192
+"null","mean/variance",54,0,0.10158201498751,300,9192
+"null","residual",54,0,0.253937303134843,300,9192
+"null","angle-based",54,0,0.270545890821836,300,9192
+"null","Unadjusted energy",55,1,0.002,300,9192
+"null","mean/variance",55,0,0.39300582847627,300,9192
+"null","residual",55,0,0.378131093445328,300,9192
+"null","angle-based",55,0,0.210357928414317,300,9192
+"null","Unadjusted energy",56,1,0.002,300,9192
+"null","mean/variance",56,0,0.0815986677768526,300,9192
+"null","residual",56,0,0.818809059547023,300,9192
+"null","angle-based",56,0,0.32753449310138,300,9192
+"null","Unadjusted energy",57,1,0.002,300,9192
+"null","mean/variance",57,1,0.00416319733555371,300,9192
+"null","residual",57,0,0.870556472176391,300,9192
+"null","angle-based",57,0,0.34753049390122,300,9192
+"null","Unadjusted energy",58,1,0.002,300,9192
+"null","mean/variance",58,0,0.243963363863447,300,9192
+"null","residual",58,0,0.728463576821159,300,9192
+"null","angle-based",58,0,0.486502699460108,300,9192
+"null","Unadjusted energy",59,1,0.002,300,9192
+"null","mean/variance",59,0,0.163197335553705,300,9192
+"null","residual",59,0,0.343582820858957,300,9192
+"null","angle-based",59,0,0.332933413317337,300,9192
+"null","Unadjusted energy",60,1,0.002,300,9192
+"null","mean/variance",60,1,0.00832639467110741,300,9192
+"null","residual",60,0,0.75701214939253,300,9192
+"null","angle-based",60,0,0.252749450109978,300,9192
+"null","Unadjusted energy",61,1,0.002,300,9192
+"null","mean/variance",61,0,0.121565362198168,300,9192
+"null","residual",61,0,0.233038348082596,300,9192
+"null","angle-based",61,0,0.559288142371526,300,9192
+"null","Unadjusted energy",62,1,0.002,300,9192
+"null","mean/variance",62,0,0.0632805995004163,300,9192
+"null","residual",62,0,0.507174641267937,300,9192
+"null","angle-based",62,0,0.175364927014597,300,9192
+"null","Unadjusted energy",63,1,0.002,300,9192
+"null","mean/variance",63,0,0.0624479600333056,300,9192
+"null","residual",63,0,0.416129193540323,300,9192
+"null","angle-based",63,0,0.294741051789642,300,9192
+"null","Unadjusted energy",64,1,0.002,300,9192
+"null","mean/variance",64,0,0.490424646128227,300,9192
+"null","residual",64,0,0.932603369831508,300,9192
+"null","angle-based",64,0,0.219556088782244,300,9192
+"null","Unadjusted energy",65,1,0.002,300,9192
+"null","mean/variance",65,1,0.0383014154870941,300,9192
+"null","residual",65,0,0.716714164291785,300,9192
+"null","angle-based",65,0,0.346330733853229,300,9192
+"null","Unadjusted energy",66,1,0.002,300,9192
+"null","mean/variance",66,0,0.117402164862614,300,9192
+"null","residual",66,0,0.284085795710214,300,9192
+"null","angle-based",66,0,0.477704459108178,300,9192
+"null","Unadjusted energy",67,1,0.002,300,9192
+"null","mean/variance",67,0,0.0666111573688593,300,9192
+"null","residual",67,1,0.0408479576021199,300,9192
+"null","angle-based",67,0,0.584483103379324,300,9192
+"null","Unadjusted energy",68,1,0.002,300,9192
+"null","mean/variance",68,0,0.0865945045795171,300,9192
+"null","residual",68,0,0.624418779061047,300,9192
+"null","angle-based",68,0,0.259348130373925,300,9192
+"null","Unadjusted energy",69,1,0.002,300,9192
+"null","mean/variance",69,0,0.474604496253122,300,9192
+"null","residual",69,0,0.315034248287586,300,9192
+"null","angle-based",69,0,0.697260547890422,300,9192
+"null","Unadjusted energy",70,1,0.002,300,9192
+"null","mean/variance",70,0,0.158201498751041,300,9192
+"null","residual",70,0,0.125693715314234,300,9192
+"null","angle-based",70,0,0.322735452909418,300,9192
+"null","Unadjusted energy",71,1,0.002,300,9192
+"null","mean/variance",71,0,0.329725228975853,300,9192
+"null","residual",71,0,0.711164441777911,300,9192
+"null","angle-based",71,0,0.272145570885823,300,9192
+"null","Unadjusted energy",72,1,0.002,300,9192
+"null","mean/variance",72,0,0.150707743547044,300,9192
+"null","residual",72,0,0.387180640967952,300,9192
+"null","angle-based",72,0,0.283343331333733,300,9192
+"null","Unadjusted energy",73,1,0.002,300,9192
+"null","mean/variance",73,0,0.074104912572856,300,9192
+"null","residual",73,0,0.197090145492725,300,9192
+"null","angle-based",73,0,0.320735852829434,300,9192
+"null","Unadjusted energy",74,1,0.002,300,9192
+"null","mean/variance",74,0,0.363030807660283,300,9192
+"null","residual",74,0,0.583920803959802,300,9192
+"null","angle-based",74,0,0.429114177164567,300,9192
+"null","Unadjusted energy",75,1,0.002,300,9192
+"null","mean/variance",75,0,0.0774354704412989,300,9192
+"null","residual",75,0,0.889605519724014,300,9192
+"null","angle-based",75,0,0.320335932813437,300,9192
+"null","Unadjusted energy",76,1,0.002,300,9192
+"null","mean/variance",76,0,0.571190674437968,300,9192
+"null","residual",76,0,0.646617669116544,300,9192
+"null","angle-based",76,0,0.472305538892222,300,9192
+"null","Unadjusted energy",77,1,0.002,300,9192
+"null","mean/variance",77,0,0.139050791007494,300,9192
+"null","residual",77,0,0.984900754962252,300,9192
+"null","angle-based",77,0,0.244751049790042,300,9192
+"null","Unadjusted energy",78,1,0.002,300,9192
+"null","mean/variance",78,0,0.760199833472107,300,9192
+"null","residual",78,0,0.659167041647918,300,9192
+"null","angle-based",78,0,0.55748850229954,300,9192
+"null","Unadjusted energy",79,1,0.002,300,9192
+"null","mean/variance",79,0,0.205661948376353,300,9192
+"null","residual",79,0,0.703114844257787,300,9192
+"null","angle-based",79,0,0.270745850829834,300,9192
+"null","Unadjusted energy",80,1,0.002,300,9192
+"null","mean/variance",80,1,0.048293089092423,300,9192
+"null","residual",80,0,0.0604469776511174,300,9192
+"null","angle-based",80,0,0.515896820635873,300,9192
+"null","Unadjusted energy",81,1,0.002,300,9192
+"null","mean/variance",81,0,0.647793505412157,300,9192
+"null","residual",81,0,0.134693265336733,300,9192
+"null","angle-based",81,0,0.530693861227754,300,9192
+"null","Unadjusted energy",82,1,0.002,300,9192
+"null","mean/variance",82,0,0.390507910074938,300,9192
+"null","residual",82,1,0.031648417579121,300,9192
+"null","angle-based",82,0,0.210157968406319,300,9192
+"null","Unadjusted energy",83,1,0.002,300,9192
+"null","mean/variance",83,0,0.156536219816819,300,9192
+"null","residual",83,0,0.672016399180041,300,9192
+"null","angle-based",83,0,0.368326334733053,300,9192
+"null","Unadjusted energy",84,1,0.002,300,9192
+"null","mean/variance",84,1,0.00249791840133222,300,9192
+"null","residual",84,0,0.448777561121944,300,9192
+"null","angle-based",84,0,0.50869826034793,300,9192
+"null","Unadjusted energy",85,1,0.002,300,9192
+"null","mean/variance",85,0,0.0557868442964196,300,9192
+"null","residual",85,0,0.935103244837758,300,9192
+"null","angle-based",85,0,0.333333333333333,300,9192
+"null","Unadjusted energy",86,1,0.002,300,9192
+"null","mean/variance",86,0,0.11240632805995,300,9192
+"null","residual",86,0,0.261236938153092,300,9192
+"null","angle-based",86,0,0.321535692861428,300,9192
+"null","Unadjusted energy",87,1,0.002,300,9192
+"null","mean/variance",87,0,0.309741881765196,300,9192
+"null","residual",87,0,0.995000249987501,300,9192
+"null","angle-based",87,0,0.360927814437113,300,9192
+"null","Unadjusted energy",88,1,0.002,300,9192
+"null","mean/variance",88,1,0.0358034970857619,300,9192
+"null","residual",88,0,0.411629418529074,300,9192
+"null","angle-based",88,0,0.728854229154169,300,9192
+"null","Unadjusted energy",89,1,0.002,300,9192
+"null","mean/variance",89,0,0.0624479600333056,300,9192
+"null","residual",89,0,0.0575471226438678,300,9192
+"null","angle-based",89,0,0.242751449710058,300,9192
+"null","Unadjusted energy",90,1,0.002,300,9192
+"null","mean/variance",90,0,0.67360532889259,300,9192
+"null","residual",90,0,0.489475526223689,300,9192
+"null","angle-based",90,0,0.454909018196361,300,9192
+"null","Unadjusted energy",91,1,0.002,300,9192
+"null","mean/variance",91,1,0.00999167360532889,300,9192
+"null","residual",91,0,0.209939503024849,300,9192
+"null","angle-based",91,0,0.310337932413517,300,9192
+"null","Unadjusted energy",92,1,0.002,300,9192
+"null","mean/variance",92,1,0.0149875104079933,300,9192
+"null","residual",92,0,0.586370681465927,300,9192
+"null","angle-based",92,0,0.371525694861028,300,9192
+"null","Unadjusted energy",93,1,0.002,300,9192
+"null","mean/variance",93,1,0.0174854288093256,300,9192
+"null","residual",93,0,0.83640817959102,300,9192
+"null","angle-based",93,0,0.202759448110378,300,9192
+"null","Unadjusted energy",94,1,0.002,300,9192
+"null","mean/variance",94,0,0.390507910074938,300,9192
+"null","residual",94,0,0.818759062046898,300,9192
+"null","angle-based",94,0,0.374925014997001,300,9192
+"null","Unadjusted energy",95,1,0.002,300,9192
+"null","mean/variance",95,0,0.0516236469608659,300,9192
+"null","residual",95,0,0.6033198340083,300,9192
+"null","angle-based",95,0,0.37872425514897,300,9192
+"null","Unadjusted energy",96,1,0.002,300,9192
+"null","mean/variance",96,0,0.512073272273106,300,9192
+"null","residual",96,0,0.467176641167942,300,9192
+"null","angle-based",96,0,0.455308938212358,300,9192
+"null","Unadjusted energy",97,1,0.002,300,9192
+"null","mean/variance",97,1,0.00999167360532889,300,9192
+"null","residual",97,0,0.177291135443228,300,9192
+"null","angle-based",97,0,0.468906218756249,300,9192
+"null","Unadjusted energy",98,1,0.002,300,9192
+"null","mean/variance",98,0,0.631973355537052,300,9192
+"null","residual",98,0,0.48127593620319,300,9192
+"null","angle-based",98,0,0.228554289142172,300,9192
+"null","Unadjusted energy",99,1,0.002,300,9192
+"null","mean/variance",99,0,0.330557868442964,300,9192
+"null","residual",99,0,0.763561821908905,300,9192
+"null","angle-based",99,0,0.235352929414117,300,9192
+"null","Unadjusted energy",100,1,0.002,300,9192
+"null","mean/variance",100,0,0.262281432139883,300,9192
+"null","residual",100,0,0.106394680265987,300,9192
+"null","angle-based",100,0,0.254149170165967,300,9192
+"null","Unadjusted energy",101,1,0.002,300,9192
+"null","mean/variance",101,0,0.670274771024147,300,9192
+"null","residual",101,0,0.784960751962402,300,9192
+"null","angle-based",101,0,0.245150969806039,300,9192
+"null","Unadjusted energy",102,1,0.002,300,9192
+"null","mean/variance",102,1,0.025811823480433,300,9192
+"null","residual",102,0,0.499225038748063,300,9192
+"null","angle-based",102,0,0.546690661867626,300,9192
+"null","Unadjusted energy",103,1,0.002,300,9192
+"null","mean/variance",103,1,0.0383014154870941,300,9192
+"null","residual",103,0,0.939103044847758,300,9192
+"null","angle-based",103,0,0.169166166766647,300,9192
+"null","Unadjusted energy",104,1,0.002,300,9192
+"null","mean/variance",104,0,0.360532889258951,300,9192
+"null","residual",104,0,0.853457327133643,300,9192
+"null","angle-based",104,0,0.43131373725255,300,9192
+"null","Unadjusted energy",105,1,0.002,300,9192
+"null","mean/variance",105,0,0.143213988343047,300,9192
+"null","residual",105,0,0.835508224588771,300,9192
+"null","angle-based",105,0,0.252149570085983,300,9192
+"null","Unadjusted energy",106,1,0.002,300,9192
+"null","mean/variance",106,0,0.104079933388843,300,9192
+"null","residual",106,0,0.72026398680066,300,9192
+"null","angle-based",106,0,0.395720855828834,300,9192
+"null","Unadjusted energy",107,1,0.002,300,9192
+"null","mean/variance",107,0,0.241465445462115,300,9192
+"null","residual",107,0,0.775861206939653,300,9192
+"null","angle-based",107,0,0.338932213557289,300,9192
+"null","Unadjusted energy",108,1,0.002,300,9192
+"null","mean/variance",108,1,0.00249791840133222,300,9192
+"null","residual",108,0,0.493875306234688,300,9192
+"null","angle-based",108,0,0.400719856028794,300,9192
+"null","Unadjusted energy",109,1,0.002,300,9192
+"null","mean/variance",109,0,0.686094920899251,300,9192
+"null","residual",109,0,0.887705614719264,300,9192
+"null","angle-based",109,0,0.387922415516897,300,9192
+"null","Unadjusted energy",110,1,0.002,300,9192
+"null","mean/variance",110,0,0.341382181515404,300,9192
+"null","residual",110,0,0.119794010299485,300,9192
+"null","angle-based",110,0,0.223555288942212,300,9192
+"null","Unadjusted energy",111,1,0.002,300,9192
+"null","mean/variance",111,0,0.278101582014988,300,9192
+"null","residual",111,0,0.364431778411079,300,9192
+"null","angle-based",111,0,0.247350529894021,300,9192
+"null","Unadjusted energy",112,1,0.002,300,9192
+"null","mean/variance",112,0,0.103247293921732,300,9192
+"null","residual",112,0,0.578021098945053,300,9192
+"null","angle-based",112,0,0.55748850229954,300,9192
+"null","Unadjusted energy",113,1,0.002,300,9192
+"null","mean/variance",113,0,0.389675270607827,300,9192
+"null","residual",113,0,0.217839108044598,300,9192
+"null","angle-based",113,0,0.244351129774045,300,9192
+"null","Unadjusted energy",114,1,0.002,300,9192
+"null","mean/variance",114,0,0.455453788509575,300,9192
+"null","residual",114,0,0.461476926153692,300,9192
+"null","angle-based",114,0,0.176364727054589,300,9192
+"null","Unadjusted energy",115,1,0.002,300,9192
+"null","mean/variance",115,0,0.570358034970858,300,9192
+"null","residual",115,0,0.244237788110594,300,9192
+"null","angle-based",115,0,0.434313137372525,300,9192
+"null","Unadjusted energy",116,1,0.002,300,9192
+"null","mean/variance",116,0,0.496253122398002,300,9192
+"null","residual",116,0,0.745012749362532,300,9192
+"null","angle-based",116,0,0.497700459908018,300,9192
+"null","Unadjusted energy",117,1,0.002,300,9192
+"null","mean/variance",117,0,0.424646128226478,300,9192
+"null","residual",117,0,0.819909004549773,300,9192
+"null","angle-based",117,0,0.519896020795841,300,9192
+"null","Unadjusted energy",118,1,0.002,300,9192
+"null","mean/variance",118,1,0.0308076602830974,300,9192
+"null","residual",118,0,0.844607769611519,300,9192
+"null","angle-based",118,0,0.240351929614077,300,9192
+"null","Unadjusted energy",119,1,0.002,300,9192
+"null","mean/variance",119,0,0.79766860949209,300,9192
+"null","residual",119,0,0.304384780760962,300,9192
+"null","angle-based",119,0,0.545290941811638,300,9192
+"null","Unadjusted energy",120,1,0.002,300,9192
+"null","mean/variance",120,0,0.142381348875937,300,9192
+"null","residual",120,1,0.0174991250437478,300,9192
+"null","angle-based",120,0,0.426514697060588,300,9192
+"null","Unadjusted energy",121,1,0.002,300,9192
+"null","mean/variance",121,0,0.255620316402997,300,9192
+"null","residual",121,0,0.783910804459777,300,9192
+"null","angle-based",121,0,0.257748450309938,300,9192
+"null","Unadjusted energy",122,1,0.002,300,9192
+"null","mean/variance",122,0,0.801831806827644,300,9192
+"null","residual",122,0,0.306734663266837,300,9192
+"null","angle-based",122,0,0.545290941811638,300,9192
+"null","Unadjusted energy",123,1,0.002,300,9192
+"null","mean/variance",123,0,0.158201498751041,300,9192
+"null","residual",123,0,0.993900304984751,300,9192
+"null","angle-based",123,0,0.545090981803639,300,9192
+"null","Unadjusted energy",124,1,0.002,300,9192
+"null","mean/variance",124,0,0.0924229808492923,300,9192
+"null","residual",124,0,0.148492575371231,300,9192
+"null","angle-based",124,0,0.313137372525495,300,9192
+"null","Unadjusted energy",125,1,0.002,300,9192
+"null","mean/variance",125,1,0.025811823480433,300,9192
+"null","residual",125,0,0.294635268236588,300,9192
+"null","angle-based",125,0,0.245350929814037,300,9192
+"null","Unadjusted energy",126,1,0.002,300,9192
+"null","mean/variance",126,1,0.00915903413821815,300,9192
+"null","residual",126,0,0.287185640717964,300,9192
+"null","angle-based",126,0,0.0901819636072786,300,9192
+"null","Unadjusted energy",127,1,0.002,300,9192
+"null","mean/variance",127,0,0.839300582847627,300,9192
+"null","residual",127,0,0.493275336233188,300,9192
+"null","angle-based",127,0,0.284343131373725,300,9192
+"null","Unadjusted energy",128,1,0.002,300,9192
+"null","mean/variance",128,0,0.361365528726062,300,9192
+"null","residual",128,0,0.447327633618319,300,9192
+"null","angle-based",128,0,0.330933813237353,300,9192
+"null","Unadjusted energy",129,1,0.002,300,9192
+"null","mean/variance",129,0,0.817651956702748,300,9192
+"null","residual",129,0,0.391830408479576,300,9192
+"null","angle-based",129,0,0.459108178364327,300,9192
+"null","Unadjusted energy",130,1,0.002,300,9192
+"null","mean/variance",130,0,0.731890091590341,300,9192
+"null","residual",130,0,0.371431428428579,300,9192
+"null","angle-based",130,0,0.456708658268346,300,9192
+"null","Unadjusted energy",131,1,0.002,300,9192
+"null","mean/variance",131,1,0.000832639467110741,300,9192
+"null","residual",131,0,0.320233988300585,300,9192
+"null","angle-based",131,0,0.567286542691462,300,9192
+"null","Unadjusted energy",132,1,0.002,300,9192
+"null","mean/variance",132,1,0.0491257285595337,300,9192
+"null","residual",132,0,0.141342932853357,300,9192
+"null","angle-based",132,0,0.286342731453709,300,9192
+"null","Unadjusted energy",133,1,0.002,300,9192
+"null","mean/variance",133,0,0.522064945878435,300,9192
+"null","residual",133,0,0.484575771211439,300,9192
+"null","angle-based",133,0,0.517096580683863,300,9192
+"null","Unadjusted energy",134,1,0.002,300,9192
+"null","mean/variance",134,1,0.0399666944213156,300,9192
+"null","residual",134,0,0.071996400179991,300,9192
+"null","angle-based",134,0,0.633673265346931,300,9192
+"null","Unadjusted energy",135,1,0.002,300,9192
+"null","mean/variance",135,0,0.0691090757701915,300,9192
+"null","residual",135,1,0.00954952252387381,300,9192
+"null","angle-based",135,0,0.251349730053989,300,9192
+"null","Unadjusted energy",136,1,0.002,300,9192
+"null","mean/variance",136,0,0.422148209825146,300,9192
+"null","residual",136,0,0.223238838058097,300,9192
+"null","angle-based",136,0,0.465306938612278,300,9192
+"null","Unadjusted energy",137,1,0.002,300,9192
+"null","mean/variance",137,0,0.729392173189009,300,9192
+"null","residual",137,0,0.510474476276186,300,9192
+"null","angle-based",137,0,0.455308938212358,300,9192
+"null","Unadjusted energy",138,1,0.002,300,9192
+"null","mean/variance",138,1,0.00582847626977519,300,9192
+"null","residual",138,0,0.105794710264487,300,9192
+"null","angle-based",138,0,0.723655268946211,300,9192
+"null","Unadjusted energy",139,1,0.002,300,9192
+"null","mean/variance",139,0,0.619483763530391,300,9192
+"null","residual",139,0,0.508474576271186,300,9192
+"null","angle-based",139,0,0.25254949010198,300,9192
+"null","Unadjusted energy",140,1,0.002,300,9192
+"null","mean/variance",140,0,0.504579517069109,300,9192
+"null","residual",140,0,0.0993950302484876,300,9192
+"null","angle-based",140,0,0.343931213757249,300,9192
+"null","Unadjusted energy",141,1,0.002,300,9192
+"null","mean/variance",141,0,0.345545378850958,300,9192
+"null","residual",141,0,0.395580220988951,300,9192
+"null","angle-based",141,0,0.211757648470306,300,9192
+"null","Unadjusted energy",142,1,0.002,300,9192
+"null","mean/variance",142,0,0.149875104079933,300,9192
+"null","residual",142,0,0.118694065296735,300,9192
+"null","angle-based",142,0,0.440511897620476,300,9192
+"null","Unadjusted energy",143,1,0.002,300,9192
+"null","mean/variance",143,1,0.048293089092423,300,9192
+"null","residual",143,0,0.794860256987151,300,9192
+"null","angle-based",143,0,0.684463107378524,300,9192
+"null","Unadjusted energy",144,1,0.002,300,9192
+"null","mean/variance",144,0,0.296419650291424,300,9192
+"null","residual",144,0,0.555172241387931,300,9192
+"null","angle-based",144,0,0.735452909418116,300,9192
+"null","Unadjusted energy",145,1,0.002,300,9192
+"null","mean/variance",145,0,0.425478767693589,300,9192
+"null","residual",145,0,0.585220738963052,300,9192
+"null","angle-based",145,0,0.24375124975005,300,9192
+"null","Unadjusted energy",146,1,0.002,300,9192
+"null","mean/variance",146,1,0.00333055786844296,300,9192
+"null","residual",146,0,0.900254987250637,300,9192
+"null","angle-based",146,0,0.366126774645071,300,9192
+"null","Unadjusted energy",147,1,0.002,300,9192
+"null","mean/variance",147,0,0.102414654454621,300,9192
+"null","residual",147,0,0.0633968301584921,300,9192
+"null","angle-based",147,0,0.341731653669266,300,9192
+"null","Unadjusted energy",148,1,0.002,300,9192
+"null","mean/variance",148,0,0.143213988343047,300,9192
+"null","residual",148,0,0.0695465226738663,300,9192
+"null","angle-based",148,0,0.433313337332533,300,9192
+"null","Unadjusted energy",149,1,0.002,300,9192
+"null","mean/variance",149,0,0.08992506244796,300,9192
+"null","residual",149,0,0.708264586770662,300,9192
+"null","angle-based",149,0,0.260347930413917,300,9192
+"null","Unadjusted energy",150,1,0.002,300,9192
+"null","mean/variance",150,0,0.456286427976686,300,9192
+"null","residual",150,0,0.184740762961852,300,9192
+"null","angle-based",150,0,0.5124975004999,300,9192
+"null","Unadjusted energy",151,1,0.002,300,9192
+"null","mean/variance",151,0,0.154870940882598,300,9192
+"null","residual",151,0,0.72156392180391,300,9192
+"null","angle-based",151,0,0.521695660867826,300,9192
+"null","Unadjusted energy",152,1,0.002,300,9192
+"null","mean/variance",152,1,0.0266444629475437,300,9192
+"null","residual",152,0,0.981900904954752,300,9192
+"null","angle-based",152,0,0.456708658268346,300,9192
+"null","Unadjusted energy",153,1,0.002,300,9192
+"null","mean/variance",153,0,0.713572023313905,300,9192
+"null","residual",153,0,0.594920253987301,300,9192
+"null","angle-based",153,0,0.352329534093181,300,9192
+"null","Unadjusted energy",154,1,0.002,300,9192
+"null","mean/variance",154,0,0.437135720233139,300,9192
+"null","residual",154,0,0.497475126243688,300,9192
+"null","angle-based",154,0,0.484103179364127,300,9192
+"null","Unadjusted energy",155,1,0.002,300,9192
+"null","mean/variance",155,0,0.134054954204829,300,9192
+"null","residual",155,0,0.132893355332233,300,9192
+"null","angle-based",155,0,0.494701059788042,300,9192
+"null","Unadjusted energy",156,1,0.002,300,9192
+"null","mean/variance",156,0,0.289758534554538,300,9192
+"null","residual",156,0,0.819709014549273,300,9192
+"null","angle-based",156,0,0.244151169766047,300,9192
+"null","Unadjusted energy",157,1,0.002,300,9192
+"null","mean/variance",157,1,0.00249791840133222,300,9192
+"null","residual",157,0,0.174041297935103,300,9192
+"null","angle-based",157,0,0.740451909618076,300,9192
+"null","Unadjusted energy",158,1,0.002,300,9192
+"null","mean/variance",158,0,0.093255620316403,300,9192
+"null","residual",158,0,0.969051547422629,300,9192
+"null","angle-based",158,0,0.31873625274945,300,9192
+"null","Unadjusted energy",159,1,0.002,300,9192
+"null","mean/variance",159,0,0.116569525395504,300,9192
+"null","residual",159,0,0.923803809809509,300,9192
+"null","angle-based",159,0,0.286142771445711,300,9192
+"null","Unadjusted energy",160,1,0.002,300,9192
+"null","mean/variance",160,0,0.515403830141549,300,9192
+"null","residual",160,0,0.819759012049397,300,9192
+"null","angle-based",160,0,0.162367526494701,300,9192
+"null","Unadjusted energy",161,1,0.002,300,9192
+"null","mean/variance",161,0,0.436303080766028,300,9192
+"null","residual",161,0,0.893255337233138,300,9192
+"null","angle-based",161,0,0.142371525694861,300,9192
+"null","Unadjusted energy",162,1,0.002,300,9192
+"null","mean/variance",162,1,0.0199833472106578,300,9192
+"null","residual",162,0,0.141892905354732,300,9192
+"null","angle-based",162,0,0.17996400719856,300,9192
+"null","Unadjusted energy",163,1,0.002,300,9192
+"null","mean/variance",163,0,0.0865945045795171,300,9192
+"null","residual",163,0,0.68261586920654,300,9192
+"null","angle-based",163,0,0.0907818436312737,300,9192
+"null","Unadjusted energy",164,1,0.002,300,9192
+"null","mean/variance",164,0,0.328059950041632,300,9192
+"null","residual",164,0,0.737713114344283,300,9192
+"null","angle-based",164,0,0.238552289542092,300,9192
+"null","Unadjusted energy",165,1,0.002,300,9192
+"null","mean/variance",165,0,0.221482098251457,300,9192
+"null","residual",165,0,0.761661916904155,300,9192
+"null","angle-based",165,0,0.294141171765647,300,9192
+"null","Unadjusted energy",166,1,0.002,300,9192
+"null","mean/variance",166,0,0.159034138218152,300,9192
+"null","residual",166,0,0.63976801159942,300,9192
+"null","angle-based",166,0,0.361927614477105,300,9192
+"null","Unadjusted energy",167,1,0.002,300,9192
+"null","mean/variance",167,1,0.00832639467110741,300,9192
+"null","residual",167,0,0.27753612319384,300,9192
+"null","angle-based",167,0,0.413917216556689,300,9192
+"null","Unadjusted energy",168,1,0.002,300,9192
+"null","mean/variance",168,1,0.0466278101582015,300,9192
+"null","residual",168,0,0.346432678366082,300,9192
+"null","angle-based",168,0,0.419316136772645,300,9192
+"null","Unadjusted energy",169,1,0.002,300,9192
+"null","mean/variance",169,0,0.316402997502082,300,9192
+"null","residual",169,0,0.27733613319334,300,9192
+"null","angle-based",169,0,0.558288342331534,300,9192
+"null","Unadjusted energy",170,1,0.002,300,9192
+"null","mean/variance",170,0,0.500416319733555,300,9192
+"null","residual",170,0,0.101044947752612,300,9192
+"null","angle-based",170,0,0.521895620875825,300,9192
+"null","Unadjusted energy",171,1,0.002,300,9192
+"null","mean/variance",171,1,0.0391340549542048,300,9192
+"null","residual",171,0,0.309284535773211,300,9192
+"null","angle-based",171,0,0.189162167566487,300,9192
+"null","Unadjusted energy",172,1,0.002,300,9192
+"null","mean/variance",172,0,0.140716069941715,300,9192
+"null","residual",172,0,0.932253387330633,300,9192
+"null","angle-based",172,0,0.301739652069586,300,9192
+"null","Unadjusted energy",173,1,0.002,300,9192
+"null","mean/variance",173,0,0.0657785179017485,300,9192
+"null","residual",173,0,0.56347182640868,300,9192
+"null","angle-based",173,0,0.168966206758648,300,9192
+"null","Unadjusted energy",174,1,0.002,300,9192
+"null","mean/variance",174,1,0.00249791840133222,300,9192
+"null","residual",174,0,0.533573321333933,300,9192
+"null","angle-based",174,0,0.280543891221756,300,9192
+"null","Unadjusted energy",175,1,0.002,300,9192
+"null","mean/variance",175,0,0.528726061615321,300,9192
+"null","residual",175,0,0.982200889955502,300,9192
+"null","angle-based",175,0,0.637672465506899,300,9192
+"null","Unadjusted energy",176,1,0.002,300,9192
+"null","mean/variance",176,0,0.596169858451291,300,9192
+"null","residual",176,0,0.458227088645568,300,9192
+"null","angle-based",176,0,0.216956608678264,300,9192
+"null","Unadjusted energy",177,1,0.002,300,9192
+"null","mean/variance",177,0,0.0832639467110741,300,9192
+"null","residual",177,0,0.130493475326234,300,9192
+"null","angle-based",177,0,0.201759648070386,300,9192
+"null","Unadjusted energy",178,1,0.002,300,9192
+"null","mean/variance",178,0,0.0732722731057452,300,9192
+"null","residual",178,1,0.0472976351182441,300,9192
+"null","angle-based",178,0,0.208158368326335,300,9192
+"null","Unadjusted energy",179,1,0.002,300,9192
+"null","mean/variance",179,1,0.02248126561199,300,9192
+"null","residual",179,0,0.824458777061147,300,9192
+"null","angle-based",179,0,0.213357328534293,300,9192
+"null","Unadjusted energy",180,1,0.002,300,9192
+"null","mean/variance",180,0,0.0649458784346378,300,9192
+"null","residual",180,0,0.492025398730064,300,9192
+"null","angle-based",180,0,0.473505298940212,300,9192
+"null","Unadjusted energy",181,1,0.002,300,9192
+"null","mean/variance",181,0,0.114904246461282,300,9192
+"null","residual",181,0,0.959602019899005,300,9192
+"null","angle-based",181,0,0.106178764247151,300,9192
+"null","Unadjusted energy",182,1,0.002,300,9192
+"null","mean/variance",182,0,0.249791840133222,300,9192
+"null","residual",182,0,0.714814259287036,300,9192
+"null","angle-based",182,0,0.256948610277944,300,9192
+"null","Unadjusted energy",183,1,0.002,300,9192
+"null","mean/variance",183,0,0.109908409658618,300,9192
+"null","residual",183,1,0.0126493675316234,300,9192
+"null","angle-based",183,0,0.4125174965007,300,9192
+"null","Unadjusted energy",184,1,0.002,300,9192
+"null","mean/variance",184,0,0.822647793505412,300,9192
+"null","residual",184,0,0.936903154842258,300,9192
+"null","angle-based",184,0,0.370925814837033,300,9192
+"null","Unadjusted energy",185,1,0.002,300,9192
+"null","mean/variance",185,0,0.093255620316403,300,9192
+"null","residual",185,0,0.251187440627969,300,9192
+"null","angle-based",185,0,0.340931813637273,300,9192
+"null","Unadjusted energy",186,1,0.002,300,9192
+"null","mean/variance",186,0,0.318900915903414,300,9192
+"null","residual",186,0,0.282185890705465,300,9192
+"null","angle-based",186,0,0.362327534493101,300,9192
+"null","Unadjusted energy",187,1,0.002,300,9192
+"null","mean/variance",187,0,0.0599500416319734,300,9192
+"null","residual",187,0,0.92320383980801,300,9192
+"null","angle-based",187,0,0.252349530093981,300,9192
+"null","Unadjusted energy",188,1,0.002,300,9192
+"null","mean/variance",188,0,0.093255620316403,300,9192
+"null","residual",188,0,0.834058297085146,300,9192
+"null","angle-based",188,0,0.26874625074985,300,9192
+"null","Unadjusted energy",189,1,0.002,300,9192
+"null","mean/variance",189,0,0.143213988343047,300,9192
+"null","residual",189,0,0.310934453277336,300,9192
+"null","angle-based",189,0,0.359728054389122,300,9192
+"null","Unadjusted energy",190,1,0.002,300,9192
+"null","mean/variance",190,1,0.000832639467110741,300,9192
+"null","residual",190,0,0.274336283185841,300,9192
+"null","angle-based",190,0,0.406518696260748,300,9192
+"null","Unadjusted energy",191,1,0.002,300,9192
+"null","mean/variance",191,0,0.720233139050791,300,9192
+"null","residual",191,0,0.630568471576421,300,9192
+"null","angle-based",191,0,0.183963207358528,300,9192
+"null","Unadjusted energy",192,1,0.002,300,9192
+"null","mean/variance",192,0,0.0682764363030808,300,9192
+"null","residual",192,0,0.394780260986951,300,9192
+"null","angle-based",192,0,0.32373525294941,300,9192
+"null","Unadjusted energy",193,1,0.002,300,9192
+"null","mean/variance",193,0,0.0857618651124063,300,9192
+"null","residual",193,0,0.305384730763462,300,9192
+"null","angle-based",193,0,0.423515296940612,300,9192
+"null","Unadjusted energy",194,1,0.002,300,9192
+"null","mean/variance",194,0,0.366361365528726,300,9192
+"null","residual",194,0,0.387330633468327,300,9192
+"null","angle-based",194,0,0.406318736252749,300,9192
+"null","Unadjusted energy",195,1,0.002,300,9192
+"null","mean/variance",195,1,0.0116569525395504,300,9192
+"null","residual",195,0,0.0644967751612419,300,9192
+"null","angle-based",195,0,0.31373725254949,300,9192
+"null","Unadjusted energy",196,1,0.002,300,9192
+"null","mean/variance",196,0,0.852622814321399,300,9192
+"null","residual",196,0,0.809559522023899,300,9192
+"null","angle-based",196,0,0.315936812637473,300,9192
+"null","Unadjusted energy",197,1,0.002,300,9192
+"null","mean/variance",197,0,0.149875104079933,300,9192
+"null","residual",197,0,0.709864506774661,300,9192
+"null","angle-based",197,0,0.73505298940212,300,9192
+"null","Unadjusted energy",198,1,0.002,300,9192
+"null","mean/variance",198,1,0.0174854288093256,300,9192
+"null","residual",198,0,0.744312784360782,300,9192
+"null","angle-based",198,0,0.323935212957409,300,9192
+"null","Unadjusted energy",199,1,0.002,300,9192
+"null","mean/variance",199,0,0.16902581182348,300,9192
+"null","residual",199,0,0.170641467926604,300,9192
+"null","angle-based",199,0,0.351729654069186,300,9192
+"null","Unadjusted energy",200,1,0.002,300,9192
+"null","mean/variance",200,0,0.26977518734388,300,9192
+"null","residual",200,0,0.428078596070196,300,9192
+"null","angle-based",200,0,0.345730853829234,300,9192
+"mean_risk","Unadjusted energy",1,1,0.002,300,9192
+"mean_risk","mean/variance",1,1,0.000832639467110741,300,9192
+"mean_risk","residual",1,0,0.64166791660417,300,9192
+"mean_risk","angle-based",1,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",2,1,0.002,300,9192
+"mean_risk","mean/variance",2,1,0.000832639467110741,300,9192
+"mean_risk","residual",2,0,0.887455627218639,300,9192
+"mean_risk","angle-based",2,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",3,1,0.002,300,9192
+"mean_risk","mean/variance",3,1,0.000832639467110741,300,9192
+"mean_risk","residual",3,0,0.764961751912404,300,9192
+"mean_risk","angle-based",3,1,0.00479904019196161,300,9192
+"mean_risk","Unadjusted energy",4,1,0.002,300,9192
+"mean_risk","mean/variance",4,1,0.000832639467110741,300,9192
+"mean_risk","residual",4,0,0.701014949252537,300,9192
+"mean_risk","angle-based",4,1,0.00759848030393921,300,9192
+"mean_risk","Unadjusted energy",5,1,0.002,300,9192
+"mean_risk","mean/variance",5,1,0.000832639467110741,300,9192
+"mean_risk","residual",5,0,0.899405029748513,300,9192
+"mean_risk","angle-based",5,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",6,1,0.002,300,9192
+"mean_risk","mean/variance",6,1,0.000832639467110741,300,9192
+"mean_risk","residual",6,0,0.43672816359182,300,9192
+"mean_risk","angle-based",6,1,0.0027994401119776,300,9192
+"mean_risk","Unadjusted energy",7,1,0.002,300,9192
+"mean_risk","mean/variance",7,1,0.000832639467110741,300,9192
+"mean_risk","residual",7,0,0.655767211639418,300,9192
+"mean_risk","angle-based",7,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",8,1,0.002,300,9192
+"mean_risk","mean/variance",8,1,0.000832639467110741,300,9192
+"mean_risk","residual",8,0,0.813409329533523,300,9192
+"mean_risk","angle-based",8,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",9,1,0.002,300,9192
+"mean_risk","mean/variance",9,1,0.000832639467110741,300,9192
+"mean_risk","residual",9,0,0.796510174491275,300,9192
+"mean_risk","angle-based",9,1,0.00379924015196961,300,9192
+"mean_risk","Unadjusted energy",10,1,0.002,300,9192
+"mean_risk","mean/variance",10,1,0.000832639467110741,300,9192
+"mean_risk","residual",10,0,0.501574921253937,300,9192
+"mean_risk","angle-based",10,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",11,1,0.002,300,9192
+"mean_risk","mean/variance",11,1,0.000832639467110741,300,9192
+"mean_risk","residual",11,0,0.696215189240538,300,9192
+"mean_risk","angle-based",11,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",12,1,0.002,300,9192
+"mean_risk","mean/variance",12,1,0.000832639467110741,300,9192
+"mean_risk","residual",12,0,0.309134543272836,300,9192
+"mean_risk","angle-based",12,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",13,1,0.002,300,9192
+"mean_risk","mean/variance",13,1,0.000832639467110741,300,9192
+"mean_risk","residual",13,0,0.126793660316984,300,9192
+"mean_risk","angle-based",13,1,0.0027994401119776,300,9192
+"mean_risk","Unadjusted energy",14,1,0.002,300,9192
+"mean_risk","mean/variance",14,1,0.000832639467110741,300,9192
+"mean_risk","residual",14,0,0.751862406879656,300,9192
+"mean_risk","angle-based",14,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",15,1,0.002,300,9192
+"mean_risk","mean/variance",15,1,0.000832639467110741,300,9192
+"mean_risk","residual",15,0,0.194790260486976,300,9192
+"mean_risk","angle-based",15,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",16,1,0.002,300,9192
+"mean_risk","mean/variance",16,1,0.000832639467110741,300,9192
+"mean_risk","residual",16,0,0.190240487975601,300,9192
+"mean_risk","angle-based",16,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",17,1,0.002,300,9192
+"mean_risk","mean/variance",17,1,0.000832639467110741,300,9192
+"mean_risk","residual",17,0,0.776011199440028,300,9192
+"mean_risk","angle-based",17,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",18,1,0.002,300,9192
+"mean_risk","mean/variance",18,1,0.000832639467110741,300,9192
+"mean_risk","residual",18,0,0.715764211789411,300,9192
+"mean_risk","angle-based",18,1,0.00379924015196961,300,9192
+"mean_risk","Unadjusted energy",19,1,0.002,300,9192
+"mean_risk","mean/variance",19,1,0.000832639467110741,300,9192
+"mean_risk","residual",19,0,0.304984750762462,300,9192
+"mean_risk","angle-based",19,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",20,1,0.002,300,9192
+"mean_risk","mean/variance",20,1,0.000832639467110741,300,9192
+"mean_risk","residual",20,0,0.409229538523074,300,9192
+"mean_risk","angle-based",20,1,0.01999600079984,300,9192
+"mean_risk","Unadjusted energy",21,1,0.002,300,9192
+"mean_risk","mean/variance",21,1,0.000832639467110741,300,9192
+"mean_risk","residual",21,0,0.19974001299935,300,9192
+"mean_risk","angle-based",21,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",22,1,0.002,300,9192
+"mean_risk","mean/variance",22,1,0.000832639467110741,300,9192
+"mean_risk","residual",22,0,0.869406529673516,300,9192
+"mean_risk","angle-based",22,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",23,1,0.002,300,9192
+"mean_risk","mean/variance",23,1,0.000832639467110741,300,9192
+"mean_risk","residual",23,0,0.987700614969252,300,9192
+"mean_risk","angle-based",23,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",24,1,0.002,300,9192
+"mean_risk","mean/variance",24,1,0.000832639467110741,300,9192
+"mean_risk","residual",24,0,0.448827558622069,300,9192
+"mean_risk","angle-based",24,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",25,1,0.002,300,9192
+"mean_risk","mean/variance",25,1,0.000832639467110741,300,9192
+"mean_risk","residual",25,0,0.144092795360232,300,9192
+"mean_risk","angle-based",25,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",26,1,0.002,300,9192
+"mean_risk","mean/variance",26,1,0.000832639467110741,300,9192
+"mean_risk","residual",26,0,0.589070546472676,300,9192
+"mean_risk","angle-based",26,1,0.00399920015996801,300,9192
+"mean_risk","Unadjusted energy",27,1,0.002,300,9192
+"mean_risk","mean/variance",27,1,0.000832639467110741,300,9192
+"mean_risk","residual",27,0,0.559522023898805,300,9192
+"mean_risk","angle-based",27,1,0.0295940811837632,300,9192
+"mean_risk","Unadjusted energy",28,1,0.002,300,9192
+"mean_risk","mean/variance",28,1,0.000832639467110741,300,9192
+"mean_risk","residual",28,0,0.668916554172291,300,9192
+"mean_risk","angle-based",28,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",29,1,0.002,300,9192
+"mean_risk","mean/variance",29,1,0.000832639467110741,300,9192
+"mean_risk","residual",29,0,0.891955402229889,300,9192
+"mean_risk","angle-based",29,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",30,1,0.002,300,9192
+"mean_risk","mean/variance",30,1,0.000832639467110741,300,9192
+"mean_risk","residual",30,0,0.290035498225089,300,9192
+"mean_risk","angle-based",30,1,0.000999800039992002,300,9192
+"mean_risk","Unadjusted energy",31,1,0.002,300,9192
+"mean_risk","mean/variance",31,1,0.000832639467110741,300,9192
+"mean_risk","residual",31,0,0.616019199040048,300,9192
+"mean_risk","angle-based",31,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",32,1,0.002,300,9192
+"mean_risk","mean/variance",32,1,0.000832639467110741,300,9192
+"mean_risk","residual",32,0,0.173941302934853,300,9192
+"mean_risk","angle-based",32,0,0.0861827634473105,300,9192
+"mean_risk","Unadjusted energy",33,1,0.002,300,9192
+"mean_risk","mean/variance",33,1,0.000832639467110741,300,9192
+"mean_risk","residual",33,0,0.644417779111044,300,9192
+"mean_risk","angle-based",33,0,0.0645870825834833,300,9192
+"mean_risk","Unadjusted energy",34,1,0.002,300,9192
+"mean_risk","mean/variance",34,1,0.000832639467110741,300,9192
+"mean_risk","residual",34,0,0.489875506224689,300,9192
+"mean_risk","angle-based",34,1,0.001999600079984,300,9192
+"mean_risk","Unadjusted energy",35,1,0.002,300,9192
+"mean_risk","mean/variance",35,1,0.000832639467110741,300,9192
+"mean_risk","residual",35,1,0.0139993000349983,300,9192
+"mean_risk","angle-based",35,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",36,1,0.002,300,9192
+"mean_risk","mean/variance",36,1,0.000832639467110741,300,9192
+"mean_risk","residual",36,0,0.926003699815009,300,9192
+"mean_risk","angle-based",36,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",37,1,0.002,300,9192
+"mean_risk","mean/variance",37,1,0.000832639467110741,300,9192
+"mean_risk","residual",37,0,0.741962901854907,300,9192
+"mean_risk","angle-based",37,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",38,1,0.002,300,9192
+"mean_risk","mean/variance",38,1,0.000832639467110741,300,9192
+"mean_risk","residual",38,0,0.458677066146693,300,9192
+"mean_risk","angle-based",38,1,0.001999600079984,300,9192
+"mean_risk","Unadjusted energy",39,1,0.002,300,9192
+"mean_risk","mean/variance",39,1,0.000832639467110741,300,9192
+"mean_risk","residual",39,0,0.687565621718914,300,9192
+"mean_risk","angle-based",39,1,0.002999400119976,300,9192
+"mean_risk","Unadjusted energy",40,1,0.002,300,9192
+"mean_risk","mean/variance",40,1,0.000832639467110741,300,9192
+"mean_risk","residual",40,1,0.00114994250287486,300,9192
+"mean_risk","angle-based",40,1,0.0023995200959808,300,9192
+"mean_risk","Unadjusted energy",41,1,0.002,300,9192
+"mean_risk","mean/variance",41,1,0.000832639467110741,300,9192
+"mean_risk","residual",41,0,0.64246787660617,300,9192
+"mean_risk","angle-based",41,1,0.0027994401119776,300,9192
+"mean_risk","Unadjusted energy",42,1,0.002,300,9192
+"mean_risk","mean/variance",42,1,0.000832639467110741,300,9192
+"mean_risk","residual",42,0,0.995150242487876,300,9192
+"mean_risk","angle-based",42,1,0.0165966806638672,300,9192
+"mean_risk","Unadjusted energy",43,1,0.002,300,9192
+"mean_risk","mean/variance",43,1,0.000832639467110741,300,9192
+"mean_risk","residual",43,0,0.546672666366682,300,9192
+"mean_risk","angle-based",43,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",44,1,0.002,300,9192
+"mean_risk","mean/variance",44,1,0.000832639467110741,300,9192
+"mean_risk","residual",44,0,0.458277086145693,300,9192
+"mean_risk","angle-based",44,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",45,1,0.002,300,9192
+"mean_risk","mean/variance",45,1,0.000832639467110741,300,9192
+"mean_risk","residual",45,0,0.885855707214639,300,9192
+"mean_risk","angle-based",45,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",46,1,0.002,300,9192
+"mean_risk","mean/variance",46,1,0.000832639467110741,300,9192
+"mean_risk","residual",46,0,0.5993200339983,300,9192
+"mean_risk","angle-based",46,1,0.0013997200559888,300,9192
+"mean_risk","Unadjusted energy",47,1,0.002,300,9192
+"mean_risk","mean/variance",47,1,0.000832639467110741,300,9192
+"mean_risk","residual",47,0,0.941652917354132,300,9192
+"mean_risk","angle-based",47,1,0.00499900019996001,300,9192
+"mean_risk","Unadjusted energy",48,1,0.002,300,9192
+"mean_risk","mean/variance",48,1,0.000832639467110741,300,9192
+"mean_risk","residual",48,0,0.87855607219639,300,9192
+"mean_risk","angle-based",48,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",49,1,0.002,300,9192
+"mean_risk","mean/variance",49,1,0.000832639467110741,300,9192
+"mean_risk","residual",49,0,0.964601769911504,300,9192
+"mean_risk","angle-based",49,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",50,1,0.002,300,9192
+"mean_risk","mean/variance",50,1,0.000832639467110741,300,9192
+"mean_risk","residual",50,0,0.12204389780511,300,9192
+"mean_risk","angle-based",50,0,0.0503899220155969,300,9192
+"mean_risk","Unadjusted energy",51,1,0.002,300,9192
+"mean_risk","mean/variance",51,1,0.000832639467110741,300,9192
+"mean_risk","residual",51,0,0.175741212939353,300,9192
+"mean_risk","angle-based",51,1,0.0101979604079184,300,9192
+"mean_risk","Unadjusted energy",52,1,0.002,300,9192
+"mean_risk","mean/variance",52,1,0.000832639467110741,300,9192
+"mean_risk","residual",52,0,0.24168791560422,300,9192
+"mean_risk","angle-based",52,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",53,1,0.002,300,9192
+"mean_risk","mean/variance",53,1,0.000832639467110741,300,9192
+"mean_risk","residual",53,1,0.0221988900554972,300,9192
+"mean_risk","angle-based",53,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",54,1,0.002,300,9192
+"mean_risk","mean/variance",54,1,0.000832639467110741,300,9192
+"mean_risk","residual",54,0,0.1986400679966,300,9192
+"mean_risk","angle-based",54,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",55,1,0.002,300,9192
+"mean_risk","mean/variance",55,1,0.000832639467110741,300,9192
+"mean_risk","residual",55,0,0.833108344582771,300,9192
+"mean_risk","angle-based",55,1,0.0023995200959808,300,9192
+"mean_risk","Unadjusted energy",56,1,0.002,300,9192
+"mean_risk","mean/variance",56,1,0.000832639467110741,300,9192
+"mean_risk","residual",56,0,0.0600469976501175,300,9192
+"mean_risk","angle-based",56,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",57,1,0.002,300,9192
+"mean_risk","mean/variance",57,1,0.000832639467110741,300,9192
+"mean_risk","residual",57,0,0.965301734913254,300,9192
+"mean_risk","angle-based",57,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",58,1,0.002,300,9192
+"mean_risk","mean/variance",58,1,0.000832639467110741,300,9192
+"mean_risk","residual",58,0,0.894605269736513,300,9192
+"mean_risk","angle-based",58,1,0.0015996800639872,300,9192
+"mean_risk","Unadjusted energy",59,1,0.002,300,9192
+"mean_risk","mean/variance",59,1,0.000832639467110741,300,9192
+"mean_risk","residual",59,0,0.88435578221089,300,9192
+"mean_risk","angle-based",59,1,0.002999400119976,300,9192
+"mean_risk","Unadjusted energy",60,1,0.002,300,9192
+"mean_risk","mean/variance",60,1,0.000832639467110741,300,9192
+"mean_risk","residual",60,0,0.693815309234538,300,9192
+"mean_risk","angle-based",60,1,0.0031993601279744,300,9192
+"mean_risk","Unadjusted energy",61,1,0.002,300,9192
+"mean_risk","mean/variance",61,1,0.000832639467110741,300,9192
+"mean_risk","residual",61,0,0.917454127293635,300,9192
+"mean_risk","angle-based",61,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",62,1,0.002,300,9192
+"mean_risk","mean/variance",62,1,0.000832639467110741,300,9192
+"mean_risk","residual",62,0,0.311834408279586,300,9192
+"mean_risk","angle-based",62,1,0.00379924015196961,300,9192
+"mean_risk","Unadjusted energy",63,1,0.002,300,9192
+"mean_risk","mean/variance",63,1,0.000832639467110741,300,9192
+"mean_risk","residual",63,0,0.28063596820159,300,9192
+"mean_risk","angle-based",63,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",64,1,0.002,300,9192
+"mean_risk","mean/variance",64,1,0.000832639467110741,300,9192
+"mean_risk","residual",64,0,0.529423528823559,300,9192
+"mean_risk","angle-based",64,1,0.0021995600879824,300,9192
+"mean_risk","Unadjusted energy",65,1,0.002,300,9192
+"mean_risk","mean/variance",65,1,0.000832639467110741,300,9192
+"mean_risk","residual",65,1,0.00844957752112394,300,9192
+"mean_risk","angle-based",65,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",66,1,0.002,300,9192
+"mean_risk","mean/variance",66,1,0.000832639467110741,300,9192
+"mean_risk","residual",66,0,0.450877456127194,300,9192
+"mean_risk","angle-based",66,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",67,1,0.002,300,9192
+"mean_risk","mean/variance",67,1,0.000832639467110741,300,9192
+"mean_risk","residual",67,0,0.416879156042198,300,9192
+"mean_risk","angle-based",67,1,0.0015996800639872,300,9192
+"mean_risk","Unadjusted energy",68,1,0.002,300,9192
+"mean_risk","mean/variance",68,1,0.000832639467110741,300,9192
+"mean_risk","residual",68,0,0.110644467776611,300,9192
+"mean_risk","angle-based",68,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",69,1,0.002,300,9192
+"mean_risk","mean/variance",69,1,0.000832639467110741,300,9192
+"mean_risk","residual",69,0,0.573321333933303,300,9192
+"mean_risk","angle-based",69,1,0.000999800039992002,300,9192
+"mean_risk","Unadjusted energy",70,1,0.002,300,9192
+"mean_risk","mean/variance",70,1,0.000832639467110741,300,9192
+"mean_risk","residual",70,0,0.473626318684066,300,9192
+"mean_risk","angle-based",70,0,0.0823835232953409,300,9192
+"mean_risk","Unadjusted energy",71,1,0.002,300,9192
+"mean_risk","mean/variance",71,1,0.000832639467110741,300,9192
+"mean_risk","residual",71,0,0.274336283185841,300,9192
+"mean_risk","angle-based",71,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",72,1,0.002,300,9192
+"mean_risk","mean/variance",72,1,0.000832639467110741,300,9192
+"mean_risk","residual",72,0,0.56177191140443,300,9192
+"mean_risk","angle-based",72,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",73,1,0.002,300,9192
+"mean_risk","mean/variance",73,1,0.000832639467110741,300,9192
+"mean_risk","residual",73,0,0.548072596370181,300,9192
+"mean_risk","angle-based",73,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",74,1,0.002,300,9192
+"mean_risk","mean/variance",74,1,0.000832639467110741,300,9192
+"mean_risk","residual",74,0,0.377681115944203,300,9192
+"mean_risk","angle-based",74,0,0.0523895220955809,300,9192
+"mean_risk","Unadjusted energy",75,1,0.002,300,9192
+"mean_risk","mean/variance",75,1,0.000832639467110741,300,9192
+"mean_risk","residual",75,0,0.467276636168192,300,9192
+"mean_risk","angle-based",75,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",76,1,0.002,300,9192
+"mean_risk","mean/variance",76,1,0.000832639467110741,300,9192
+"mean_risk","residual",76,0,0.584220788960552,300,9192
+"mean_risk","angle-based",76,1,0.00759848030393921,300,9192
+"mean_risk","Unadjusted energy",77,1,0.002,300,9192
+"mean_risk","mean/variance",77,1,0.000832639467110741,300,9192
+"mean_risk","residual",77,0,0.208839558022099,300,9192
+"mean_risk","angle-based",77,0,0.0745850829834033,300,9192
+"mean_risk","Unadjusted energy",78,1,0.002,300,9192
+"mean_risk","mean/variance",78,1,0.000832639467110741,300,9192
+"mean_risk","residual",78,0,0.863606819659017,300,9192
+"mean_risk","angle-based",78,1,0.002999400119976,300,9192
+"mean_risk","Unadjusted energy",79,1,0.002,300,9192
+"mean_risk","mean/variance",79,1,0.000832639467110741,300,9192
+"mean_risk","residual",79,0,0.0503474826258687,300,9192
+"mean_risk","angle-based",79,1,0.0135972805438912,300,9192
+"mean_risk","Unadjusted energy",80,1,0.002,300,9192
+"mean_risk","mean/variance",80,1,0.000832639467110741,300,9192
+"mean_risk","residual",80,0,0.819609019549023,300,9192
+"mean_risk","angle-based",80,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",81,1,0.002,300,9192
+"mean_risk","mean/variance",81,1,0.000832639467110741,300,9192
+"mean_risk","residual",81,0,0.340382980850957,300,9192
+"mean_risk","angle-based",81,1,0.00379924015196961,300,9192
+"mean_risk","Unadjusted energy",82,1,0.002,300,9192
+"mean_risk","mean/variance",82,1,0.000832639467110741,300,9192
+"mean_risk","residual",82,0,0.872756362181891,300,9192
+"mean_risk","angle-based",82,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",83,1,0.002,300,9192
+"mean_risk","mean/variance",83,1,0.000832639467110741,300,9192
+"mean_risk","residual",83,0,0.765011749412529,300,9192
+"mean_risk","angle-based",83,1,0.0011997600479904,300,9192
+"mean_risk","Unadjusted energy",84,1,0.002,300,9192
+"mean_risk","mean/variance",84,1,0.000832639467110741,300,9192
+"mean_risk","residual",84,0,0.367231638418079,300,9192
+"mean_risk","angle-based",84,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",85,1,0.002,300,9192
+"mean_risk","mean/variance",85,1,0.000832639467110741,300,9192
+"mean_risk","residual",85,0,0.884405779711014,300,9192
+"mean_risk","angle-based",85,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",86,1,0.002,300,9192
+"mean_risk","mean/variance",86,1,0.000832639467110741,300,9192
+"mean_risk","residual",86,0,0.192740362981851,300,9192
+"mean_risk","angle-based",86,1,0.0017996400719856,300,9192
+"mean_risk","Unadjusted energy",87,1,0.002,300,9192
+"mean_risk","mean/variance",87,1,0.000832639467110741,300,9192
+"mean_risk","residual",87,0,0.326633668316584,300,9192
+"mean_risk","angle-based",87,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",88,1,0.002,300,9192
+"mean_risk","mean/variance",88,1,0.000832639467110741,300,9192
+"mean_risk","residual",88,0,0.327583620818959,300,9192
+"mean_risk","angle-based",88,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",89,1,0.002,300,9192
+"mean_risk","mean/variance",89,1,0.000832639467110741,300,9192
+"mean_risk","residual",89,0,0.891005449727514,300,9192
+"mean_risk","angle-based",89,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",90,1,0.002,300,9192
+"mean_risk","mean/variance",90,1,0.000832639467110741,300,9192
+"mean_risk","residual",90,0,0.910454477276136,300,9192
+"mean_risk","angle-based",90,1,0.00719856028794241,300,9192
+"mean_risk","Unadjusted energy",91,1,0.002,300,9192
+"mean_risk","mean/variance",91,1,0.000832639467110741,300,9192
+"mean_risk","residual",91,0,0.832008399580021,300,9192
+"mean_risk","angle-based",91,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",92,1,0.002,300,9192
+"mean_risk","mean/variance",92,1,0.000832639467110741,300,9192
+"mean_risk","residual",92,0,0.100194990250487,300,9192
+"mean_risk","angle-based",92,1,0.0011997600479904,300,9192
+"mean_risk","Unadjusted energy",93,1,0.002,300,9192
+"mean_risk","mean/variance",93,1,0.000832639467110741,300,9192
+"mean_risk","residual",93,0,0.994950252487376,300,9192
+"mean_risk","angle-based",93,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",94,1,0.002,300,9192
+"mean_risk","mean/variance",94,1,0.000832639467110741,300,9192
+"mean_risk","residual",94,0,0.541122943852807,300,9192
+"mean_risk","angle-based",94,1,0.0013997200559888,300,9192
+"mean_risk","Unadjusted energy",95,1,0.002,300,9192
+"mean_risk","mean/variance",95,1,0.000832639467110741,300,9192
+"mean_risk","residual",95,0,0.2006399680016,300,9192
+"mean_risk","angle-based",95,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",96,1,0.002,300,9192
+"mean_risk","mean/variance",96,1,0.000832639467110741,300,9192
+"mean_risk","residual",96,0,0.851307434628269,300,9192
+"mean_risk","angle-based",96,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",97,1,0.002,300,9192
+"mean_risk","mean/variance",97,1,0.000832639467110741,300,9192
+"mean_risk","residual",97,0,0.476726163691815,300,9192
+"mean_risk","angle-based",97,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",98,1,0.002,300,9192
+"mean_risk","mean/variance",98,1,0.000832639467110741,300,9192
+"mean_risk","residual",98,0,0.813209339533023,300,9192
+"mean_risk","angle-based",98,1,0.0015996800639872,300,9192
+"mean_risk","Unadjusted energy",99,1,0.002,300,9192
+"mean_risk","mean/variance",99,1,0.000832639467110741,300,9192
+"mean_risk","residual",99,0,0.148392580370981,300,9192
+"mean_risk","angle-based",99,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",100,1,0.002,300,9192
+"mean_risk","mean/variance",100,1,0.000832639467110741,300,9192
+"mean_risk","residual",100,0,0.502374881255937,300,9192
+"mean_risk","angle-based",100,1,0.0117976404719056,300,9192
+"mean_risk","Unadjusted energy",101,1,0.002,300,9192
+"mean_risk","mean/variance",101,1,0.000832639467110741,300,9192
+"mean_risk","residual",101,0,0.777011149442528,300,9192
+"mean_risk","angle-based",101,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",102,1,0.002,300,9192
+"mean_risk","mean/variance",102,1,0.000832639467110741,300,9192
+"mean_risk","residual",102,0,0.454027298635068,300,9192
+"mean_risk","angle-based",102,1,0.012997400519896,300,9192
+"mean_risk","Unadjusted energy",103,1,0.002,300,9192
+"mean_risk","mean/variance",103,1,0.000832639467110741,300,9192
+"mean_risk","residual",103,0,0.255687215639218,300,9192
+"mean_risk","angle-based",103,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",104,1,0.002,300,9192
+"mean_risk","mean/variance",104,1,0.000832639467110741,300,9192
+"mean_risk","residual",104,0,0.302284885755712,300,9192
+"mean_risk","angle-based",104,1,0.0203959208158368,300,9192
+"mean_risk","Unadjusted energy",105,1,0.002,300,9192
+"mean_risk","mean/variance",105,1,0.000832639467110741,300,9192
+"mean_risk","residual",105,0,0.149642517874106,300,9192
+"mean_risk","angle-based",105,1,0.002999400119976,300,9192
+"mean_risk","Unadjusted energy",106,1,0.002,300,9192
+"mean_risk","mean/variance",106,1,0.000832639467110741,300,9192
+"mean_risk","residual",106,0,0.713414329283536,300,9192
+"mean_risk","angle-based",106,1,0.0105978804239152,300,9192
+"mean_risk","Unadjusted energy",107,1,0.002,300,9192
+"mean_risk","mean/variance",107,1,0.000832639467110741,300,9192
+"mean_risk","residual",107,0,0.495175241237938,300,9192
+"mean_risk","angle-based",107,1,0.0011997600479904,300,9192
+"mean_risk","Unadjusted energy",108,1,0.002,300,9192
+"mean_risk","mean/variance",108,1,0.000832639467110741,300,9192
+"mean_risk","residual",108,0,0.76321183940803,300,9192
+"mean_risk","angle-based",108,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",109,1,0.002,300,9192
+"mean_risk","mean/variance",109,1,0.000832639467110741,300,9192
+"mean_risk","residual",109,0,0.982350882455877,300,9192
+"mean_risk","angle-based",109,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",110,1,0.002,300,9192
+"mean_risk","mean/variance",110,1,0.000832639467110741,300,9192
+"mean_risk","residual",110,0,0.560521973901305,300,9192
+"mean_risk","angle-based",110,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",111,1,0.002,300,9192
+"mean_risk","mean/variance",111,1,0.000832639467110741,300,9192
+"mean_risk","residual",111,0,0.267336633168342,300,9192
+"mean_risk","angle-based",111,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",112,1,0.002,300,9192
+"mean_risk","mean/variance",112,1,0.000832639467110741,300,9192
+"mean_risk","residual",112,0,0.426978651067447,300,9192
+"mean_risk","angle-based",112,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",113,1,0.002,300,9192
+"mean_risk","mean/variance",113,1,0.000832639467110741,300,9192
+"mean_risk","residual",113,1,0.00299985000749963,300,9192
+"mean_risk","angle-based",113,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",114,1,0.002,300,9192
+"mean_risk","mean/variance",114,1,0.000832639467110741,300,9192
+"mean_risk","residual",114,0,0.785460726963652,300,9192
+"mean_risk","angle-based",114,1,0.00599880023995201,300,9192
+"mean_risk","Unadjusted energy",115,1,0.002,300,9192
+"mean_risk","mean/variance",115,1,0.000832639467110741,300,9192
+"mean_risk","residual",115,0,0.235738213089346,300,9192
+"mean_risk","angle-based",115,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",116,1,0.002,300,9192
+"mean_risk","mean/variance",116,1,0.000832639467110741,300,9192
+"mean_risk","residual",116,0,0.405129743512824,300,9192
+"mean_risk","angle-based",116,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",117,1,0.002,300,9192
+"mean_risk","mean/variance",117,1,0.000832639467110741,300,9192
+"mean_risk","residual",117,1,0.000999950002499875,300,9192
+"mean_risk","angle-based",117,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",118,1,0.002,300,9192
+"mean_risk","mean/variance",118,1,0.000832639467110741,300,9192
+"mean_risk","residual",118,0,0.0993450327483626,300,9192
+"mean_risk","angle-based",118,1,0.0023995200959808,300,9192
+"mean_risk","Unadjusted energy",119,1,0.002,300,9192
+"mean_risk","mean/variance",119,1,0.000832639467110741,300,9192
+"mean_risk","residual",119,0,0.979701014949253,300,9192
+"mean_risk","angle-based",119,1,0.0011997600479904,300,9192
+"mean_risk","Unadjusted energy",120,1,0.002,300,9192
+"mean_risk","mean/variance",120,1,0.000832639467110741,300,9192
+"mean_risk","residual",120,0,0.88085595720214,300,9192
+"mean_risk","angle-based",120,1,0.002999400119976,300,9192
+"mean_risk","Unadjusted energy",121,1,0.002,300,9192
+"mean_risk","mean/variance",121,1,0.000832639467110741,300,9192
+"mean_risk","residual",121,0,0.620268986550672,300,9192
+"mean_risk","angle-based",121,1,0.0013997200559888,300,9192
+"mean_risk","Unadjusted energy",122,1,0.002,300,9192
+"mean_risk","mean/variance",122,1,0.000832639467110741,300,9192
+"mean_risk","residual",122,0,0.177691115444228,300,9192
+"mean_risk","angle-based",122,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",123,1,0.002,300,9192
+"mean_risk","mean/variance",123,1,0.000832639467110741,300,9192
+"mean_risk","residual",123,1,0.0249487525623719,300,9192
+"mean_risk","angle-based",123,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",124,1,0.002,300,9192
+"mean_risk","mean/variance",124,1,0.000832639467110741,300,9192
+"mean_risk","residual",124,0,0.35873206339683,300,9192
+"mean_risk","angle-based",124,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",125,1,0.002,300,9192
+"mean_risk","mean/variance",125,1,0.000832639467110741,300,9192
+"mean_risk","residual",125,0,0.879506024698765,300,9192
+"mean_risk","angle-based",125,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",126,1,0.002,300,9192
+"mean_risk","mean/variance",126,1,0.000832639467110741,300,9192
+"mean_risk","residual",126,0,0.770011499425029,300,9192
+"mean_risk","angle-based",126,1,0.0023995200959808,300,9192
+"mean_risk","Unadjusted energy",127,1,0.002,300,9192
+"mean_risk","mean/variance",127,1,0.000832639467110741,300,9192
+"mean_risk","residual",127,0,0.08009599520024,300,9192
+"mean_risk","angle-based",127,1,0.0011997600479904,300,9192
+"mean_risk","Unadjusted energy",128,1,0.002,300,9192
+"mean_risk","mean/variance",128,1,0.000832639467110741,300,9192
+"mean_risk","residual",128,0,0.342482875856207,300,9192
+"mean_risk","angle-based",128,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",129,1,0.002,300,9192
+"mean_risk","mean/variance",129,1,0.000832639467110741,300,9192
+"mean_risk","residual",129,0,0.842957852107395,300,9192
+"mean_risk","angle-based",129,0,0.0995800839832034,300,9192
+"mean_risk","Unadjusted energy",130,1,0.002,300,9192
+"mean_risk","mean/variance",130,1,0.000832639467110741,300,9192
+"mean_risk","residual",130,0,0.453427328633568,300,9192
+"mean_risk","angle-based",130,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",131,1,0.002,300,9192
+"mean_risk","mean/variance",131,1,0.000832639467110741,300,9192
+"mean_risk","residual",131,0,0.414179291035448,300,9192
+"mean_risk","angle-based",131,1,0.00519896020795841,300,9192
+"mean_risk","Unadjusted energy",132,1,0.002,300,9192
+"mean_risk","mean/variance",132,1,0.000832639467110741,300,9192
+"mean_risk","residual",132,0,0.596170191490425,300,9192
+"mean_risk","angle-based",132,1,0.0027994401119776,300,9192
+"mean_risk","Unadjusted energy",133,1,0.002,300,9192
+"mean_risk","mean/variance",133,1,0.000832639467110741,300,9192
+"mean_risk","residual",133,0,0.891855407229639,300,9192
+"mean_risk","angle-based",133,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",134,1,0.002,300,9192
+"mean_risk","mean/variance",134,1,0.000832639467110741,300,9192
+"mean_risk","residual",134,0,0.071946402679866,300,9192
+"mean_risk","angle-based",134,1,0.0013997200559888,300,9192
+"mean_risk","Unadjusted energy",135,1,0.002,300,9192
+"mean_risk","mean/variance",135,1,0.000832639467110741,300,9192
+"mean_risk","residual",135,0,0.166941652917354,300,9192
+"mean_risk","angle-based",135,1,0.0421915616876625,300,9192
+"mean_risk","Unadjusted energy",136,1,0.002,300,9192
+"mean_risk","mean/variance",136,1,0.000832639467110741,300,9192
+"mean_risk","residual",136,0,0.752962351882406,300,9192
+"mean_risk","angle-based",136,1,0.0027994401119776,300,9192
+"mean_risk","Unadjusted energy",137,1,0.002,300,9192
+"mean_risk","mean/variance",137,1,0.000832639467110741,300,9192
+"mean_risk","residual",137,0,0.167841607919604,300,9192
+"mean_risk","angle-based",137,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",138,1,0.002,300,9192
+"mean_risk","mean/variance",138,1,0.000832639467110741,300,9192
+"mean_risk","residual",138,0,0.714114294285286,300,9192
+"mean_risk","angle-based",138,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",139,1,0.002,300,9192
+"mean_risk","mean/variance",139,1,0.000832639467110741,300,9192
+"mean_risk","residual",139,0,0.387530623468827,300,9192
+"mean_risk","angle-based",139,1,0.002999400119976,300,9192
+"mean_risk","Unadjusted energy",140,1,0.002,300,9192
+"mean_risk","mean/variance",140,1,0.000832639467110741,300,9192
+"mean_risk","residual",140,0,0.391630418479076,300,9192
+"mean_risk","angle-based",140,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",141,1,0.002,300,9192
+"mean_risk","mean/variance",141,1,0.000832639467110741,300,9192
+"mean_risk","residual",141,0,0.788110594470277,300,9192
+"mean_risk","angle-based",141,1,0.0015996800639872,300,9192
+"mean_risk","Unadjusted energy",142,1,0.002,300,9192
+"mean_risk","mean/variance",142,1,0.000832639467110741,300,9192
+"mean_risk","residual",142,0,0.258487075646218,300,9192
+"mean_risk","angle-based",142,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",143,1,0.002,300,9192
+"mean_risk","mean/variance",143,1,0.000832639467110741,300,9192
+"mean_risk","residual",143,1,0.00829958502074896,300,9192
+"mean_risk","angle-based",143,1,0.0025994801039792,300,9192
+"mean_risk","Unadjusted energy",144,1,0.002,300,9192
+"mean_risk","mean/variance",144,1,0.000832639467110741,300,9192
+"mean_risk","residual",144,0,0.68181590920454,300,9192
+"mean_risk","angle-based",144,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",145,1,0.002,300,9192
+"mean_risk","mean/variance",145,1,0.000832639467110741,300,9192
+"mean_risk","residual",145,0,0.691515424228789,300,9192
+"mean_risk","angle-based",145,1,0.0023995200959808,300,9192
+"mean_risk","Unadjusted energy",146,1,0.002,300,9192
+"mean_risk","mean/variance",146,1,0.000832639467110741,300,9192
+"mean_risk","residual",146,0,0.789660516974151,300,9192
+"mean_risk","angle-based",146,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",147,1,0.002,300,9192
+"mean_risk","mean/variance",147,1,0.000832639467110741,300,9192
+"mean_risk","residual",147,0,0.560421978901055,300,9192
+"mean_risk","angle-based",147,1,0.00539892021595681,300,9192
+"mean_risk","Unadjusted energy",148,1,0.002,300,9192
+"mean_risk","mean/variance",148,1,0.000832639467110741,300,9192
+"mean_risk","residual",148,0,0.507924603769812,300,9192
+"mean_risk","angle-based",148,0,0.116976604679064,300,9192
+"mean_risk","Unadjusted energy",149,1,0.002,300,9192
+"mean_risk","mean/variance",149,1,0.000832639467110741,300,9192
+"mean_risk","residual",149,0,0.583020848957552,300,9192
+"mean_risk","angle-based",149,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",150,1,0.002,300,9192
+"mean_risk","mean/variance",150,1,0.000832639467110741,300,9192
+"mean_risk","residual",150,0,0.83700814959252,300,9192
+"mean_risk","angle-based",150,0,0.0863827234553089,300,9192
+"mean_risk","Unadjusted energy",151,1,0.002,300,9192
+"mean_risk","mean/variance",151,1,0.000832639467110741,300,9192
+"mean_risk","residual",151,0,0.317434128293585,300,9192
+"mean_risk","angle-based",151,1,0.0137972405518896,300,9192
+"mean_risk","Unadjusted energy",152,1,0.002,300,9192
+"mean_risk","mean/variance",152,1,0.000832639467110741,300,9192
+"mean_risk","residual",152,0,0.143142842857857,300,9192
+"mean_risk","angle-based",152,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",153,1,0.002,300,9192
+"mean_risk","mean/variance",153,1,0.000832639467110741,300,9192
+"mean_risk","residual",153,0,0.370731463426829,300,9192
+"mean_risk","angle-based",153,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",154,1,0.002,300,9192
+"mean_risk","mean/variance",154,1,0.000832639467110741,300,9192
+"mean_risk","residual",154,0,0.698865056747163,300,9192
+"mean_risk","angle-based",154,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",155,1,0.002,300,9192
+"mean_risk","mean/variance",155,1,0.000832639467110741,300,9192
+"mean_risk","residual",155,0,0.83820808959552,300,9192
+"mean_risk","angle-based",155,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",156,1,0.002,300,9192
+"mean_risk","mean/variance",156,1,0.000832639467110741,300,9192
+"mean_risk","residual",156,0,0.436978151092445,300,9192
+"mean_risk","angle-based",156,1,0.00619876024795041,300,9192
+"mean_risk","Unadjusted energy",157,1,0.002,300,9192
+"mean_risk","mean/variance",157,1,0.000832639467110741,300,9192
+"mean_risk","residual",157,0,0.256737163141843,300,9192
+"mean_risk","angle-based",157,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",158,1,0.002,300,9192
+"mean_risk","mean/variance",158,1,0.000832639467110741,300,9192
+"mean_risk","residual",158,0,0.185640717964102,300,9192
+"mean_risk","angle-based",158,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",159,1,0.002,300,9192
+"mean_risk","mean/variance",159,1,0.000832639467110741,300,9192
+"mean_risk","residual",159,0,0.36283185840708,300,9192
+"mean_risk","angle-based",159,1,0.002999400119976,300,9192
+"mean_risk","Unadjusted energy",160,1,0.002,300,9192
+"mean_risk","mean/variance",160,1,0.000832639467110741,300,9192
+"mean_risk","residual",160,0,0.247137643117844,300,9192
+"mean_risk","angle-based",160,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",161,1,0.002,300,9192
+"mean_risk","mean/variance",161,1,0.000832639467110741,300,9192
+"mean_risk","residual",161,0,0.23898805059747,300,9192
+"mean_risk","angle-based",161,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",162,1,0.002,300,9192
+"mean_risk","mean/variance",162,1,0.000832639467110741,300,9192
+"mean_risk","residual",162,0,0.146292685365732,300,9192
+"mean_risk","angle-based",162,1,0.00519896020795841,300,9192
+"mean_risk","Unadjusted energy",163,1,0.002,300,9192
+"mean_risk","mean/variance",163,1,0.000832639467110741,300,9192
+"mean_risk","residual",163,0,0.154392280385981,300,9192
+"mean_risk","angle-based",163,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",164,1,0.002,300,9192
+"mean_risk","mean/variance",164,1,0.000832639467110741,300,9192
+"mean_risk","residual",164,0,0.495425228738563,300,9192
+"mean_risk","angle-based",164,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",165,1,0.002,300,9192
+"mean_risk","mean/variance",165,1,0.000832639467110741,300,9192
+"mean_risk","residual",165,1,0.0109994500274986,300,9192
+"mean_risk","angle-based",165,1,0.0141971605678864,300,9192
+"mean_risk","Unadjusted energy",166,1,0.002,300,9192
+"mean_risk","mean/variance",166,1,0.000832639467110741,300,9192
+"mean_risk","residual",166,0,0.626018699065047,300,9192
+"mean_risk","angle-based",166,1,0.0011997600479904,300,9192
+"mean_risk","Unadjusted energy",167,1,0.002,300,9192
+"mean_risk","mean/variance",167,1,0.000832639467110741,300,9192
+"mean_risk","residual",167,0,0.60201989900505,300,9192
+"mean_risk","angle-based",167,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",168,1,0.002,300,9192
+"mean_risk","mean/variance",168,1,0.000832639467110741,300,9192
+"mean_risk","residual",168,0,0.375331233438328,300,9192
+"mean_risk","angle-based",168,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",169,1,0.002,300,9192
+"mean_risk","mean/variance",169,1,0.000832639467110741,300,9192
+"mean_risk","residual",169,0,0.556422178891055,300,9192
+"mean_risk","angle-based",169,1,0.00399920015996801,300,9192
+"mean_risk","Unadjusted energy",170,1,0.002,300,9192
+"mean_risk","mean/variance",170,1,0.000832639467110741,300,9192
+"mean_risk","residual",170,0,0.24178791060447,300,9192
+"mean_risk","angle-based",170,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",171,1,0.002,300,9192
+"mean_risk","mean/variance",171,1,0.000832639467110741,300,9192
+"mean_risk","residual",171,0,0.833908304584771,300,9192
+"mean_risk","angle-based",171,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",172,1,0.002,300,9192
+"mean_risk","mean/variance",172,1,0.000832639467110741,300,9192
+"mean_risk","residual",172,0,0.891555422228889,300,9192
+"mean_risk","angle-based",172,1,0.0011997600479904,300,9192
+"mean_risk","Unadjusted energy",173,1,0.002,300,9192
+"mean_risk","mean/variance",173,1,0.000832639467110741,300,9192
+"mean_risk","residual",173,0,0.893505324733763,300,9192
+"mean_risk","angle-based",173,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",174,1,0.002,300,9192
+"mean_risk","mean/variance",174,1,0.000832639467110741,300,9192
+"mean_risk","residual",174,0,0.128493575321234,300,9192
+"mean_risk","angle-based",174,1,0.0141971605678864,300,9192
+"mean_risk","Unadjusted energy",175,1,0.002,300,9192
+"mean_risk","mean/variance",175,1,0.000832639467110741,300,9192
+"mean_risk","residual",175,0,0.696765161741913,300,9192
+"mean_risk","angle-based",175,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",176,1,0.002,300,9192
+"mean_risk","mean/variance",176,1,0.000832639467110741,300,9192
+"mean_risk","residual",176,0,0.35663216839158,300,9192
+"mean_risk","angle-based",176,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",177,1,0.002,300,9192
+"mean_risk","mean/variance",177,1,0.000832639467110741,300,9192
+"mean_risk","residual",177,0,0.514874256287186,300,9192
+"mean_risk","angle-based",177,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",178,1,0.002,300,9192
+"mean_risk","mean/variance",178,1,0.000832639467110741,300,9192
+"mean_risk","residual",178,0,0.556922153892305,300,9192
+"mean_risk","angle-based",178,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",179,1,0.002,300,9192
+"mean_risk","mean/variance",179,1,0.000832639467110741,300,9192
+"mean_risk","residual",179,0,0.590220488975551,300,9192
+"mean_risk","angle-based",179,1,0.00919816036792642,300,9192
+"mean_risk","Unadjusted energy",180,1,0.002,300,9192
+"mean_risk","mean/variance",180,1,0.000832639467110741,300,9192
+"mean_risk","residual",180,0,0.512824358782061,300,9192
+"mean_risk","angle-based",180,1,0.00639872025594881,300,9192
+"mean_risk","Unadjusted energy",181,1,0.002,300,9192
+"mean_risk","mean/variance",181,1,0.000832639467110741,300,9192
+"mean_risk","residual",181,0,0.853807309634518,300,9192
+"mean_risk","angle-based",181,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",182,1,0.002,300,9192
+"mean_risk","mean/variance",182,1,0.000832639467110741,300,9192
+"mean_risk","residual",182,0,0.205939703014849,300,9192
+"mean_risk","angle-based",182,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",183,1,0.002,300,9192
+"mean_risk","mean/variance",183,1,0.000832639467110741,300,9192
+"mean_risk","residual",183,0,0.830958452077396,300,9192
+"mean_risk","angle-based",183,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",184,1,0.002,300,9192
+"mean_risk","mean/variance",184,1,0.000832639467110741,300,9192
+"mean_risk","residual",184,0,0.887955602219889,300,9192
+"mean_risk","angle-based",184,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",185,1,0.002,300,9192
+"mean_risk","mean/variance",185,1,0.000832639467110741,300,9192
+"mean_risk","residual",185,0,0.472876356182191,300,9192
+"mean_risk","angle-based",185,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",186,1,0.002,300,9192
+"mean_risk","mean/variance",186,1,0.000832639467110741,300,9192
+"mean_risk","residual",186,0,0.327333633318334,300,9192
+"mean_risk","angle-based",186,1,0.0013997200559888,300,9192
+"mean_risk","Unadjusted energy",187,1,0.002,300,9192
+"mean_risk","mean/variance",187,1,0.000832639467110741,300,9192
+"mean_risk","residual",187,0,0.307134643267837,300,9192
+"mean_risk","angle-based",187,1,0.0111977604479104,300,9192
+"mean_risk","Unadjusted energy",188,1,0.002,300,9192
+"mean_risk","mean/variance",188,1,0.000832639467110741,300,9192
+"mean_risk","residual",188,0,0.414679266036698,300,9192
+"mean_risk","angle-based",188,1,0.000799840031993601,300,9192
+"mean_risk","Unadjusted energy",189,1,0.002,300,9192
+"mean_risk","mean/variance",189,1,0.000832639467110741,300,9192
+"mean_risk","residual",189,0,0.828608569571521,300,9192
+"mean_risk","angle-based",189,1,0.00559888022395521,300,9192
+"mean_risk","Unadjusted energy",190,1,0.002,300,9192
+"mean_risk","mean/variance",190,1,0.000832639467110741,300,9192
+"mean_risk","residual",190,0,0.83640817959102,300,9192
+"mean_risk","angle-based",190,1,0.002999400119976,300,9192
+"mean_risk","Unadjusted energy",191,1,0.002,300,9192
+"mean_risk","mean/variance",191,1,0.000832639467110741,300,9192
+"mean_risk","residual",191,0,0.821358932053397,300,9192
+"mean_risk","angle-based",191,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",192,1,0.002,300,9192
+"mean_risk","mean/variance",192,1,0.000832639467110741,300,9192
+"mean_risk","residual",192,0,0.563221838908055,300,9192
+"mean_risk","angle-based",192,1,0.0207958408318336,300,9192
+"mean_risk","Unadjusted energy",193,1,0.002,300,9192
+"mean_risk","mean/variance",193,1,0.000832639467110741,300,9192
+"mean_risk","residual",193,0,0.474326283685816,300,9192
+"mean_risk","angle-based",193,1,0.000599880023995201,300,9192
+"mean_risk","Unadjusted energy",194,1,0.002,300,9192
+"mean_risk","mean/variance",194,1,0.000832639467110741,300,9192
+"mean_risk","residual",194,0,0.0781960901954902,300,9192
+"mean_risk","angle-based",194,1,0.00339932013597281,300,9192
+"mean_risk","Unadjusted energy",195,1,0.002,300,9192
+"mean_risk","mean/variance",195,1,0.000832639467110741,300,9192
+"mean_risk","residual",195,0,0.500174991250438,300,9192
+"mean_risk","angle-based",195,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",196,1,0.002,300,9192
+"mean_risk","mean/variance",196,1,0.000832639467110741,300,9192
+"mean_risk","residual",196,0,0.546572671366432,300,9192
+"mean_risk","angle-based",196,1,0.00399920015996801,300,9192
+"mean_risk","Unadjusted energy",197,1,0.002,300,9192
+"mean_risk","mean/variance",197,1,0.000832639467110741,300,9192
+"mean_risk","residual",197,0,0.0572471376431178,300,9192
+"mean_risk","angle-based",197,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",198,1,0.002,300,9192
+"mean_risk","mean/variance",198,1,0.000832639467110741,300,9192
+"mean_risk","residual",198,1,0.00689965501724914,300,9192
+"mean_risk","angle-based",198,1,0.000399920015996801,300,9192
+"mean_risk","Unadjusted energy",199,1,0.002,300,9192
+"mean_risk","mean/variance",199,1,0.000832639467110741,300,9192
+"mean_risk","residual",199,0,0.359282035898205,300,9192
+"mean_risk","angle-based",199,1,0.0001999600079984,300,9192
+"mean_risk","Unadjusted energy",200,1,0.002,300,9192
+"mean_risk","mean/variance",200,1,0.000832639467110741,300,9192
+"mean_risk","residual",200,0,0.201089945502725,300,9192
+"mean_risk","angle-based",200,1,0.0001999600079984,300,9192
+"radial","Unadjusted energy",1,1,0.002,300,9192
+"radial","mean/variance",1,1,0.00333055786844296,300,9192
+"radial","residual",1,1,4.99975001249937e-05,300,9192
+"radial","angle-based",1,0,0.496700659868026,300,9192
+"radial","Unadjusted energy",2,1,0.002,300,9192
+"radial","mean/variance",2,0,0.166527893422148,300,9192
+"radial","residual",2,1,4.99975001249937e-05,300,9192
+"radial","angle-based",2,0,0.314937012597481,300,9192
+"radial","Unadjusted energy",3,1,0.002,300,9192
+"radial","mean/variance",3,0,0.855953372189842,300,9192
+"radial","residual",3,1,4.99975001249937e-05,300,9192
+"radial","angle-based",3,0,0.30873825234953,300,9192
+"radial","Unadjusted energy",4,1,0.002,300,9192
+"radial","mean/variance",4,0,0.621149042464613,300,9192
+"radial","residual",4,1,4.99975001249937e-05,300,9192
+"radial","angle-based",4,0,0.381523695260948,300,9192
+"radial","Unadjusted energy",5,1,0.002,300,9192
+"radial","mean/variance",5,0,0.439633638634471,300,9192
+"radial","residual",5,1,4.99975001249937e-05,300,9192
+"radial","angle-based",5,0,0.259148170365927,300,9192
+"radial","Unadjusted energy",6,1,0.002,300,9192
+"radial","mean/variance",6,0,0.845129059117402,300,9192
+"radial","residual",6,1,4.99975001249937e-05,300,9192
+"radial","angle-based",6,0,0.29374125174965,300,9192
+"radial","Unadjusted energy",7,1,0.002,300,9192
+"radial","mean/variance",7,0,0.652789342214821,300,9192
+"radial","residual",7,1,4.99975001249937e-05,300,9192
+"radial","angle-based",7,0,0.348930213957209,300,9192
+"radial","Unadjusted energy",8,1,0.002,300,9192
+"radial","mean/variance",8,0,0.626144879267277,300,9192
+"radial","residual",8,1,4.99975001249937e-05,300,9192
+"radial","angle-based",8,0,0.143371325734853,300,9192
+"radial","Unadjusted energy",9,1,0.002,300,9192
+"radial","mean/variance",9,1,0.000832639467110741,300,9192
+"radial","residual",9,1,4.99975001249937e-05,300,9192
+"radial","angle-based",9,0,0.311937612477505,300,9192
+"radial","Unadjusted energy",10,1,0.002,300,9192
+"radial","mean/variance",10,1,0.0183180682764363,300,9192
+"radial","residual",10,1,4.99975001249937e-05,300,9192
+"radial","angle-based",10,0,0.431913617276545,300,9192
+"radial","Unadjusted energy",11,1,0.002,300,9192
+"radial","mean/variance",11,0,0.838467943380516,300,9192
+"radial","residual",11,1,4.99975001249937e-05,300,9192
+"radial","angle-based",11,0,0.280943811237752,300,9192
+"radial","Unadjusted energy",12,1,0.002,300,9192
+"radial","mean/variance",12,0,0.972522897585345,300,9192
+"radial","residual",12,1,4.99975001249937e-05,300,9192
+"radial","angle-based",12,0,0.150369926014797,300,9192
+"radial","Unadjusted energy",13,1,0.002,300,9192
+"radial","mean/variance",13,0,0.111573688592839,300,9192
+"radial","residual",13,1,4.99975001249937e-05,300,9192
+"radial","angle-based",13,0,0.138172365526895,300,9192
+"radial","Unadjusted energy",14,1,0.002,300,9192
+"radial","mean/variance",14,1,0.000832639467110741,300,9192
+"radial","residual",14,1,4.99975001249937e-05,300,9192
+"radial","angle-based",14,0,0.487702459508098,300,9192
+"radial","Unadjusted energy",15,1,0.002,300,9192
+"radial","mean/variance",15,1,0.000832639467110741,300,9192
+"radial","residual",15,1,4.99975001249937e-05,300,9192
+"radial","angle-based",15,0,0.218556288742252,300,9192
+"radial","Unadjusted energy",16,1,0.002,300,9192
+"radial","mean/variance",16,1,0.0183180682764363,300,9192
+"radial","residual",16,1,4.99975001249937e-05,300,9192
+"radial","angle-based",16,0,0.276944611077784,300,9192
+"radial","Unadjusted energy",17,1,0.002,300,9192
+"radial","mean/variance",17,0,0.870940882597835,300,9192
+"radial","residual",17,1,4.99975001249937e-05,300,9192
+"radial","angle-based",17,0,0.305538892221556,300,9192
+"radial","Unadjusted energy",18,1,0.002,300,9192
+"radial","mean/variance",18,0,0.566194837635304,300,9192
+"radial","residual",18,1,4.99975001249937e-05,300,9192
+"radial","angle-based",18,0,0.453109378124375,300,9192
+"radial","Unadjusted energy",19,1,0.002,300,9192
+"radial","mean/variance",19,0,0.318900915903414,300,9192
+"radial","residual",19,1,4.99975001249937e-05,300,9192
+"radial","angle-based",19,0,0.257348530293941,300,9192
+"radial","Unadjusted energy",20,1,0.002,300,9192
+"radial","mean/variance",20,1,0.00166527893422148,300,9192
+"radial","residual",20,1,4.99975001249937e-05,300,9192
+"radial","angle-based",20,0,0.543891221755649,300,9192
+"radial","Unadjusted energy",21,1,0.002,300,9192
+"radial","mean/variance",21,0,0.739383846794338,300,9192
+"radial","residual",21,1,4.99975001249937e-05,300,9192
+"radial","angle-based",21,0,0.370525894821036,300,9192
+"radial","Unadjusted energy",22,1,0.002,300,9192
+"radial","mean/variance",22,1,0.0324729392173189,300,9192
+"radial","residual",22,1,4.99975001249937e-05,300,9192
+"radial","angle-based",22,0,0.479104179164167,300,9192
+"radial","Unadjusted energy",23,1,0.002,300,9192
+"radial","mean/variance",23,1,0.000832639467110741,300,9192
+"radial","residual",23,1,4.99975001249937e-05,300,9192
+"radial","angle-based",23,0,0.245550889822036,300,9192
+"radial","Unadjusted energy",24,1,0.002,300,9192
+"radial","mean/variance",24,1,0.00166527893422148,300,9192
+"radial","residual",24,1,4.99975001249937e-05,300,9192
+"radial","angle-based",24,0,0.576884623075385,300,9192
+"radial","Unadjusted energy",25,1,0.002,300,9192
+"radial","mean/variance",25,0,0.114904246461282,300,9192
+"radial","residual",25,1,4.99975001249937e-05,300,9192
+"radial","angle-based",25,0,0.384923015396921,300,9192
+"radial","Unadjusted energy",26,1,0.002,300,9192
+"radial","mean/variance",26,0,0.140716069941715,300,9192
+"radial","residual",26,1,4.99975001249937e-05,300,9192
+"radial","angle-based",26,0,0.44631073785243,300,9192
+"radial","Unadjusted energy",27,1,0.002,300,9192
+"radial","mean/variance",27,0,0.726061615320566,300,9192
+"radial","residual",27,1,4.99975001249937e-05,300,9192
+"radial","angle-based",27,0,0.308338332333533,300,9192
+"radial","Unadjusted energy",28,1,0.002,300,9192
+"radial","mean/variance",28,0,0.263114071606994,300,9192
+"radial","residual",28,1,4.99975001249937e-05,300,9192
+"radial","angle-based",28,0,0.249950009998,300,9192
+"radial","Unadjusted energy",29,1,0.002,300,9192
+"radial","mean/variance",29,0,0.753538717735221,300,9192
+"radial","residual",29,1,4.99975001249937e-05,300,9192
+"radial","angle-based",29,0,0.224355128974205,300,9192
+"radial","Unadjusted energy",30,1,0.002,300,9192
+"radial","mean/variance",30,0,0.423813488759367,300,9192
+"radial","residual",30,1,4.99975001249937e-05,300,9192
+"radial","angle-based",30,0,0.271345730853829,300,9192
+"radial","Unadjusted energy",31,1,0.002,300,9192
+"radial","mean/variance",31,0,0.865945045795171,300,9192
+"radial","residual",31,1,4.99975001249937e-05,300,9192
+"radial","angle-based",31,0,0.0757848430313937,300,9192
+"radial","Unadjusted energy",32,1,0.002,300,9192
+"radial","mean/variance",32,0,0.311407160699417,300,9192
+"radial","residual",32,1,4.99975001249937e-05,300,9192
+"radial","angle-based",32,0,0.306738652269546,300,9192
+"radial","Unadjusted energy",33,1,0.002,300,9192
+"radial","mean/variance",33,0,0.900083263946711,300,9192
+"radial","residual",33,1,4.99975001249937e-05,300,9192
+"radial","angle-based",33,0,0.377324535092981,300,9192
+"radial","Unadjusted energy",34,1,0.002,300,9192
+"radial","mean/variance",34,0,0.260616153205662,300,9192
+"radial","residual",34,1,4.99975001249937e-05,300,9192
+"radial","angle-based",34,0,0.248950209958008,300,9192
+"radial","Unadjusted energy",35,1,0.002,300,9192
+"radial","mean/variance",35,0,0.84263114071607,300,9192
+"radial","residual",35,1,4.99975001249937e-05,300,9192
+"radial","angle-based",35,0,0.296540691861628,300,9192
+"radial","Unadjusted energy",36,1,0.002,300,9192
+"radial","mean/variance",36,0,0.438800999167361,300,9192
+"radial","residual",36,1,4.99975001249937e-05,300,9192
+"radial","angle-based",36,0,0.0815836832633473,300,9192
+"radial","Unadjusted energy",37,1,0.002,300,9192
+"radial","mean/variance",37,1,0.00249791840133222,300,9192
+"radial","residual",37,1,4.99975001249937e-05,300,9192
+"radial","angle-based",37,0,0.286142771445711,300,9192
+"radial","Unadjusted energy",38,1,0.002,300,9192
+"radial","mean/variance",38,0,0.704412989175687,300,9192
+"radial","residual",38,1,4.99975001249937e-05,300,9192
+"radial","angle-based",38,0,0.366526694661068,300,9192
+"radial","Unadjusted energy",39,1,0.002,300,9192
+"radial","mean/variance",39,0,0.718567860116569,300,9192
+"radial","residual",39,1,4.99975001249937e-05,300,9192
+"radial","angle-based",39,0,0.653469306138772,300,9192
+"radial","Unadjusted energy",40,1,0.002,300,9192
+"radial","mean/variance",40,0,0.290591174021649,300,9192
+"radial","residual",40,1,4.99975001249937e-05,300,9192
+"radial","angle-based",40,0,0.196560687862428,300,9192
+"radial","Unadjusted energy",41,1,0.002,300,9192
+"radial","mean/variance",41,0,0.825145711906744,300,9192
+"radial","residual",41,1,4.99975001249937e-05,300,9192
+"radial","angle-based",41,0,0.195360927814437,300,9192
+"radial","Unadjusted energy",42,1,0.002,300,9192
+"radial","mean/variance",42,0,0.912572855953372,300,9192
+"radial","residual",42,1,4.99975001249937e-05,300,9192
+"radial","angle-based",42,0,0.46870625874825,300,9192
+"radial","Unadjusted energy",43,1,0.002,300,9192
+"radial","mean/variance",43,0,0.420482930890924,300,9192
+"radial","residual",43,1,4.99975001249937e-05,300,9192
+"radial","angle-based",43,0,0.218956208758248,300,9192
+"radial","Unadjusted energy",44,1,0.002,300,9192
+"radial","mean/variance",44,0,0.113238967527061,300,9192
+"radial","residual",44,1,4.99975001249937e-05,300,9192
+"radial","angle-based",44,0,0.41371725654869,300,9192
+"radial","Unadjusted energy",45,1,0.002,300,9192
+"radial","mean/variance",45,0,0.563696919233972,300,9192
+"radial","residual",45,1,4.99975001249937e-05,300,9192
+"radial","angle-based",45,0,0.241951609678064,300,9192
+"radial","Unadjusted energy",46,1,0.002,300,9192
+"radial","mean/variance",46,0,0.174854288093256,300,9192
+"radial","residual",46,1,4.99975001249937e-05,300,9192
+"radial","angle-based",46,0,0.386722655468906,300,9192
+"radial","Unadjusted energy",47,1,0.002,300,9192
+"radial","mean/variance",47,0,0.301415487094088,300,9192
+"radial","residual",47,1,4.99975001249937e-05,300,9192
+"radial","angle-based",47,0,0.304139172165567,300,9192
+"radial","Unadjusted energy",48,1,0.002,300,9192
+"radial","mean/variance",48,0,0.702747710241465,300,9192
+"radial","residual",48,1,4.99975001249937e-05,300,9192
+"radial","angle-based",48,0,0.229754049190162,300,9192
+"radial","Unadjusted energy",49,1,0.002,300,9192
+"radial","mean/variance",49,1,0.02248126561199,300,9192
+"radial","residual",49,1,4.99975001249937e-05,300,9192
+"radial","angle-based",49,1,0.00519896020795841,300,9192
+"radial","Unadjusted energy",50,1,0.002,300,9192
+"radial","mean/variance",50,1,0.0108243130724396,300,9192
+"radial","residual",50,1,4.99975001249937e-05,300,9192
+"radial","angle-based",50,0,0.390321935612877,300,9192
+"radial","Unadjusted energy",51,1,0.002,300,9192
+"radial","mean/variance",51,0,0.965029142381349,300,9192
+"radial","residual",51,1,4.99975001249937e-05,300,9192
+"radial","angle-based",51,0,0.278344331133773,300,9192
+"radial","Unadjusted energy",52,1,0.002,300,9192
+"radial","mean/variance",52,0,0.791840133222315,300,9192
+"radial","residual",52,1,4.99975001249937e-05,300,9192
+"radial","angle-based",52,0,0.221955608878224,300,9192
+"radial","Unadjusted energy",53,1,0.002,300,9192
+"radial","mean/variance",53,0,0.153205661948376,300,9192
+"radial","residual",53,1,4.99975001249937e-05,300,9192
+"radial","angle-based",53,0,0.296740651869626,300,9192
+"radial","Unadjusted energy",54,1,0.002,300,9192
+"radial","mean/variance",54,0,0.467110741049126,300,9192
+"radial","residual",54,1,4.99975001249937e-05,300,9192
+"radial","angle-based",54,0,0.170765846830634,300,9192
+"radial","Unadjusted energy",55,1,0.002,300,9192
+"radial","mean/variance",55,0,0.520399666944213,300,9192
+"radial","residual",55,1,4.99975001249937e-05,300,9192
+"radial","angle-based",55,0,0.389722055588882,300,9192
+"radial","Unadjusted energy",56,1,0.002,300,9192
+"radial","mean/variance",56,1,0.000832639467110741,300,9192
+"radial","residual",56,1,4.99975001249937e-05,300,9192
+"radial","angle-based",56,0,0.434513097380524,300,9192
+"radial","Unadjusted energy",57,1,0.002,300,9192
+"radial","mean/variance",57,0,0.860949208992506,300,9192
+"radial","residual",57,1,4.99975001249937e-05,300,9192
+"radial","angle-based",57,0,0.54629074185163,300,9192
+"radial","Unadjusted energy",58,1,0.002,300,9192
+"radial","mean/variance",58,0,0.268942547876769,300,9192
+"radial","residual",58,1,4.99975001249937e-05,300,9192
+"radial","angle-based",58,0,0.270145970805839,300,9192
+"radial","Unadjusted energy",59,1,0.002,300,9192
+"radial","mean/variance",59,0,0.856786011656953,300,9192
+"radial","residual",59,1,4.99975001249937e-05,300,9192
+"radial","angle-based",59,0,0.37872425514897,300,9192
+"radial","Unadjusted energy",60,1,0.002,300,9192
+"radial","mean/variance",60,0,0.0874271440466278,300,9192
+"radial","residual",60,1,4.99975001249937e-05,300,9192
+"radial","angle-based",60,0,0.185762847430514,300,9192
+"radial","Unadjusted energy",61,1,0.002,300,9192
+"radial","mean/variance",61,0,0.919233971690258,300,9192
+"radial","residual",61,1,4.99975001249937e-05,300,9192
+"radial","angle-based",61,0,0.375924815036993,300,9192
+"radial","Unadjusted energy",62,1,0.002,300,9192
+"radial","mean/variance",62,1,0.00999167360532889,300,9192
+"radial","residual",62,1,4.99975001249937e-05,300,9192
+"radial","angle-based",62,0,0.578084383123375,300,9192
+"radial","Unadjusted energy",63,1,0.002,300,9192
+"radial","mean/variance",63,0,0.187343880099917,300,9192
+"radial","residual",63,1,4.99975001249937e-05,300,9192
+"radial","angle-based",63,1,0.0333933213357329,300,9192
+"radial","Unadjusted energy",64,1,0.002,300,9192
+"radial","mean/variance",64,0,0.572023313905079,300,9192
+"radial","residual",64,1,4.99975001249937e-05,300,9192
+"radial","angle-based",64,0,0.275144971005799,300,9192
+"radial","Unadjusted energy",65,1,0.002,300,9192
+"radial","mean/variance",65,0,0.596169858451291,300,9192
+"radial","residual",65,1,4.99975001249937e-05,300,9192
+"radial","angle-based",65,0,0.289342131573685,300,9192
+"radial","Unadjusted energy",66,1,0.002,300,9192
+"radial","mean/variance",66,0,0.159034138218152,300,9192
+"radial","residual",66,1,4.99975001249937e-05,300,9192
+"radial","angle-based",66,0,0.267346530693861,300,9192
+"radial","Unadjusted energy",67,1,0.002,300,9192
+"radial","mean/variance",67,0,0.659450457951707,300,9192
+"radial","residual",67,1,4.99975001249937e-05,300,9192
+"radial","angle-based",67,0,0.250949810037992,300,9192
+"radial","Unadjusted energy",68,1,0.002,300,9192
+"radial","mean/variance",68,0,0.267277268942548,300,9192
+"radial","residual",68,1,4.99975001249937e-05,300,9192
+"radial","angle-based",68,0,0.0949810037992402,300,9192
+"radial","Unadjusted energy",69,1,0.002,300,9192
+"radial","mean/variance",69,0,0.58451290591174,300,9192
+"radial","residual",69,1,4.99975001249937e-05,300,9192
+"radial","angle-based",69,0,0.382923415316937,300,9192
+"radial","Unadjusted energy",70,1,0.002,300,9192
+"radial","mean/variance",70,0,0.0732722731057452,300,9192
+"radial","residual",70,1,4.99975001249937e-05,300,9192
+"radial","angle-based",70,0,0.460707858428314,300,9192
+"radial","Unadjusted energy",71,1,0.002,300,9192
+"radial","mean/variance",71,1,0.00166527893422148,300,9192
+"radial","residual",71,1,4.99975001249937e-05,300,9192
+"radial","angle-based",71,0,0.349930013997201,300,9192
+"radial","Unadjusted energy",72,1,0.002,300,9192
+"radial","mean/variance",72,0,0.31473771856786,300,9192
+"radial","residual",72,1,4.99975001249937e-05,300,9192
+"radial","angle-based",72,0,0.338332333533293,300,9192
+"radial","Unadjusted energy",73,1,0.002,300,9192
+"radial","mean/variance",73,0,0.643630308076603,300,9192
+"radial","residual",73,1,4.99975001249937e-05,300,9192
+"radial","angle-based",73,0,0.484703059388122,300,9192
+"radial","Unadjusted energy",74,1,0.002,300,9192
+"radial","mean/variance",74,0,0.350541215653622,300,9192
+"radial","residual",74,1,4.99975001249937e-05,300,9192
+"radial","angle-based",74,0,0.195560887822436,300,9192
+"radial","Unadjusted energy",75,1,0.002,300,9192
+"radial","mean/variance",75,1,0.0383014154870941,300,9192
+"radial","residual",75,1,4.99975001249937e-05,300,9192
+"radial","angle-based",75,0,0.262747450509898,300,9192
+"radial","Unadjusted energy",76,1,0.002,300,9192
+"radial","mean/variance",76,0,0.358034970857619,300,9192
+"radial","residual",76,1,4.99975001249937e-05,300,9192
+"radial","angle-based",76,0,0.435512897420516,300,9192
+"radial","Unadjusted energy",77,1,0.002,300,9192
+"radial","mean/variance",77,0,0.189009159034138,300,9192
+"radial","residual",77,1,4.99975001249937e-05,300,9192
+"radial","angle-based",77,0,0.217156568686263,300,9192
+"radial","Unadjusted energy",78,1,0.002,300,9192
+"radial","mean/variance",78,1,0.0308076602830974,300,9192
+"radial","residual",78,1,4.99975001249937e-05,300,9192
+"radial","angle-based",78,0,0.275144971005799,300,9192
+"radial","Unadjusted energy",79,1,0.002,300,9192
+"radial","mean/variance",79,1,0.0457951706910908,300,9192
+"radial","residual",79,1,4.99975001249937e-05,300,9192
+"radial","angle-based",79,0,0.276544691061788,300,9192
+"radial","Unadjusted energy",80,1,0.002,300,9192
+"radial","mean/variance",80,0,0.259783513738551,300,9192
+"radial","residual",80,1,4.99975001249937e-05,300,9192
+"radial","angle-based",80,0,0.520895820835833,300,9192
+"radial","Unadjusted energy",81,1,0.002,300,9192
+"radial","mean/variance",81,0,0.412156536219817,300,9192
+"radial","residual",81,1,4.99975001249937e-05,300,9192
+"radial","angle-based",81,0,0.247950409918016,300,9192
+"radial","Unadjusted energy",82,1,0.002,300,9192
+"radial","mean/variance",82,0,0.563696919233972,300,9192
+"radial","residual",82,1,4.99975001249937e-05,300,9192
+"radial","angle-based",82,0,0.372725454909018,300,9192
+"radial","Unadjusted energy",83,1,0.002,300,9192
+"radial","mean/variance",83,0,0.335553705245629,300,9192
+"radial","residual",83,1,4.99975001249937e-05,300,9192
+"radial","angle-based",83,1,0.020995800839832,300,9192
+"radial","Unadjusted energy",84,1,0.002,300,9192
+"radial","mean/variance",84,0,0.0516236469608659,300,9192
+"radial","residual",84,1,4.99975001249937e-05,300,9192
+"radial","angle-based",84,0,0.200759848030394,300,9192
+"radial","Unadjusted energy",85,1,0.002,300,9192
+"radial","mean/variance",85,1,0.00582847626977519,300,9192
+"radial","residual",85,1,4.99975001249937e-05,300,9192
+"radial","angle-based",85,0,0.24375124975005,300,9192
+"radial","Unadjusted energy",86,1,0.002,300,9192
+"radial","mean/variance",86,0,0.357202331390508,300,9192
+"radial","residual",86,1,4.99975001249937e-05,300,9192
+"radial","angle-based",86,0,0.203359328134373,300,9192
+"radial","Unadjusted energy",87,1,0.002,300,9192
+"radial","mean/variance",87,0,0.723563696919234,300,9192
+"radial","residual",87,1,4.99975001249937e-05,300,9192
+"radial","angle-based",87,0,0.401519696060788,300,9192
+"radial","Unadjusted energy",88,1,0.002,300,9192
+"radial","mean/variance",88,0,0.093255620316403,300,9192
+"radial","residual",88,1,4.99975001249937e-05,300,9192
+"radial","angle-based",88,0,0.270545890821836,300,9192
+"radial","Unadjusted energy",89,1,0.002,300,9192
+"radial","mean/variance",89,0,0.791007493755204,300,9192
+"radial","residual",89,1,4.99975001249937e-05,300,9192
+"radial","angle-based",89,0,0.466906618676265,300,9192
+"radial","Unadjusted energy",90,1,0.002,300,9192
+"radial","mean/variance",90,0,0.298917568692756,300,9192
+"radial","residual",90,1,4.99975001249937e-05,300,9192
+"radial","angle-based",90,0,0.287142571485703,300,9192
+"radial","Unadjusted energy",91,1,0.002,300,9192
+"radial","mean/variance",91,0,0.701915070774355,300,9192
+"radial","residual",91,1,4.99975001249937e-05,300,9192
+"radial","angle-based",91,0,0.150969806038792,300,9192
+"radial","Unadjusted energy",92,1,0.002,300,9192
+"radial","mean/variance",92,0,0.0549542048293089,300,9192
+"radial","residual",92,1,4.99975001249937e-05,300,9192
+"radial","angle-based",92,0,0.412717456508698,300,9192
+"radial","Unadjusted energy",93,1,0.002,300,9192
+"radial","mean/variance",93,0,0.10158201498751,300,9192
+"radial","residual",93,1,4.99975001249937e-05,300,9192
+"radial","angle-based",93,0,0.437912417516497,300,9192
+"radial","Unadjusted energy",94,1,0.002,300,9192
+"radial","mean/variance",94,0,0.564529558701082,300,9192
+"radial","residual",94,1,4.99975001249937e-05,300,9192
+"radial","angle-based",94,0,0.418116376724655,300,9192
+"radial","Unadjusted energy",95,1,0.002,300,9192
+"radial","mean/variance",95,1,0.025811823480433,300,9192
+"radial","residual",95,1,4.99975001249937e-05,300,9192
+"radial","angle-based",95,0,0.208558288342332,300,9192
+"radial","Unadjusted energy",96,1,0.002,300,9192
+"radial","mean/variance",96,1,0.00333055786844296,300,9192
+"radial","residual",96,1,4.99975001249937e-05,300,9192
+"radial","angle-based",96,0,0.485902819436113,300,9192
+"radial","Unadjusted energy",97,1,0.002,300,9192
+"radial","mean/variance",97,0,0.194004995836803,300,9192
+"radial","residual",97,1,4.99975001249937e-05,300,9192
+"radial","angle-based",97,0,0.347130573885223,300,9192
+"radial","Unadjusted energy",98,1,0.002,300,9192
+"radial","mean/variance",98,0,0.268109908409659,300,9192
+"radial","residual",98,1,4.99975001249937e-05,300,9192
+"radial","angle-based",98,0,0.294141171765647,300,9192
+"radial","Unadjusted energy",99,1,0.002,300,9192
+"radial","mean/variance",99,0,0.520399666944213,300,9192
+"radial","residual",99,1,4.99975001249937e-05,300,9192
+"radial","angle-based",99,0,0.16496700659868,300,9192
+"radial","Unadjusted energy",100,1,0.002,300,9192
+"radial","mean/variance",100,1,0.0374687760199834,300,9192
+"radial","residual",100,1,4.99975001249937e-05,300,9192
+"radial","angle-based",100,0,0.24495100979804,300,9192
+"radial","Unadjusted energy",101,1,0.002,300,9192
+"radial","mean/variance",101,0,0.686927560366361,300,9192
+"radial","residual",101,1,4.99975001249937e-05,300,9192
+"radial","angle-based",101,0,0.19256148770246,300,9192
+"radial","Unadjusted energy",102,1,0.002,300,9192
+"radial","mean/variance",102,0,0.895920066611157,300,9192
+"radial","residual",102,1,4.99975001249937e-05,300,9192
+"radial","angle-based",102,0,0.387922415516897,300,9192
+"radial","Unadjusted energy",103,1,0.002,300,9192
+"radial","mean/variance",103,0,0.766860949208993,300,9192
+"radial","residual",103,1,4.99975001249937e-05,300,9192
+"radial","angle-based",103,0,0.469906018796241,300,9192
+"radial","Unadjusted energy",104,1,0.002,300,9192
+"radial","mean/variance",104,0,0.223980016652789,300,9192
+"radial","residual",104,1,4.99975001249937e-05,300,9192
+"radial","angle-based",104,0,0.379924015196961,300,9192
+"radial","Unadjusted energy",105,1,0.002,300,9192
+"radial","mean/variance",105,1,0.00249791840133222,300,9192
+"radial","residual",105,1,4.99975001249937e-05,300,9192
+"radial","angle-based",105,0,0.498500299940012,300,9192
+"radial","Unadjusted energy",106,1,0.002,300,9192
+"radial","mean/variance",106,0,0.980849292256453,300,9192
+"radial","residual",106,1,4.99975001249937e-05,300,9192
+"radial","angle-based",106,0,0.163367326534693,300,9192
+"radial","Unadjusted energy",107,1,0.002,300,9192
+"radial","mean/variance",107,1,0.000832639467110741,300,9192
+"radial","residual",107,1,4.99975001249937e-05,300,9192
+"radial","angle-based",107,0,0.0995800839832034,300,9192
+"radial","Unadjusted energy",108,1,0.002,300,9192
+"radial","mean/variance",108,0,0.339716902581182,300,9192
+"radial","residual",108,1,4.99975001249937e-05,300,9192
+"radial","angle-based",108,0,0.577884423115377,300,9192
+"radial","Unadjusted energy",109,1,0.002,300,9192
+"radial","mean/variance",109,0,0.572023313905079,300,9192
+"radial","residual",109,1,4.99975001249937e-05,300,9192
+"radial","angle-based",109,0,0.500699860027994,300,9192
+"radial","Unadjusted energy",110,1,0.002,300,9192
+"radial","mean/variance",110,0,0.343047460449625,300,9192
+"radial","residual",110,1,4.99975001249937e-05,300,9192
+"radial","angle-based",110,0,0.263947210557888,300,9192
+"radial","Unadjusted energy",111,1,0.002,300,9192
+"radial","mean/variance",111,0,0.176519567027477,300,9192
+"radial","residual",111,1,4.99975001249937e-05,300,9192
+"radial","angle-based",111,0,0.213957208558288,300,9192
+"radial","Unadjusted energy",112,1,0.002,300,9192
+"radial","mean/variance",112,0,0.250624479600333,300,9192
+"radial","residual",112,1,4.99975001249937e-05,300,9192
+"radial","angle-based",112,0,0.368126374725055,300,9192
+"radial","Unadjusted energy",113,1,0.002,300,9192
+"radial","mean/variance",113,0,0.0915903413821815,300,9192
+"radial","residual",113,1,4.99975001249937e-05,300,9192
+"radial","angle-based",113,0,0.241151769646071,300,9192
+"radial","Unadjusted energy",114,1,0.002,300,9192
+"radial","mean/variance",114,0,0.59533721898418,300,9192
+"radial","residual",114,1,4.99975001249937e-05,300,9192
+"radial","angle-based",114,0,0.180163967206559,300,9192
+"radial","Unadjusted energy",115,1,0.002,300,9192
+"radial","mean/variance",115,1,0.00166527893422148,300,9192
+"radial","residual",115,1,4.99975001249937e-05,300,9192
+"radial","angle-based",115,0,0.27754449110178,300,9192
+"radial","Unadjusted energy",116,1,0.002,300,9192
+"radial","mean/variance",116,0,0.587010824313072,300,9192
+"radial","residual",116,1,4.99975001249937e-05,300,9192
+"radial","angle-based",116,0,0.250349930013997,300,9192
+"radial","Unadjusted energy",117,1,0.002,300,9192
+"radial","mean/variance",117,0,0.272273105745212,300,9192
+"radial","residual",117,1,4.99975001249937e-05,300,9192
+"radial","angle-based",117,0,0.375324935012997,300,9192
+"radial","Unadjusted energy",118,1,0.002,300,9192
+"radial","mean/variance",118,0,0.987510407993339,300,9192
+"radial","residual",118,1,4.99975001249937e-05,300,9192
+"radial","angle-based",118,0,0.41371725654869,300,9192
+"radial","Unadjusted energy",119,1,0.002,300,9192
+"radial","mean/variance",119,0,0.446294754371357,300,9192
+"radial","residual",119,1,4.99975001249937e-05,300,9192
+"radial","angle-based",119,0,0.392321535692861,300,9192
+"radial","Unadjusted energy",120,1,0.002,300,9192
+"radial","mean/variance",120,1,0.0141548709408826,300,9192
+"radial","residual",120,1,4.99975001249937e-05,300,9192
+"radial","angle-based",120,0,0.173165366926615,300,9192
+"radial","Unadjusted energy",121,1,0.002,300,9192
+"radial","mean/variance",121,1,0.000832639467110741,300,9192
+"radial","residual",121,1,4.99975001249937e-05,300,9192
+"radial","angle-based",121,0,0.283143371325735,300,9192
+"radial","Unadjusted energy",122,1,0.002,300,9192
+"radial","mean/variance",122,0,0.530391340549542,300,9192
+"radial","residual",122,1,4.99975001249937e-05,300,9192
+"radial","angle-based",122,0,0.420915816836633,300,9192
+"radial","Unadjusted energy",123,1,0.002,300,9192
+"radial","mean/variance",123,1,0.00499583680266445,300,9192
+"radial","residual",123,1,4.99975001249937e-05,300,9192
+"radial","angle-based",123,0,0.210957808438312,300,9192
+"radial","Unadjusted energy",124,1,0.002,300,9192
+"radial","mean/variance",124,0,0.124895920066611,300,9192
+"radial","residual",124,1,4.99975001249937e-05,300,9192
+"radial","angle-based",124,0,0.376324735052989,300,9192
+"radial","Unadjusted energy",125,1,0.002,300,9192
+"radial","mean/variance",125,1,0.000832639467110741,300,9192
+"radial","residual",125,1,4.99975001249937e-05,300,9192
+"radial","angle-based",125,0,0.489702059588082,300,9192
+"radial","Unadjusted energy",126,1,0.002,300,9192
+"radial","mean/variance",126,0,0.840133222314738,300,9192
+"radial","residual",126,1,4.99975001249937e-05,300,9192
+"radial","angle-based",126,0,0.58628274345131,300,9192
+"radial","Unadjusted energy",127,1,0.002,300,9192
+"radial","mean/variance",127,0,0.093255620316403,300,9192
+"radial","residual",127,1,4.99975001249937e-05,300,9192
+"radial","angle-based",127,0,0.243951209758048,300,9192
+"radial","Unadjusted energy",128,1,0.002,300,9192
+"radial","mean/variance",128,0,0.878434637801832,300,9192
+"radial","residual",128,1,4.99975001249937e-05,300,9192
+"radial","angle-based",128,0,0.247750449910018,300,9192
+"radial","Unadjusted energy",129,1,0.002,300,9192
+"radial","mean/variance",129,0,0.65195670274771,300,9192
+"radial","residual",129,1,4.99975001249937e-05,300,9192
+"radial","angle-based",129,0,0.522295540891822,300,9192
+"radial","Unadjusted energy",130,1,0.002,300,9192
+"radial","mean/variance",130,1,0.000832639467110741,300,9192
+"radial","residual",130,1,4.99975001249937e-05,300,9192
+"radial","angle-based",130,0,0.127574485102979,300,9192
+"radial","Unadjusted energy",131,1,0.002,300,9192
+"radial","mean/variance",131,0,0.800166527893422,300,9192
+"radial","residual",131,1,4.99975001249937e-05,300,9192
+"radial","angle-based",131,0,0.320335932813437,300,9192
+"radial","Unadjusted energy",132,1,0.002,300,9192
+"radial","mean/variance",132,0,0.154038301415487,300,9192
+"radial","residual",132,1,4.99975001249937e-05,300,9192
+"radial","angle-based",132,1,0.0361927614477105,300,9192
+"radial","Unadjusted energy",133,1,0.002,300,9192
+"radial","mean/variance",133,0,0.237302248126561,300,9192
+"radial","residual",133,1,4.99975001249937e-05,300,9192
+"radial","angle-based",133,0,0.328934213157369,300,9192
+"radial","Unadjusted energy",134,1,0.002,300,9192
+"radial","mean/variance",134,0,0.638634471273938,300,9192
+"radial","residual",134,1,4.99975001249937e-05,300,9192
+"radial","angle-based",134,0,0.26994601079784,300,9192
+"radial","Unadjusted energy",135,1,0.002,300,9192
+"radial","mean/variance",135,0,0.159866777685262,300,9192
+"radial","residual",135,1,4.99975001249937e-05,300,9192
+"radial","angle-based",135,0,0.455108978204359,300,9192
+"radial","Unadjusted energy",136,1,0.002,300,9192
+"radial","mean/variance",136,0,0.724396336386345,300,9192
+"radial","residual",136,1,4.99975001249937e-05,300,9192
+"radial","angle-based",136,0,0.578684263147371,300,9192
+"radial","Unadjusted energy",137,1,0.002,300,9192
+"radial","mean/variance",137,0,0.850124895920067,300,9192
+"radial","residual",137,1,4.99975001249937e-05,300,9192
+"radial","angle-based",137,0,0.475504899020196,300,9192
+"radial","Unadjusted energy",138,1,0.002,300,9192
+"radial","mean/variance",138,0,0.492922564529559,300,9192
+"radial","residual",138,1,4.99975001249937e-05,300,9192
+"radial","angle-based",138,0,0.471905618876225,300,9192
+"radial","Unadjusted energy",139,1,0.002,300,9192
+"radial","mean/variance",139,1,0.0141548709408826,300,9192
+"radial","residual",139,1,4.99975001249937e-05,300,9192
+"radial","angle-based",139,0,0.358528294341132,300,9192
+"radial","Unadjusted energy",140,1,0.002,300,9192
+"radial","mean/variance",140,1,0.019150707743547,300,9192
+"radial","residual",140,1,4.99975001249937e-05,300,9192
+"radial","angle-based",140,0,0.263547290541892,300,9192
+"radial","Unadjusted energy",141,1,0.002,300,9192
+"radial","mean/variance",141,0,0.810990840965862,300,9192
+"radial","residual",141,1,4.99975001249937e-05,300,9192
+"radial","angle-based",141,0,0.574885022995401,300,9192
+"radial","Unadjusted energy",142,1,0.002,300,9192
+"radial","mean/variance",142,0,0.611157368859284,300,9192
+"radial","residual",142,1,4.99975001249937e-05,300,9192
+"radial","angle-based",142,0,0.115976804639072,300,9192
+"radial","Unadjusted energy",143,1,0.002,300,9192
+"radial","mean/variance",143,1,0.00166527893422148,300,9192
+"radial","residual",143,1,4.99975001249937e-05,300,9192
+"radial","angle-based",143,0,0.62247550489902,300,9192
+"radial","Unadjusted energy",144,1,0.002,300,9192
+"radial","mean/variance",144,0,0.070774354704413,300,9192
+"radial","residual",144,1,4.99975001249937e-05,300,9192
+"radial","angle-based",144,0,0.0979804039192162,300,9192
+"radial","Unadjusted energy",145,1,0.002,300,9192
+"radial","mean/variance",145,1,0.00915903413821815,300,9192
+"radial","residual",145,1,4.99975001249937e-05,300,9192
+"radial","angle-based",145,0,0.299540091981604,300,9192
+"radial","Unadjusted energy",146,1,0.002,300,9192
+"radial","mean/variance",146,0,0.407993338884263,300,9192
+"radial","residual",146,1,4.99975001249937e-05,300,9192
+"radial","angle-based",146,0,0.340531893621276,300,9192
+"radial","Unadjusted energy",147,1,0.002,300,9192
+"radial","mean/variance",147,0,0.926727726894255,300,9192
+"radial","residual",147,1,4.99975001249937e-05,300,9192
+"radial","angle-based",147,0,0.32753449310138,300,9192
+"radial","Unadjusted energy",148,1,0.002,300,9192
+"radial","mean/variance",148,1,0.0116569525395504,300,9192
+"radial","residual",148,1,4.99975001249937e-05,300,9192
+"radial","angle-based",148,1,0.000399920015996801,300,9192
+"radial","Unadjusted energy",149,1,0.002,300,9192
+"radial","mean/variance",149,0,0.582847626977519,300,9192
+"radial","residual",149,1,4.99975001249937e-05,300,9192
+"radial","angle-based",149,0,0.197160567886423,300,9192
+"radial","Unadjusted energy",150,1,0.002,300,9192
+"radial","mean/variance",150,0,0.172356369691923,300,9192
+"radial","residual",150,1,4.99975001249937e-05,300,9192
+"radial","angle-based",150,0,0.351329734053189,300,9192
+"radial","Unadjusted energy",151,1,0.002,300,9192
+"radial","mean/variance",151,1,0.0158201498751041,300,9192
+"radial","residual",151,1,4.99975001249937e-05,300,9192
+"radial","angle-based",151,0,0.666666666666667,300,9192
+"radial","Unadjusted energy",152,1,0.002,300,9192
+"radial","mean/variance",152,1,0.00333055786844296,300,9192
+"radial","residual",152,1,4.99975001249937e-05,300,9192
+"radial","angle-based",152,0,0.435112977404519,300,9192
+"radial","Unadjusted energy",153,1,0.002,300,9192
+"radial","mean/variance",153,0,0.215653621981682,300,9192
+"radial","residual",153,1,4.99975001249937e-05,300,9192
+"radial","angle-based",153,0,0.244551089782044,300,9192
+"radial","Unadjusted energy",154,1,0.002,300,9192
+"radial","mean/variance",154,0,0.591174021648626,300,9192
+"radial","residual",154,1,4.99975001249937e-05,300,9192
+"radial","angle-based",154,0,0.299540091981604,300,9192
+"radial","Unadjusted energy",155,1,0.002,300,9192
+"radial","mean/variance",155,0,0.69691923397169,300,9192
+"radial","residual",155,1,4.99975001249937e-05,300,9192
+"radial","angle-based",155,0,0.213557288542292,300,9192
+"radial","Unadjusted energy",156,1,0.002,300,9192
+"radial","mean/variance",156,0,0.320566194837635,300,9192
+"radial","residual",156,1,4.99975001249937e-05,300,9192
+"radial","angle-based",156,0,0.223555288942212,300,9192
+"radial","Unadjusted energy",157,1,0.002,300,9192
+"radial","mean/variance",157,0,0.822647793505412,300,9192
+"radial","residual",157,1,4.99975001249937e-05,300,9192
+"radial","angle-based",157,0,0.0973805238952209,300,9192
+"radial","Unadjusted energy",158,1,0.002,300,9192
+"radial","mean/variance",158,1,0.00416319733555371,300,9192
+"radial","residual",158,1,4.99975001249937e-05,300,9192
+"radial","angle-based",158,0,0.490101979604079,300,9192
+"radial","Unadjusted energy",159,1,0.002,300,9192
+"radial","mean/variance",159,0,0.855120732722731,300,9192
+"radial","residual",159,1,4.99975001249937e-05,300,9192
+"radial","angle-based",159,0,0.347930413917217,300,9192
+"radial","Unadjusted energy",160,1,0.002,300,9192
+"radial","mean/variance",160,1,0.00249791840133222,300,9192
+"radial","residual",160,1,4.99975001249937e-05,300,9192
+"radial","angle-based",160,0,0.179764047190562,300,9192
+"radial","Unadjusted energy",161,1,0.002,300,9192
+"radial","mean/variance",161,0,0.857618651124063,300,9192
+"radial","residual",161,1,4.99975001249937e-05,300,9192
+"radial","angle-based",161,0,0.352129574085183,300,9192
+"radial","Unadjusted energy",162,1,0.002,300,9192
+"radial","mean/variance",162,0,0.776019983347211,300,9192
+"radial","residual",162,1,4.99975001249937e-05,300,9192
+"radial","angle-based",162,0,0.510297940411918,300,9192
+"radial","Unadjusted energy",163,1,0.002,300,9192
+"radial","mean/variance",163,1,0.0349708576186511,300,9192
+"radial","residual",163,1,4.99975001249937e-05,300,9192
+"radial","angle-based",163,0,0.376924615076985,300,9192
+"radial","Unadjusted energy",164,1,0.002,300,9192
+"radial","mean/variance",164,0,0.119067443796836,300,9192
+"radial","residual",164,1,4.99975001249937e-05,300,9192
+"radial","angle-based",164,0,0.811637672465507,300,9192
+"radial","Unadjusted energy",165,1,0.002,300,9192
+"radial","mean/variance",165,0,0.835137385512073,300,9192
+"radial","residual",165,1,4.99975001249937e-05,300,9192
+"radial","angle-based",165,0,0.355928814237153,300,9192
+"radial","Unadjusted energy",166,1,0.002,300,9192
+"radial","mean/variance",166,0,0.712739383846794,300,9192
+"radial","residual",166,1,4.99975001249937e-05,300,9192
+"radial","angle-based",166,1,0.0367926414717057,300,9192
+"radial","Unadjusted energy",167,1,0.002,300,9192
+"radial","mean/variance",167,0,0.0574521232306411,300,9192
+"radial","residual",167,1,4.99975001249937e-05,300,9192
+"radial","angle-based",167,0,0.40251949610078,300,9192
+"radial","Unadjusted energy",168,1,0.002,300,9192
+"radial","mean/variance",168,1,0.04496253122398,300,9192
+"radial","residual",168,1,4.99975001249937e-05,300,9192
+"radial","angle-based",168,0,0.491101779644071,300,9192
+"radial","Unadjusted energy",169,1,0.002,300,9192
+"radial","mean/variance",169,0,0.272273105745212,300,9192
+"radial","residual",169,1,4.99975001249937e-05,300,9192
+"radial","angle-based",169,0,0.53129374125175,300,9192
+"radial","Unadjusted energy",170,1,0.002,300,9192
+"radial","mean/variance",170,0,0.633638634471274,300,9192
+"radial","residual",170,1,4.99975001249937e-05,300,9192
+"radial","angle-based",170,0,0.490101979604079,300,9192
+"radial","Unadjusted energy",171,1,0.002,300,9192
+"radial","mean/variance",171,0,0.378018318068276,300,9192
+"radial","residual",171,1,4.99975001249937e-05,300,9192
+"radial","angle-based",171,0,0.501699660067986,300,9192
+"radial","Unadjusted energy",172,1,0.002,300,9192
+"radial","mean/variance",172,0,0.19067443796836,300,9192
+"radial","residual",172,1,4.99975001249937e-05,300,9192
+"radial","angle-based",172,0,0.274545090981804,300,9192
+"radial","Unadjusted energy",173,1,0.002,300,9192
+"radial","mean/variance",173,0,0.29225645295587,300,9192
+"radial","residual",173,1,4.99975001249937e-05,300,9192
+"radial","angle-based",173,0,0.182563487302539,300,9192
+"radial","Unadjusted energy",174,1,0.002,300,9192
+"radial","mean/variance",174,1,0.000832639467110741,300,9192
+"radial","residual",174,1,4.99975001249937e-05,300,9192
+"radial","angle-based",174,1,0.0319936012797441,300,9192
+"radial","Unadjusted energy",175,1,0.002,300,9192
+"radial","mean/variance",175,0,0.648626144879267,300,9192
+"radial","residual",175,1,4.99975001249937e-05,300,9192
+"radial","angle-based",175,1,0.00839832033593281,300,9192
+"radial","Unadjusted energy",176,1,0.002,300,9192
+"radial","mean/variance",176,0,0.911740216486261,300,9192
+"radial","residual",176,1,4.99975001249937e-05,300,9192
+"radial","angle-based",176,0,0.327334533093381,300,9192
+"radial","Unadjusted energy",177,1,0.002,300,9192
+"radial","mean/variance",177,0,0.392173189009159,300,9192
+"radial","residual",177,1,4.99975001249937e-05,300,9192
+"radial","angle-based",177,0,0.149370125974805,300,9192
+"radial","Unadjusted energy",178,1,0.002,300,9192
+"radial","mean/variance",178,0,0.599500416319734,300,9192
+"radial","residual",178,1,4.99975001249937e-05,300,9192
+"radial","angle-based",178,0,0.143171365726855,300,9192
+"radial","Unadjusted energy",179,1,0.002,300,9192
+"radial","mean/variance",179,0,0.178184845961699,300,9192
+"radial","residual",179,1,4.99975001249937e-05,300,9192
+"radial","angle-based",179,0,0.125374925014997,300,9192
+"radial","Unadjusted energy",180,1,0.002,300,9192
+"radial","mean/variance",180,0,0.839300582847627,300,9192
+"radial","residual",180,1,4.99975001249937e-05,300,9192
+"radial","angle-based",180,0,0.244551089782044,300,9192
+"radial","Unadjusted energy",181,1,0.002,300,9192
+"radial","mean/variance",181,0,0.586178184845962,300,9192
+"radial","residual",181,1,4.99975001249937e-05,300,9192
+"radial","angle-based",181,0,0.416316736652669,300,9192
+"radial","Unadjusted energy",182,1,0.002,300,9192
+"radial","mean/variance",182,0,0.486261448792673,300,9192
+"radial","residual",182,1,4.99975001249937e-05,300,9192
+"radial","angle-based",182,0,0.194761047790442,300,9192
+"radial","Unadjusted energy",183,1,0.002,300,9192
+"radial","mean/variance",183,1,0.000832639467110741,300,9192
+"radial","residual",183,1,4.99975001249937e-05,300,9192
+"radial","angle-based",183,0,0.398520295940812,300,9192
+"radial","Unadjusted energy",184,1,0.002,300,9192
+"radial","mean/variance",184,0,0.149042464612823,300,9192
+"radial","residual",184,1,4.99975001249937e-05,300,9192
+"radial","angle-based",184,0,0.295140971805639,300,9192
+"radial","Unadjusted energy",185,1,0.002,300,9192
+"radial","mean/variance",185,0,0.840133222314738,300,9192
+"radial","residual",185,1,4.99975001249937e-05,300,9192
+"radial","angle-based",185,0,0.232153569286143,300,9192
+"radial","Unadjusted energy",186,1,0.002,300,9192
+"radial","mean/variance",186,0,0.323064113238968,300,9192
+"radial","residual",186,1,4.99975001249937e-05,300,9192
+"radial","angle-based",186,0,0.499300139972006,300,9192
+"radial","Unadjusted energy",187,1,0.002,300,9192
+"radial","mean/variance",187,0,0.502081598667777,300,9192
+"radial","residual",187,1,4.99975001249937e-05,300,9192
+"radial","angle-based",187,0,0.14877024595081,300,9192
+"radial","Unadjusted energy",188,1,0.002,300,9192
+"radial","mean/variance",188,0,0.375520399666944,300,9192
+"radial","residual",188,1,4.99975001249937e-05,300,9192
+"radial","angle-based",188,0,0.464507098580284,300,9192
+"radial","Unadjusted energy",189,1,0.002,300,9192
+"radial","mean/variance",189,0,0.121565362198168,300,9192
+"radial","residual",189,1,4.99975001249937e-05,300,9192
+"radial","angle-based",189,0,0.70745850829834,300,9192
+"radial","Unadjusted energy",190,1,0.002,300,9192
+"radial","mean/variance",190,0,0.74104912572856,300,9192
+"radial","residual",190,1,4.99975001249937e-05,300,9192
+"radial","angle-based",190,0,0.316936612677464,300,9192
+"radial","Unadjusted energy",191,1,0.002,300,9192
+"radial","mean/variance",191,0,0.680266444629475,300,9192
+"radial","residual",191,1,4.99975001249937e-05,300,9192
+"radial","angle-based",191,0,0.182363527294541,300,9192
+"radial","Unadjusted energy",192,1,0.002,300,9192
+"radial","mean/variance",192,0,0.328892589508743,300,9192
+"radial","residual",192,1,4.99975001249937e-05,300,9192
+"radial","angle-based",192,0,0.335932813437313,300,9192
+"radial","Unadjusted energy",193,1,0.002,300,9192
+"radial","mean/variance",193,0,0.171523730224813,300,9192
+"radial","residual",193,1,4.99975001249937e-05,300,9192
+"radial","angle-based",193,0,0.798640271945611,300,9192
+"radial","Unadjusted energy",194,1,0.002,300,9192
+"radial","mean/variance",194,1,0.0116569525395504,300,9192
+"radial","residual",194,1,4.99975001249937e-05,300,9192
+"radial","angle-based",194,0,0.26754649070186,300,9192
+"radial","Unadjusted energy",195,1,0.002,300,9192
+"radial","mean/variance",195,1,0.000832639467110741,300,9192
+"radial","residual",195,1,4.99975001249937e-05,300,9192
+"radial","angle-based",195,0,0.634673065386923,300,9192
+"radial","Unadjusted energy",196,1,0.002,300,9192
+"radial","mean/variance",196,1,0.0424646128226478,300,9192
+"radial","residual",196,1,4.99975001249937e-05,300,9192
+"radial","angle-based",196,0,0.483503299340132,300,9192
+"radial","Unadjusted energy",197,1,0.002,300,9192
+"radial","mean/variance",197,0,0.149042464612823,300,9192
+"radial","residual",197,1,4.99975001249937e-05,300,9192
+"radial","angle-based",197,0,0.335132973405319,300,9192
+"radial","Unadjusted energy",198,1,0.002,300,9192
+"radial","mean/variance",198,1,0.00666111573688593,300,9192
+"radial","residual",198,1,4.99975001249937e-05,300,9192
+"radial","angle-based",198,0,0.227754449110178,300,9192
+"radial","Unadjusted energy",199,1,0.002,300,9192
+"radial","mean/variance",199,0,0.261448792672773,300,9192
+"radial","residual",199,1,4.99975001249937e-05,300,9192
+"radial","angle-based",199,0,0.343931213757249,300,9192
+"radial","Unadjusted energy",200,1,0.002,300,9192
+"radial","mean/variance",200,1,0.000832639467110741,300,9192
+"radial","residual",200,1,4.99975001249937e-05,300,9192
+"radial","angle-based",200,0,0.222355528894221,300,9192
+"directional","Unadjusted energy",1,1,0.002,300,9192
+"directional","mean/variance",1,0,0.38218151540383,300,9192
+"directional","residual",1,0,0.396830158492075,300,9192
+"directional","angle-based",1,1,0.0011997600479904,300,9192
+"directional","Unadjusted energy",2,1,0.002,300,9192
+"directional","mean/variance",2,0,0.293921731890092,300,9192
+"directional","residual",2,0,0.145392730363482,300,9192
+"directional","angle-based",2,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",3,1,0.002,300,9192
+"directional","mean/variance",3,0,0.660283097418818,300,9192
+"directional","residual",3,0,0.776261186940653,300,9192
+"directional","angle-based",3,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",4,1,0.002,300,9192
+"directional","mean/variance",4,0,0.745212323064113,300,9192
+"directional","residual",4,0,0.962501874906255,300,9192
+"directional","angle-based",4,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",5,1,0.002,300,9192
+"directional","mean/variance",5,0,0.659450457951707,300,9192
+"directional","residual",5,0,0.302084895755212,300,9192
+"directional","angle-based",5,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",6,1,0.002,300,9192
+"directional","mean/variance",6,0,0.497918401332223,300,9192
+"directional","residual",6,0,0.229688515574221,300,9192
+"directional","angle-based",6,1,0.001999600079984,300,9192
+"directional","Unadjusted energy",7,1,0.002,300,9192
+"directional","mean/variance",7,0,0.255620316402997,300,9192
+"directional","residual",7,0,0.631818409079546,300,9192
+"directional","angle-based",7,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",8,1,0.002,300,9192
+"directional","mean/variance",8,0,0.62947543713572,300,9192
+"directional","residual",8,0,0.628868556572171,300,9192
+"directional","angle-based",8,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",9,1,0.002,300,9192
+"directional","mean/variance",9,0,0.727726894254788,300,9192
+"directional","residual",9,0,0.627468626568672,300,9192
+"directional","angle-based",9,1,0.00419916016796641,300,9192
+"directional","Unadjusted energy",10,1,0.002,300,9192
+"directional","mean/variance",10,0,0.20233139050791,300,9192
+"directional","residual",10,0,0.244237788110594,300,9192
+"directional","angle-based",10,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",11,1,0.002,300,9192
+"directional","mean/variance",11,0,0.399666944213156,300,9192
+"directional","residual",11,0,0.532073396330183,300,9192
+"directional","angle-based",11,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",12,1,0.002,300,9192
+"directional","mean/variance",12,0,0.692756036636137,300,9192
+"directional","residual",12,0,0.168691565421729,300,9192
+"directional","angle-based",12,1,0.000799840031993601,300,9192
+"directional","Unadjusted energy",13,1,0.002,300,9192
+"directional","mean/variance",13,0,0.209825145711907,300,9192
+"directional","residual",13,0,0.493575321233938,300,9192
+"directional","angle-based",13,1,0.0107978404319136,300,9192
+"directional","Unadjusted energy",14,1,0.002,300,9192
+"directional","mean/variance",14,0,0.906744379683597,300,9192
+"directional","residual",14,0,0.477426128693565,300,9192
+"directional","angle-based",14,1,0.000999800039992002,300,9192
+"directional","Unadjusted energy",15,1,0.002,300,9192
+"directional","mean/variance",15,0,0.0732722731057452,300,9192
+"directional","residual",15,0,0.662666866656667,300,9192
+"directional","angle-based",15,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",16,1,0.002,300,9192
+"directional","mean/variance",16,0,0.303913405495421,300,9192
+"directional","residual",16,0,0.589720513974301,300,9192
+"directional","angle-based",16,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",17,1,0.002,300,9192
+"directional","mean/variance",17,0,0.712739383846794,300,9192
+"directional","residual",17,0,0.187190640467977,300,9192
+"directional","angle-based",17,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",18,1,0.002,300,9192
+"directional","mean/variance",18,0,0.501248959200666,300,9192
+"directional","residual",18,0,0.883905804709765,300,9192
+"directional","angle-based",18,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",19,1,0.002,300,9192
+"directional","mean/variance",19,0,0.301415487094088,300,9192
+"directional","residual",19,0,0.933303334833258,300,9192
+"directional","angle-based",19,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",20,1,0.002,300,9192
+"directional","mean/variance",20,0,0.328892589508743,300,9192
+"directional","residual",20,0,0.967601619919004,300,9192
+"directional","angle-based",20,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",21,1,0.002,300,9192
+"directional","mean/variance",21,0,0.0807660283097419,300,9192
+"directional","residual",21,0,0.551922403879806,300,9192
+"directional","angle-based",21,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",22,1,0.002,300,9192
+"directional","mean/variance",22,0,0.954204829308909,300,9192
+"directional","residual",22,0,0.163541822908855,300,9192
+"directional","angle-based",22,1,0.00919816036792642,300,9192
+"directional","Unadjusted energy",23,1,0.002,300,9192
+"directional","mean/variance",23,0,0.844296419650291,300,9192
+"directional","residual",23,0,0.825458727063647,300,9192
+"directional","angle-based",23,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",24,1,0.002,300,9192
+"directional","mean/variance",24,0,0.344712739383847,300,9192
+"directional","residual",24,0,0.381130943452827,300,9192
+"directional","angle-based",24,1,0.00539892021595681,300,9192
+"directional","Unadjusted energy",25,1,0.002,300,9192
+"directional","mean/variance",25,0,0.926727726894255,300,9192
+"directional","residual",25,0,0.364031798410079,300,9192
+"directional","angle-based",25,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",26,1,0.002,300,9192
+"directional","mean/variance",26,0,0.822647793505412,300,9192
+"directional","residual",26,0,0.64236788160592,300,9192
+"directional","angle-based",26,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",27,1,0.002,300,9192
+"directional","mean/variance",27,0,0.419650291423813,300,9192
+"directional","residual",27,0,0.774361281935903,300,9192
+"directional","angle-based",27,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",28,1,0.002,300,9192
+"directional","mean/variance",28,0,0.266444629475437,300,9192
+"directional","residual",28,0,0.295785210739463,300,9192
+"directional","angle-based",28,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",29,1,0.002,300,9192
+"directional","mean/variance",29,0,0.593671940049958,300,9192
+"directional","residual",29,0,0.96285185740713,300,9192
+"directional","angle-based",29,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",30,1,0.002,300,9192
+"directional","mean/variance",30,0,0.1240632805995,300,9192
+"directional","residual",30,0,0.730963451827409,300,9192
+"directional","angle-based",30,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",31,1,0.002,300,9192
+"directional","mean/variance",31,0,0.289758534554538,300,9192
+"directional","residual",31,0,0.36003199840008,300,9192
+"directional","angle-based",31,1,0.0013997200559888,300,9192
+"directional","Unadjusted energy",32,1,0.002,300,9192
+"directional","mean/variance",32,0,0.566194837635304,300,9192
+"directional","residual",32,0,0.540822958852057,300,9192
+"directional","angle-based",32,1,0.00679864027194561,300,9192
+"directional","Unadjusted energy",33,1,0.002,300,9192
+"directional","mean/variance",33,0,0.19150707743547,300,9192
+"directional","residual",33,0,0.304084795760212,300,9192
+"directional","angle-based",33,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",34,1,0.002,300,9192
+"directional","mean/variance",34,1,0.00249791840133222,300,9192
+"directional","residual",34,0,0.965051747412629,300,9192
+"directional","angle-based",34,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",35,1,0.002,300,9192
+"directional","mean/variance",35,0,0.750208159866778,300,9192
+"directional","residual",35,0,0.305484725763712,300,9192
+"directional","angle-based",35,1,0.0015996800639872,300,9192
+"directional","Unadjusted energy",36,1,0.002,300,9192
+"directional","mean/variance",36,0,0.457119067443797,300,9192
+"directional","residual",36,0,0.563221838908055,300,9192
+"directional","angle-based",36,1,0.00419916016796641,300,9192
+"directional","Unadjusted energy",37,1,0.002,300,9192
+"directional","mean/variance",37,0,0.433805162364696,300,9192
+"directional","residual",37,1,0.0447977601119944,300,9192
+"directional","angle-based",37,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",38,1,0.002,300,9192
+"directional","mean/variance",38,0,0.21398834304746,300,9192
+"directional","residual",38,0,0.095745212739363,300,9192
+"directional","angle-based",38,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",39,1,0.002,300,9192
+"directional","mean/variance",39,0,0.936719400499584,300,9192
+"directional","residual",39,0,0.828158592070396,300,9192
+"directional","angle-based",39,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",40,1,0.002,300,9192
+"directional","mean/variance",40,0,0.218984179850125,300,9192
+"directional","residual",40,0,0.417679116044198,300,9192
+"directional","angle-based",40,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",41,1,0.002,300,9192
+"directional","mean/variance",41,0,0.117402164862614,300,9192
+"directional","residual",41,0,0.394130293485326,300,9192
+"directional","angle-based",41,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",42,1,0.002,300,9192
+"directional","mean/variance",42,0,0.306411323896753,300,9192
+"directional","residual",42,0,0.570421478926054,300,9192
+"directional","angle-based",42,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",43,1,0.002,300,9192
+"directional","mean/variance",43,0,0.734388009991674,300,9192
+"directional","residual",43,0,0.227688615569222,300,9192
+"directional","angle-based",43,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",44,1,0.002,300,9192
+"directional","mean/variance",44,1,0.0283097418817652,300,9192
+"directional","residual",44,0,0.16379181040948,300,9192
+"directional","angle-based",44,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",45,1,0.002,300,9192
+"directional","mean/variance",45,0,0.978351373855121,300,9192
+"directional","residual",45,0,0.489875506224689,300,9192
+"directional","angle-based",45,1,0.000399920015996801,300,9192
+"directional","Unadjusted energy",46,1,0.002,300,9192
+"directional","mean/variance",46,0,0.885928393005828,300,9192
+"directional","residual",46,0,0.71836408179591,300,9192
+"directional","angle-based",46,1,0.000399920015996801,300,9192
+"directional","Unadjusted energy",47,1,0.002,300,9192
+"directional","mean/variance",47,0,0.230641132389675,300,9192
+"directional","residual",47,0,0.807709614519274,300,9192
+"directional","angle-based",47,1,0.000399920015996801,300,9192
+"directional","Unadjusted energy",48,1,0.002,300,9192
+"directional","mean/variance",48,0,0.793505412156536,300,9192
+"directional","residual",48,0,0.0633468326583671,300,9192
+"directional","angle-based",48,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",49,1,0.002,300,9192
+"directional","mean/variance",49,1,0.00915903413821815,300,9192
+"directional","residual",49,0,0.352382380880956,300,9192
+"directional","angle-based",49,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",50,1,0.002,300,9192
+"directional","mean/variance",50,0,0.424646128226478,300,9192
+"directional","residual",50,0,0.776961151942403,300,9192
+"directional","angle-based",50,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",51,1,0.002,300,9192
+"directional","mean/variance",51,0,0.625312239800166,300,9192
+"directional","residual",51,0,0.213289335533223,300,9192
+"directional","angle-based",51,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",52,1,0.002,300,9192
+"directional","mean/variance",52,0,0.368026644462948,300,9192
+"directional","residual",52,0,0.264836758162092,300,9192
+"directional","angle-based",52,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",53,1,0.002,300,9192
+"directional","mean/variance",53,0,0.788509575353872,300,9192
+"directional","residual",53,0,0.362681865906705,300,9192
+"directional","angle-based",53,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",54,1,0.002,300,9192
+"directional","mean/variance",54,0,0.228143213988343,300,9192
+"directional","residual",54,0,0.732113394330283,300,9192
+"directional","angle-based",54,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",55,1,0.002,300,9192
+"directional","mean/variance",55,0,0.56119900083264,300,9192
+"directional","residual",55,0,0.07969601519924,300,9192
+"directional","angle-based",55,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",56,1,0.002,300,9192
+"directional","mean/variance",56,0,0.681099084096586,300,9192
+"directional","residual",56,0,0.629918504074796,300,9192
+"directional","angle-based",56,1,0.0013997200559888,300,9192
+"directional","Unadjusted energy",57,1,0.002,300,9192
+"directional","mean/variance",57,0,0.672772689425479,300,9192
+"directional","residual",57,0,0.577221138943053,300,9192
+"directional","angle-based",57,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",58,1,0.002,300,9192
+"directional","mean/variance",58,0,0.474604496253122,300,9192
+"directional","residual",58,0,0.364231788410579,300,9192
+"directional","angle-based",58,1,0.0181963607278544,300,9192
+"directional","Unadjusted energy",59,1,0.002,300,9192
+"directional","mean/variance",59,0,0.616985845129059,300,9192
+"directional","residual",59,0,0.336833158342083,300,9192
+"directional","angle-based",59,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",60,1,0.002,300,9192
+"directional","mean/variance",60,0,0.845129059117402,300,9192
+"directional","residual",60,0,0.560421978901055,300,9192
+"directional","angle-based",60,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",61,1,0.002,300,9192
+"directional","mean/variance",61,0,0.841798501248959,300,9192
+"directional","residual",61,0,0.326583670816459,300,9192
+"directional","angle-based",61,1,0.000399920015996801,300,9192
+"directional","Unadjusted energy",62,1,0.002,300,9192
+"directional","mean/variance",62,0,0.164862614487927,300,9192
+"directional","residual",62,0,0.995000249987501,300,9192
+"directional","angle-based",62,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",63,1,0.002,300,9192
+"directional","mean/variance",63,0,0.777685262281432,300,9192
+"directional","residual",63,1,0.0368981550922454,300,9192
+"directional","angle-based",63,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",64,1,0.002,300,9192
+"directional","mean/variance",64,0,0.813488759367194,300,9192
+"directional","residual",64,0,0.103244837758112,300,9192
+"directional","angle-based",64,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",65,1,0.002,300,9192
+"directional","mean/variance",65,0,0.848459616985845,300,9192
+"directional","residual",65,0,0.551822408879556,300,9192
+"directional","angle-based",65,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",66,1,0.002,300,9192
+"directional","mean/variance",66,0,0.683597002497918,300,9192
+"directional","residual",66,0,0.958902054897255,300,9192
+"directional","angle-based",66,1,0.000399920015996801,300,9192
+"directional","Unadjusted energy",67,1,0.002,300,9192
+"directional","mean/variance",67,0,0.164862614487927,300,9192
+"directional","residual",67,0,0.959002049897505,300,9192
+"directional","angle-based",67,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",68,1,0.002,300,9192
+"directional","mean/variance",68,0,0.264779350541216,300,9192
+"directional","residual",68,0,0.557522123893805,300,9192
+"directional","angle-based",68,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",69,1,0.002,300,9192
+"directional","mean/variance",69,0,0.0882597835137385,300,9192
+"directional","residual",69,0,0.837058147092645,300,9192
+"directional","angle-based",69,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",70,1,0.002,300,9192
+"directional","mean/variance",70,1,0.0291423813488759,300,9192
+"directional","residual",70,0,0.843057847107645,300,9192
+"directional","angle-based",70,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",71,1,0.002,300,9192
+"directional","mean/variance",71,0,0.392173189009159,300,9192
+"directional","residual",71,0,0.349132543372831,300,9192
+"directional","angle-based",71,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",72,1,0.002,300,9192
+"directional","mean/variance",72,0,0.930890924229808,300,9192
+"directional","residual",72,0,0.984800759962002,300,9192
+"directional","angle-based",72,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",73,1,0.002,300,9192
+"directional","mean/variance",73,0,0.251457119067444,300,9192
+"directional","residual",73,0,0.585820708964552,300,9192
+"directional","angle-based",73,1,0.000399920015996801,300,9192
+"directional","Unadjusted energy",74,1,0.002,300,9192
+"directional","mean/variance",74,0,0.83180682764363,300,9192
+"directional","residual",74,0,0.524673766311684,300,9192
+"directional","angle-based",74,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",75,1,0.002,300,9192
+"directional","mean/variance",75,0,0.477102414654455,300,9192
+"directional","residual",75,0,0.667266636668167,300,9192
+"directional","angle-based",75,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",76,1,0.002,300,9192
+"directional","mean/variance",76,0,0.508742714404663,300,9192
+"directional","residual",76,0,0.136293185340733,300,9192
+"directional","angle-based",76,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",77,1,0.002,300,9192
+"directional","mean/variance",77,0,0.663613655287261,300,9192
+"directional","residual",77,1,0.00739963001849908,300,9192
+"directional","angle-based",77,1,0.0317936412717457,300,9192
+"directional","Unadjusted energy",78,1,0.002,300,9192
+"directional","mean/variance",78,0,0.315570358034971,300,9192
+"directional","residual",78,0,0.329983500824959,300,9192
+"directional","angle-based",78,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",79,1,0.002,300,9192
+"directional","mean/variance",79,0,0.868442964196503,300,9192
+"directional","residual",79,0,0.791160441977901,300,9192
+"directional","angle-based",79,1,0.0015996800639872,300,9192
+"directional","Unadjusted energy",80,1,0.002,300,9192
+"directional","mean/variance",80,0,0.53955037468776,300,9192
+"directional","residual",80,0,0.23648817559122,300,9192
+"directional","angle-based",80,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",81,1,0.002,300,9192
+"directional","mean/variance",81,0,0.577019150707744,300,9192
+"directional","residual",81,0,0.127243637818109,300,9192
+"directional","angle-based",81,1,0.000799840031993601,300,9192
+"directional","Unadjusted energy",82,1,0.002,300,9192
+"directional","mean/variance",82,0,0.39300582847627,300,9192
+"directional","residual",82,0,0.994950252487376,300,9192
+"directional","angle-based",82,1,0.0027994401119776,300,9192
+"directional","Unadjusted energy",83,1,0.002,300,9192
+"directional","mean/variance",83,0,0.742714404662781,300,9192
+"directional","residual",83,0,0.255137243137843,300,9192
+"directional","angle-based",83,1,0.000399920015996801,300,9192
+"directional","Unadjusted energy",84,1,0.002,300,9192
+"directional","mean/variance",84,0,0.12323064113239,300,9192
+"directional","residual",84,0,0.728963551822409,300,9192
+"directional","angle-based",84,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",85,1,0.002,300,9192
+"directional","mean/variance",85,0,0.237302248126561,300,9192
+"directional","residual",85,0,0.39918004099795,300,9192
+"directional","angle-based",85,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",86,1,0.002,300,9192
+"directional","mean/variance",86,0,0.905911740216486,300,9192
+"directional","residual",86,0,0.612919354032298,300,9192
+"directional","angle-based",86,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",87,1,0.002,300,9192
+"directional","mean/variance",87,0,0.995004163197336,300,9192
+"directional","residual",87,0,0.431878406079696,300,9192
+"directional","angle-based",87,1,0.0017996400719856,300,9192
+"directional","Unadjusted energy",88,1,0.002,300,9192
+"directional","mean/variance",88,0,0.0990840965861782,300,9192
+"directional","residual",88,0,0.578021098945053,300,9192
+"directional","angle-based",88,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",89,1,0.002,300,9192
+"directional","mean/variance",89,0,0.777685262281432,300,9192
+"directional","residual",89,0,0.528473576321184,300,9192
+"directional","angle-based",89,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",90,1,0.002,300,9192
+"directional","mean/variance",90,0,0.263946711074105,300,9192
+"directional","residual",90,0,0.35893205339733,300,9192
+"directional","angle-based",90,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",91,1,0.002,300,9192
+"directional","mean/variance",91,0,0.162364696086595,300,9192
+"directional","residual",91,0,0.0581970901454927,300,9192
+"directional","angle-based",91,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",92,1,0.002,300,9192
+"directional","mean/variance",92,0,0.548709408825978,300,9192
+"directional","residual",92,0,0.391180440977951,300,9192
+"directional","angle-based",92,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",93,1,0.002,300,9192
+"directional","mean/variance",93,0,0.592839300582848,300,9192
+"directional","residual",93,0,0.430428478576071,300,9192
+"directional","angle-based",93,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",94,1,0.002,300,9192
+"directional","mean/variance",94,0,0.402164862614488,300,9192
+"directional","residual",94,0,0.153442327883606,300,9192
+"directional","angle-based",94,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",95,1,0.002,300,9192
+"directional","mean/variance",95,0,0.243963363863447,300,9192
+"directional","residual",95,0,0.984850757462127,300,9192
+"directional","angle-based",95,1,0.00339932013597281,300,9192
+"directional","Unadjusted energy",96,1,0.002,300,9192
+"directional","mean/variance",96,0,0.795170691090758,300,9192
+"directional","residual",96,0,0.924353782310884,300,9192
+"directional","angle-based",96,1,0.00359928014397121,300,9192
+"directional","Unadjusted energy",97,1,0.002,300,9192
+"directional","mean/variance",97,0,0.278934221482098,300,9192
+"directional","residual",97,0,0.593720313984301,300,9192
+"directional","angle-based",97,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",98,1,0.002,300,9192
+"directional","mean/variance",98,0,0.10158201498751,300,9192
+"directional","residual",98,0,0.114394280285986,300,9192
+"directional","angle-based",98,1,0.0017996400719856,300,9192
+"directional","Unadjusted energy",99,1,0.002,300,9192
+"directional","mean/variance",99,0,0.248126561199001,300,9192
+"directional","residual",99,0,0.315034248287586,300,9192
+"directional","angle-based",99,1,0.0027994401119776,300,9192
+"directional","Unadjusted energy",100,1,0.002,300,9192
+"directional","mean/variance",100,0,0.50541215653622,300,9192
+"directional","residual",100,0,0.588870556472176,300,9192
+"directional","angle-based",100,1,0.000799840031993601,300,9192
+"directional","Unadjusted energy",101,1,0.002,300,9192
+"directional","mean/variance",101,0,0.322231473771857,300,9192
+"directional","residual",101,0,0.423928803559822,300,9192
+"directional","angle-based",101,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",102,1,0.002,300,9192
+"directional","mean/variance",102,0,0.282264779350541,300,9192
+"directional","residual",102,0,0.568221588920554,300,9192
+"directional","angle-based",102,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",103,1,0.002,300,9192
+"directional","mean/variance",103,0,0.248126561199001,300,9192
+"directional","residual",103,1,0.0336983150842458,300,9192
+"directional","angle-based",103,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",104,1,0.002,300,9192
+"directional","mean/variance",104,0,0.83097418817652,300,9192
+"directional","residual",104,0,0.925503724813759,300,9192
+"directional","angle-based",104,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",105,1,0.002,300,9192
+"directional","mean/variance",105,0,0.587843463780183,300,9192
+"directional","residual",105,0,0.266236688165592,300,9192
+"directional","angle-based",105,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",106,1,0.002,300,9192
+"directional","mean/variance",106,0,0.321398834304746,300,9192
+"directional","residual",106,0,0.336833158342083,300,9192
+"directional","angle-based",106,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",107,1,0.002,300,9192
+"directional","mean/variance",107,0,0.429641965029142,300,9192
+"directional","residual",107,0,0.168541572921354,300,9192
+"directional","angle-based",107,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",108,1,0.002,300,9192
+"directional","mean/variance",108,0,0.0749375520399667,300,9192
+"directional","residual",108,0,0.555022248887556,300,9192
+"directional","angle-based",108,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",109,1,0.002,300,9192
+"directional","mean/variance",109,0,0.705245628642798,300,9192
+"directional","residual",109,0,0.799610019499025,300,9192
+"directional","angle-based",109,1,0.000799840031993601,300,9192
+"directional","Unadjusted energy",110,1,0.002,300,9192
+"directional","mean/variance",110,0,0.16819317235637,300,9192
+"directional","residual",110,0,0.377081145942703,300,9192
+"directional","angle-based",110,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",111,1,0.002,300,9192
+"directional","mean/variance",111,0,0.253955037468776,300,9192
+"directional","residual",111,0,0.124493775311234,300,9192
+"directional","angle-based",111,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",112,1,0.002,300,9192
+"directional","mean/variance",112,0,0.621981681931724,300,9192
+"directional","residual",112,0,0.188590570471476,300,9192
+"directional","angle-based",112,1,0.000999800039992002,300,9192
+"directional","Unadjusted energy",113,1,0.002,300,9192
+"directional","mean/variance",113,0,0.771024146544546,300,9192
+"directional","residual",113,0,0.267336633168342,300,9192
+"directional","angle-based",113,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",114,1,0.002,300,9192
+"directional","mean/variance",114,0,0.600333055786844,300,9192
+"directional","residual",114,0,0.116594170291485,300,9192
+"directional","angle-based",114,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",115,1,0.002,300,9192
+"directional","mean/variance",115,0,0.582014987510408,300,9192
+"directional","residual",115,0,0.638818059097045,300,9192
+"directional","angle-based",115,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",116,1,0.002,300,9192
+"directional","mean/variance",116,0,0.76353039134055,300,9192
+"directional","residual",116,0,0.539423028848558,300,9192
+"directional","angle-based",116,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",117,1,0.002,300,9192
+"directional","mean/variance",117,0,0.162364696086595,300,9192
+"directional","residual",117,0,0.439778011099445,300,9192
+"directional","angle-based",117,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",118,1,0.002,300,9192
+"directional","mean/variance",118,0,0.706910907577019,300,9192
+"directional","residual",118,0,0.433628318584071,300,9192
+"directional","angle-based",118,1,0.000399920015996801,300,9192
+"directional","Unadjusted energy",119,1,0.002,300,9192
+"directional","mean/variance",119,0,0.598667776852623,300,9192
+"directional","residual",119,0,0.926003699815009,300,9192
+"directional","angle-based",119,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",120,1,0.002,300,9192
+"directional","mean/variance",120,0,0.62947543713572,300,9192
+"directional","residual",120,0,0.40057997100145,300,9192
+"directional","angle-based",120,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",121,1,0.002,300,9192
+"directional","mean/variance",121,0,0.702747710241465,300,9192
+"directional","residual",121,0,0.112794360281986,300,9192
+"directional","angle-based",121,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",122,1,0.002,300,9192
+"directional","mean/variance",122,0,0.871773522064946,300,9192
+"directional","residual",122,0,0.583120843957802,300,9192
+"directional","angle-based",122,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",123,1,0.002,300,9192
+"directional","mean/variance",123,0,0.520399666944213,300,9192
+"directional","residual",123,0,0.421878906054697,300,9192
+"directional","angle-based",123,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",124,1,0.002,300,9192
+"directional","mean/variance",124,0,0.945878434637802,300,9192
+"directional","residual",124,0,0.933003349832508,300,9192
+"directional","angle-based",124,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",125,1,0.002,300,9192
+"directional","mean/variance",125,0,0.744379683597002,300,9192
+"directional","residual",125,0,0.411229438528074,300,9192
+"directional","angle-based",125,1,0.0011997600479904,300,9192
+"directional","Unadjusted energy",126,1,0.002,300,9192
+"directional","mean/variance",126,0,0.538717735220649,300,9192
+"directional","residual",126,0,0.592870356482176,300,9192
+"directional","angle-based",126,1,0.0015996800639872,300,9192
+"directional","Unadjusted energy",127,1,0.002,300,9192
+"directional","mean/variance",127,0,0.801831806827644,300,9192
+"directional","residual",127,0,0.358282085895705,300,9192
+"directional","angle-based",127,1,0.0011997600479904,300,9192
+"directional","Unadjusted energy",128,1,0.002,300,9192
+"directional","mean/variance",128,0,0.497918401332223,300,9192
+"directional","residual",128,0,0.816509174541273,300,9192
+"directional","angle-based",128,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",129,1,0.002,300,9192
+"directional","mean/variance",129,0,0.434637801831807,300,9192
+"directional","residual",129,0,0.710364481775911,300,9192
+"directional","angle-based",129,1,0.00379924015196961,300,9192
+"directional","Unadjusted energy",130,1,0.002,300,9192
+"directional","mean/variance",130,0,0.829308909242298,300,9192
+"directional","residual",130,0,0.11724413779311,300,9192
+"directional","angle-based",130,1,0.0015996800639872,300,9192
+"directional","Unadjusted energy",131,1,0.002,300,9192
+"directional","mean/variance",131,0,0.506244796003331,300,9192
+"directional","residual",131,0,0.998750062496875,300,9192
+"directional","angle-based",131,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",132,1,0.002,300,9192
+"directional","mean/variance",132,0,0.475437135720233,300,9192
+"directional","residual",132,0,0.592620368981551,300,9192
+"directional","angle-based",132,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",133,1,0.002,300,9192
+"directional","mean/variance",133,0,0.0724396336386345,300,9192
+"directional","residual",133,0,0.67641617919104,300,9192
+"directional","angle-based",133,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",134,1,0.002,300,9192
+"directional","mean/variance",134,0,0.548709408825978,300,9192
+"directional","residual",134,0,0.12354382280886,300,9192
+"directional","angle-based",134,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",135,1,0.002,300,9192
+"directional","mean/variance",135,0,0.793505412156536,300,9192
+"directional","residual",135,0,0.773761311934403,300,9192
+"directional","angle-based",135,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",136,1,0.002,300,9192
+"directional","mean/variance",136,0,0.33721898417985,300,9192
+"directional","residual",136,0,0.292835358232088,300,9192
+"directional","angle-based",136,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",137,1,0.002,300,9192
+"directional","mean/variance",137,0,0.826810990840966,300,9192
+"directional","residual",137,0,0.883905804709765,300,9192
+"directional","angle-based",137,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",138,1,0.002,300,9192
+"directional","mean/variance",138,1,0.0324729392173189,300,9192
+"directional","residual",138,0,0.310184490775461,300,9192
+"directional","angle-based",138,1,0.00599880023995201,300,9192
+"directional","Unadjusted energy",139,1,0.002,300,9192
+"directional","mean/variance",139,0,0.709408825978351,300,9192
+"directional","residual",139,0,0.149642517874106,300,9192
+"directional","angle-based",139,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",140,1,0.002,300,9192
+"directional","mean/variance",140,0,0.739383846794338,300,9192
+"directional","residual",140,0,0.259787010649468,300,9192
+"directional","angle-based",140,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",141,1,0.002,300,9192
+"directional","mean/variance",141,0,0.692756036636137,300,9192
+"directional","residual",141,0,0.710214489275536,300,9192
+"directional","angle-based",141,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",142,1,0.002,300,9192
+"directional","mean/variance",142,0,0.321398834304746,300,9192
+"directional","residual",142,0,0.474026298685066,300,9192
+"directional","angle-based",142,1,0.00859828034393121,300,9192
+"directional","Unadjusted energy",143,1,0.002,300,9192
+"directional","mean/variance",143,0,0.0990840965861782,300,9192
+"directional","residual",143,0,0.107444627768612,300,9192
+"directional","angle-based",143,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",144,1,0.002,300,9192
+"directional","mean/variance",144,0,0.357202331390508,300,9192
+"directional","residual",144,0,0.730313484325784,300,9192
+"directional","angle-based",144,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",145,1,0.002,300,9192
+"directional","mean/variance",145,0,0.533721898417985,300,9192
+"directional","residual",145,0,0.345282735863207,300,9192
+"directional","angle-based",145,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",146,1,0.002,300,9192
+"directional","mean/variance",146,0,0.895087427144047,300,9192
+"directional","residual",146,0,0.930903454827259,300,9192
+"directional","angle-based",146,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",147,1,0.002,300,9192
+"directional","mean/variance",147,0,0.737718567860117,300,9192
+"directional","residual",147,0,0.260086995650217,300,9192
+"directional","angle-based",147,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",148,1,0.002,300,9192
+"directional","mean/variance",148,0,0.349708576186511,300,9192
+"directional","residual",148,0,0.531723413829309,300,9192
+"directional","angle-based",148,1,0.000799840031993601,300,9192
+"directional","Unadjusted energy",149,1,0.002,300,9192
+"directional","mean/variance",149,0,0.569525395503747,300,9192
+"directional","residual",149,0,0.44302784860757,300,9192
+"directional","angle-based",149,1,0.000799840031993601,300,9192
+"directional","Unadjusted energy",150,1,0.002,300,9192
+"directional","mean/variance",150,0,0.676935886761032,300,9192
+"directional","residual",150,0,0.894605269736513,300,9192
+"directional","angle-based",150,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",151,1,0.002,300,9192
+"directional","mean/variance",151,0,0.369691923397169,300,9192
+"directional","residual",151,1,0.0106994650267487,300,9192
+"directional","angle-based",151,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",152,1,0.002,300,9192
+"directional","mean/variance",152,0,0.390507910074938,300,9192
+"directional","residual",152,0,0.288285585720714,300,9192
+"directional","angle-based",152,1,0.002999400119976,300,9192
+"directional","Unadjusted energy",153,1,0.002,300,9192
+"directional","mean/variance",153,0,0.810158201498751,300,9192
+"directional","residual",153,0,0.853357332133393,300,9192
+"directional","angle-based",153,1,0.00419916016796641,300,9192
+"directional","Unadjusted energy",154,1,0.002,300,9192
+"directional","mean/variance",154,0,0.470441298917569,300,9192
+"directional","residual",154,0,0.63736813159342,300,9192
+"directional","angle-based",154,1,0.0023995200959808,300,9192
+"directional","Unadjusted energy",155,1,0.002,300,9192
+"directional","mean/variance",155,0,0.779350541215654,300,9192
+"directional","residual",155,0,0.36313184340783,300,9192
+"directional","angle-based",155,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",156,1,0.002,300,9192
+"directional","mean/variance",156,0,0.756036636136553,300,9192
+"directional","residual",156,0,0.222838858057097,300,9192
+"directional","angle-based",156,1,0.0027994401119776,300,9192
+"directional","Unadjusted energy",157,1,0.002,300,9192
+"directional","mean/variance",157,0,0.773522064945878,300,9192
+"directional","residual",157,0,0.941352932353382,300,9192
+"directional","angle-based",157,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",158,1,0.002,300,9192
+"directional","mean/variance",158,0,0.845961698584513,300,9192
+"directional","residual",158,0,0.258837058147093,300,9192
+"directional","angle-based",158,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",159,1,0.002,300,9192
+"directional","mean/variance",159,0,0.751040799333888,300,9192
+"directional","residual",159,0,0.554572271386431,300,9192
+"directional","angle-based",159,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",160,1,0.002,300,9192
+"directional","mean/variance",160,0,0.194837635303913,300,9192
+"directional","residual",160,1,0.0433978301084946,300,9192
+"directional","angle-based",160,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",161,1,0.002,300,9192
+"directional","mean/variance",161,0,0.368859283930058,300,9192
+"directional","residual",161,0,0.606519674016299,300,9192
+"directional","angle-based",161,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",162,1,0.002,300,9192
+"directional","mean/variance",162,0,0.747710241465446,300,9192
+"directional","residual",162,0,0.275086245687716,300,9192
+"directional","angle-based",162,1,0.0015996800639872,300,9192
+"directional","Unadjusted energy",163,1,0.002,300,9192
+"directional","mean/variance",163,1,0.000832639467110741,300,9192
+"directional","residual",163,0,0.0892955352232388,300,9192
+"directional","angle-based",163,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",164,1,0.002,300,9192
+"directional","mean/variance",164,0,0.104079933388843,300,9192
+"directional","residual",164,0,0.987600619969002,300,9192
+"directional","angle-based",164,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",165,1,0.002,300,9192
+"directional","mean/variance",165,0,0.23563696919234,300,9192
+"directional","residual",165,0,0.0729463526823659,300,9192
+"directional","angle-based",165,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",166,1,0.002,300,9192
+"directional","mean/variance",166,0,0.650291423813489,300,9192
+"directional","residual",166,0,0.535473226338683,300,9192
+"directional","angle-based",166,1,0.0031993601279744,300,9192
+"directional","Unadjusted energy",167,1,0.002,300,9192
+"directional","mean/variance",167,0,0.838467943380516,300,9192
+"directional","residual",167,0,0.28383580820959,300,9192
+"directional","angle-based",167,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",168,1,0.002,300,9192
+"directional","mean/variance",168,0,0.89841798501249,300,9192
+"directional","residual",168,0,0.853307334633268,300,9192
+"directional","angle-based",168,1,0.000399920015996801,300,9192
+"directional","Unadjusted energy",169,1,0.002,300,9192
+"directional","mean/variance",169,0,0.587843463780183,300,9192
+"directional","residual",169,0,0.0527473626318684,300,9192
+"directional","angle-based",169,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",170,1,0.002,300,9192
+"directional","mean/variance",170,0,0.154870940882598,300,9192
+"directional","residual",170,0,0.458677066146693,300,9192
+"directional","angle-based",170,1,0.013997200559888,300,9192
+"directional","Unadjusted energy",171,1,0.002,300,9192
+"directional","mean/variance",171,0,0.536219816819317,300,9192
+"directional","residual",171,0,0.224938753062347,300,9192
+"directional","angle-based",171,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",172,1,0.002,300,9192
+"directional","mean/variance",172,0,0.28143213988343,300,9192
+"directional","residual",172,0,0.860256987150642,300,9192
+"directional","angle-based",172,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",173,1,0.002,300,9192
+"directional","mean/variance",173,0,0.642797668609492,300,9192
+"directional","residual",173,0,0.179091045447728,300,9192
+"directional","angle-based",173,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",174,1,0.002,300,9192
+"directional","mean/variance",174,0,0.839300582847627,300,9192
+"directional","residual",174,0,0.818059097045148,300,9192
+"directional","angle-based",174,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",175,1,0.002,300,9192
+"directional","mean/variance",175,0,0.446294754371357,300,9192
+"directional","residual",175,0,0.494025298735063,300,9192
+"directional","angle-based",175,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",176,1,0.002,300,9192
+"directional","mean/variance",176,0,0.492922564529559,300,9192
+"directional","residual",176,1,0.0446977651117444,300,9192
+"directional","angle-based",176,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",177,1,0.002,300,9192
+"directional","mean/variance",177,0,0.134054954204829,300,9192
+"directional","residual",177,0,0.941052947352632,300,9192
+"directional","angle-based",177,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",178,1,0.002,300,9192
+"directional","mean/variance",178,0,0.196502914238135,300,9192
+"directional","residual",178,0,0.571871406429678,300,9192
+"directional","angle-based",178,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",179,1,0.002,300,9192
+"directional","mean/variance",179,0,0.812656119900083,300,9192
+"directional","residual",179,0,0.765461726913654,300,9192
+"directional","angle-based",179,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",180,1,0.002,300,9192
+"directional","mean/variance",180,1,0.00333055786844296,300,9192
+"directional","residual",180,0,0.894105294735263,300,9192
+"directional","angle-based",180,1,0.00379924015196961,300,9192
+"directional","Unadjusted energy",181,1,0.002,300,9192
+"directional","mean/variance",181,0,0.407160699417152,300,9192
+"directional","residual",181,0,0.258937053147343,300,9192
+"directional","angle-based",181,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",182,1,0.002,300,9192
+"directional","mean/variance",182,1,0.0491257285595337,300,9192
+"directional","residual",182,0,0.853557322133893,300,9192
+"directional","angle-based",182,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",183,1,0.002,300,9192
+"directional","mean/variance",183,0,0.517901748542881,300,9192
+"directional","residual",183,0,0.158742062896855,300,9192
+"directional","angle-based",183,1,0.0011997600479904,300,9192
+"directional","Unadjusted energy",184,1,0.002,300,9192
+"directional","mean/variance",184,0,0.228975853455454,300,9192
+"directional","residual",184,0,0.987200639968002,300,9192
+"directional","angle-based",184,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",185,1,0.002,300,9192
+"directional","mean/variance",185,0,0.384679433805162,300,9192
+"directional","residual",185,0,0.308884555772211,300,9192
+"directional","angle-based",185,1,0.0015996800639872,300,9192
+"directional","Unadjusted energy",186,1,0.002,300,9192
+"directional","mean/variance",186,0,0.267277268942548,300,9192
+"directional","residual",186,0,0.175691215439228,300,9192
+"directional","angle-based",186,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",187,1,0.002,300,9192
+"directional","mean/variance",187,0,0.8759367194005,300,9192
+"directional","residual",187,0,0.792060396980151,300,9192
+"directional","angle-based",187,1,0.0011997600479904,300,9192
+"directional","Unadjusted energy",188,1,0.002,300,9192
+"directional","mean/variance",188,0,0.768526228143214,300,9192
+"directional","residual",188,0,0.395380230988451,300,9192
+"directional","angle-based",188,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",189,1,0.002,300,9192
+"directional","mean/variance",189,0,0.564529558701082,300,9192
+"directional","residual",189,0,0.456027198640068,300,9192
+"directional","angle-based",189,1,0.000599880023995201,300,9192
+"directional","Unadjusted energy",190,1,0.002,300,9192
+"directional","mean/variance",190,0,0.790174854288093,300,9192
+"directional","residual",190,0,0.663066846657667,300,9192
+"directional","angle-based",190,1,0.0021995600879824,300,9192
+"directional","Unadjusted energy",191,1,0.002,300,9192
+"directional","mean/variance",191,1,0.0491257285595337,300,9192
+"directional","residual",191,0,0.596270186490675,300,9192
+"directional","angle-based",191,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",192,1,0.002,300,9192
+"directional","mean/variance",192,0,0.616153205661948,300,9192
+"directional","residual",192,0,0.601969901504925,300,9192
+"directional","angle-based",192,1,0.0273945210957808,300,9192
+"directional","Unadjusted energy",193,1,0.002,300,9192
+"directional","mean/variance",193,0,0.150707743547044,300,9192
+"directional","residual",193,0,0.505124743762812,300,9192
+"directional","angle-based",193,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",194,1,0.002,300,9192
+"directional","mean/variance",194,0,0.904246461282265,300,9192
+"directional","residual",194,0,0.0936453177341133,300,9192
+"directional","angle-based",194,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",195,1,0.002,300,9192
+"directional","mean/variance",195,0,0.671940049958368,300,9192
+"directional","residual",195,0,0.424878756062197,300,9192
+"directional","angle-based",195,1,0.0015996800639872,300,9192
+"directional","Unadjusted energy",196,1,0.002,300,9192
+"directional","mean/variance",196,0,0.635303913405495,300,9192
+"directional","residual",196,0,0.127243637818109,300,9192
+"directional","angle-based",196,1,0.0015996800639872,300,9192
+"directional","Unadjusted energy",197,1,0.002,300,9192
+"directional","mean/variance",197,0,0.373855120732723,300,9192
+"directional","residual",197,0,0.300284985750712,300,9192
+"directional","angle-based",197,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",198,1,0.002,300,9192
+"directional","mean/variance",198,0,0.755203996669442,300,9192
+"directional","residual",198,0,0.335833208339583,300,9192
+"directional","angle-based",198,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",199,1,0.002,300,9192
+"directional","mean/variance",199,0,0.555370524562864,300,9192
+"directional","residual",199,0,0.621918904054797,300,9192
+"directional","angle-based",199,1,0.0001999600079984,300,9192
+"directional","Unadjusted energy",200,1,0.002,300,9192
+"directional","mean/variance",200,0,0.198168193172356,300,9192
+"directional","residual",200,0,0.35653217339133,300,9192
+"directional","angle-based",200,1,0.0027994401119776,300,9192

@@ -1,0 +1,2 @@
+"grid_size","feature_dimension","numerical_rank","relative_tolerance","smallest_eigenvalue","largest_eigenvalue","condition_number"
+10001,4,4,1e-10,0.0038458059345922,0.500050000673923,130.024761825884

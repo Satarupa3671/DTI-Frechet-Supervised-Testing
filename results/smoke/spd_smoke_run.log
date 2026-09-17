@@ -1,0 +1,57 @@
+Generating SPD log-Cholesky positive-control simulation outputs...
+Effective workers: 1; checkpoints: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpoGUMmz/dti-spd-smoke-aacd537a7c35/spd_log_cholesky_positive_control_smoke_output/checkpoints
+Precomputing the shared projected Brownian-bridge reference...
+Generating theorem-aligned evidence profiles...
+SPD evidence profiles: 6 independent replicates across 1 worker(s).
+Checkpointed stage evidence_profiles: 1/6 tasks complete.
+Checkpointed stage evidence_profiles: 2/6 tasks complete.
+Checkpointed stage evidence_profiles: 3/6 tasks complete.
+Checkpointed stage evidence_profiles: 4/6 tasks complete.
+Checkpointed stage evidence_profiles: 5/6 tasks complete.
+Checkpointed stage evidence_profiles: 6/6 tasks complete.
+Limiting-law simulation study: 16 independent replicates across 1 worker(s).
+Checkpointed stage size_power: 1/16 tasks complete.
+Checkpointed stage size_power: 2/16 tasks complete.
+Checkpointed stage size_power: 3/16 tasks complete.
+Checkpointed stage size_power: 4/16 tasks complete.
+Checkpointed stage size_power: 5/16 tasks complete.
+Checkpointed stage size_power: 6/16 tasks complete.
+Checkpointed stage size_power: 7/16 tasks complete.
+Checkpointed stage size_power: 8/16 tasks complete.
+Checkpointed stage size_power: 9/16 tasks complete.
+Checkpointed stage size_power: 10/16 tasks complete.
+Checkpointed stage size_power: 11/16 tasks complete.
+Checkpointed stage size_power: 12/16 tasks complete.
+Checkpointed stage size_power: 13/16 tasks complete.
+Checkpointed stage size_power: 14/16 tasks complete.
+Checkpointed stage size_power: 15/16 tasks complete.
+Checkpointed stage size_power: 16/16 tasks complete.
+SPD classification: 6 independent replicates across 1 worker(s).
+Checkpointed stage classification: 1/6 tasks complete.
+Checkpointed stage classification: 2/6 tasks complete.
+Checkpointed stage classification: 3/6 tasks complete.
+Checkpointed stage classification: 4/6 tasks complete.
+Checkpointed stage classification: 5/6 tasks complete.
+Checkpointed stage classification: 6/6 tasks complete.
+SPD confounding simulation: 16 independent replicates across 1 worker(s).
+Checkpointed stage confounding: 1/16 tasks complete.
+Checkpointed stage confounding: 2/16 tasks complete.
+Checkpointed stage confounding: 3/16 tasks complete.
+Checkpointed stage confounding: 4/16 tasks complete.
+Checkpointed stage confounding: 5/16 tasks complete.
+Checkpointed stage confounding: 6/16 tasks complete.
+Checkpointed stage confounding: 7/16 tasks complete.
+Checkpointed stage confounding: 8/16 tasks complete.
+Checkpointed stage confounding: 9/16 tasks complete.
+Checkpointed stage confounding: 10/16 tasks complete.
+Checkpointed stage confounding: 11/16 tasks complete.
+Checkpointed stage confounding: 12/16 tasks complete.
+Checkpointed stage confounding: 13/16 tasks complete.
+Checkpointed stage confounding: 14/16 tasks complete.
+Checkpointed stage confounding: 15/16 tasks complete.
+Checkpointed stage confounding: 16/16 tasks complete.
+SPD operating table written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpoGUMmz/dti-spd-smoke-aacd537a7c35/spd_log_cholesky_positive_control_smoke_output/tables/spd_operating_characteristics_table.tex
+SPD classification diagnostic table written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpoGUMmz/dti-spd-smoke-aacd537a7c35/spd_log_cholesky_positive_control_smoke_output/tables/spd_classification_diagnostic_table.tex
+SPD confounding table written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpoGUMmz/dti-spd-smoke-aacd537a7c35/spd_log_cholesky_positive_control_smoke_output/tables/spd_covariate_confounding_table.tex
+Done. Figures written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpoGUMmz/dti-spd-smoke-aacd537a7c35/spd_log_cholesky_positive_control_smoke_output/figures
+Tables written to: /private/var/folders/59/nnb815w51ps77nk0mw9gd4z40000gq/T/RtmpoGUMmz/dti-spd-smoke-aacd537a7c35/spd_log_cholesky_positive_control_smoke_output/tables
