@@ -1,0 +1,34 @@
+R version 4.4.2 (2024-10-31)
+Platform: aarch64-apple-darwin20
+Running under: macOS 27.0.1
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.0
+
+Random number generation:
+ RNG:     L'Ecuyer-CMRG 
+ Normal:  Inversion 
+ Sample:  Rejection 
+ 
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] ggplot2_3.5.2
+
+loaded via a namespace (and not attached):
+ [1] vctrs_0.6.5       cli_3.6.5         rlang_1.1.6       generics_0.1.3   
+ [5] textshaping_0.4.1 glue_1.7.0        labeling_0.4.3    colorspace_2.1-1 
+ [9] ragg_1.4.0        scales_1.3.0      fansi_1.0.6       grid_4.4.2       
+[13] munsell_0.5.1     tibble_3.2.1      lifecycle_1.0.4   compiler_4.4.2   
+[17] dplyr_1.1.4       pkgconfig_2.0.3   systemfonts_1.1.0 farver_2.1.2     
+[21] R6_2.5.1          tidyselect_1.2.1  utf8_1.2.4        pillar_1.9.0     
+[25] parallel_4.4.2    magrittr_2.0.3    tools_4.4.2       withr_3.0.2      
+[29] gtable_0.3.5     

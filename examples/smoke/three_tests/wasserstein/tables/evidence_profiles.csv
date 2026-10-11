@@ -1,0 +1,34 @@
+"scenario","x","test","scope","q25","median","q75"
+"directional",0.1,"angle-based","fixed predictor grid",0.794469318328223,0.837495549157263,0.880521779986303
+"mean_risk",0.1,"angle-based","fixed predictor grid",0.835435523928979,0.896152349347831,0.956869174766684
+"radial",0.1,"angle-based","fixed predictor grid",0.551805150080916,0.597438720597523,0.64307229111413
+"directional",0.1,"mean/variance","fixed predictor grid",4.07346880763023,8.12238620303793,12.1713035984456
+"mean_risk",0.1,"mean/variance","fixed predictor grid",17.4058098979082,34.5625015905627,51.7191932832172
+"radial",0.1,"mean/variance","fixed predictor grid",0.426542822777956,0.51499221950381,0.603441616229664
+"directional",0.3,"angle-based","fixed predictor grid",1.00473625535116,1.0754286040107,1.14612095267025
+"mean_risk",0.3,"angle-based","fixed predictor grid",0.998205007452782,1.04556628553161,1.09292756361045
+"radial",0.3,"angle-based","fixed predictor grid",0.507708926690887,0.50827193671022,0.508834946729553
+"directional",0.3,"mean/variance","fixed predictor grid",0.381144484323655,0.511323342141361,0.641502199959067
+"mean_risk",0.3,"mean/variance","fixed predictor grid",56.730554491429,96.9993948922033,137.268235292978
+"radial",0.3,"mean/variance","fixed predictor grid",0.200772464414109,0.223660404585316,0.246548344756523
+"directional",0.5,"angle-based","fixed predictor grid",1.32873121110142,1.4644540900066,1.60017696891178
+"mean_risk",0.5,"angle-based","fixed predictor grid",1.46352021263257,1.52885067657185,1.59418114051112
+"radial",0.5,"angle-based","fixed predictor grid",0.443918619254999,0.553095531222496,0.662272443189994
+"directional",0.5,"mean/variance","fixed predictor grid",0.288032810506016,0.552316213253848,0.816599616001679
+"mean_risk",0.5,"mean/variance","fixed predictor grid",43.1886989558216,64.9032339979125,86.6177690400033
+"radial",0.5,"mean/variance","fixed predictor grid",0.869897366576525,1.17430659564721,1.4787158247179
+"directional",0.7,"angle-based","fixed predictor grid",1.08144679827644,1.28397550081257,1.4865042033487
+"mean_risk",0.7,"angle-based","fixed predictor grid",1.24008588629943,1.31592682723178,1.39176776816413
+"radial",0.7,"angle-based","fixed predictor grid",0.622383477442748,0.706838488598265,0.791293499753782
+"directional",0.7,"mean/variance","fixed predictor grid",1.30328173796792,1.37322493055934,1.44316812315075
+"mean_risk",0.7,"mean/variance","fixed predictor grid",16.0066760086108,28.9096768606985,41.8126777127861
+"radial",0.7,"mean/variance","fixed predictor grid",0.321721567544812,0.346209988490111,0.370698409435411
+"directional",0.9,"angle-based","fixed predictor grid",0.930184818937681,1.03311326803505,1.13604171713241
+"mean_risk",0.9,"angle-based","fixed predictor grid",0.833510591722763,0.861352870561074,0.889195149399385
+"radial",0.9,"angle-based","fixed predictor grid",0.582915996429451,0.648022178942221,0.713128361454991
+"directional",0.9,"mean/variance","fixed predictor grid",0.237076951368758,0.366809346812771,0.496541742256783
+"mean_risk",0.9,"mean/variance","fixed predictor grid",15.6485599612371,27.2691266818261,38.8896934024151
+"radial",0.9,"mean/variance","fixed predictor grid",13.2577148941061,15.7239953728919,18.1902758516777
+"directional",NA,"residual","marginal standardized residual law",0.542099089757412,0.572573385381146,0.60304768100488
+"mean_risk",NA,"residual","marginal standardized residual law",0.656699609919905,0.707347030815688,0.757994451711472
+"radial",NA,"residual","marginal standardized residual law",0.907361421810901,0.982044906860616,1.05672839191033

@@ -1,0 +1,2 @@
+"baseline_interval_left","baseline_interval_right","baseline_expected_squared_radius","baseline_squared_radius_variance","low_probability","low_interval_left","low_interval_right","high_interval_left","high_interval_right","expected_squared_radius","continuous_bounded_density"
+0.766450316751543,1.23354968324846,1,0.0181818181818182,0.88,0.0425,0.0825,7.825,7.925,1,TRUE

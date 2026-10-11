@@ -1,0 +1,4 @@
+status=complete
+mode=smoke
+geometries=wasserstein,spd,composition
+geometry_manifest_md5=wasserstein:e45f3451966bc478b4da157f2161bdea,spd:c52474254f206e9a20c98996a1e0dda5,composition:e33cd88d4b57040ccebfaf6365956284

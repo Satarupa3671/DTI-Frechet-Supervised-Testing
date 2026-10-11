@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Empirical rejection rates for Wasserstein responses with evaluation size $m=18$ and independent training size $N=33$ per group. Each procedure uses the reference distribution described in the manuscript. Each entry is \emph{truth status}: rejection rate [95\% Wilson interval] (MCSE). Thus null-status entries are null rejection rates and alternative-status entries are alternative rejection rates; the table does not relabel all mixed-method rows as power.}
+\label{tab:wass-operating}
+\small
+\begin{tabular}{lccc}
+\toprule
+Scenario & Test~1 (target--risk) & Test~2 (residual distribution) & Test~3 (angle-based) \\
+\midrule
+Conditional null & null: 0.500 [0.095, 0.905]\,(0.354) & null: 0.000 [0.000, 0.658]\,(0.000) & null: 0.000 [0.000, 0.658]\,(0.000) \\
+Mean--risk alternative & alternative: 1.000 [0.342, 1.000]\,(0.000) & null: 0.000 [0.000, 0.658]\,(0.000) & alternative: 1.000 [0.342, 1.000]\,(0.000) \\
+Radial-residual alternative & null: 0.500 [0.095, 0.905]\,(0.354) & alternative: 0.000 [0.000, 0.658]\,(0.000) & alternative: 0.500 [0.095, 0.905]\,(0.354) \\
+Directional alternative & null: 0.500 [0.095, 0.905]\,(0.354) & null: 0.000 [0.000, 0.658]\,(0.000) & alternative: 0.500 [0.095, 0.905]\,(0.354) \\
+\bottomrule
+\end{tabular}
+\end{table}

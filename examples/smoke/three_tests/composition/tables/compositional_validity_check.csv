@@ -1,0 +1,2 @@
+"n_checked","n_valid_compositions","all_valid","minimum_sqrt_coordinate","minimum_composition_coordinate","maximum_sphere_norm_error","maximum_simplex_sum_error","maximum_square_map_error"
+60,60,TRUE,0.427228234834617,0.182523964639902,4.44089209850063e-16,2.22044604925031e-16,2.22044604925031e-16

@@ -1,0 +1,7 @@
+"effect_id","target","family","effect_strength","delta","lambda","eta","width_fraction","is_null","effect_label"
+1,1,"null",0,0,0,,,TRUE,"test1_null"
+5,1,"risk",0.2,0.2,,,,FALSE,"risk_0.200"
+9,1,"location",0.8,,0.8,,,FALSE,"location_0.800"
+10,2,"null",0,,,0,,TRUE,"test2_null"
+14,2,"radial_local",1,,,1,0.2,FALSE,"radial_local_w0.2_eta1.00"
+22,2,"radial_broad",1,,,1,0.5,FALSE,"radial_broad_w0.5_eta1.00"

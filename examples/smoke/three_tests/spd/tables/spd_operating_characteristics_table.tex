@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Empirical rejection rates for SPD responses under the log--Cholesky metric with evaluation size $m=30$ and independent Test~2 nuisance-training size $N=231$ per group. Each procedure uses the reference distribution described in the manuscript. Entries are rejection rates [95\% Wilson intervals] (MCSE), prefixed by each method's truth status. Null-status entries are null rejection rates and alternative-status entries are alternative rejection rates; mixed-method rows are not all called power.}
+\label{tab:spd-operating}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Scenario & Test~1 (target--risk) & Test~2 (residual distribution) & Test~3 (angle-based) \\
+\midrule
+Conditional null & null: 0.500 [0.150, 0.850]\,(0.250) & null: 0.000 [0.000, 0.490]\,(0.000) & null: 0.000 [0.000, 0.490]\,(0.000) \\
+Mean--risk alternative & alternative: 1.000 [0.510, 1.000]\,(0.000) & null: 0.250 [0.046, 0.699]\,(0.217) & alternative: 1.000 [0.510, 1.000]\,(0.000) \\
+Radial-residual alternative & null: 0.250 [0.046, 0.699]\,(0.217) & alternative: 1.000 [0.510, 1.000]\,(0.000) & alternative: 0.000 [0.000, 0.490]\,(0.000) \\
+Directional alternative & null: 0.250 [0.046, 0.699]\,(0.217) & null: 0.250 [0.046, 0.699]\,(0.217) & alternative: 1.000 [0.510, 1.000]\,(0.000) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

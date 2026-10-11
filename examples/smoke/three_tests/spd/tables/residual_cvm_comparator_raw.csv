@@ -1,0 +1,17 @@
+"n_per_group","n_eval_per_group","n_train_per_group_test2","scenario","replicate","residual_cvm_statistic","residual_cvm_p_value","residual_cvm_reject","test","benchmark_family","proposed_target","reference_draws"
+30,30,231,"null",1,0.303888888888889,0.17,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"null",2,0.139444444444444,0.39,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"null",3,0.0772222222222222,0.76,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"null",4,0.117222222222222,0.52,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"mean_risk",1,0.200555555555556,0.23,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"mean_risk",2,0.0972222222222222,0.6,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"mean_risk",3,0.775,0.01,1,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"mean_risk",4,0.228333333333333,0.17,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"radial",1,3.26944444444444,0.01,1,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"radial",2,4.51944444444445,0.01,1,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"radial",3,4.51944444444445,0.01,1,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"radial",4,4.06944444444445,0.01,1,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"directional",1,0.269444444444444,0.15,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"directional",2,0.130555555555556,0.45,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"directional",3,0.319444444444445,0.09,0,"residual CvM permutation","same fitted metric residuals","residual",99
+30,30,231,"directional",4,0.428333333333333,0.05,1,"residual CvM permutation","same fitted metric residuals","residual",99

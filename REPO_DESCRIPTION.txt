@@ -1,1 +1,1 @@
-R simulations and archived results for intrinsic supervised homogeneity tests of distribution-valued, SPD-matrix, and compositional responses.
+Intrinsic supervised mean–variance, radial and angular tests for Wasserstein distributions, SPD matrices and compositions: simulation code, literature comparisons, Slurm scripts and smoke examples.

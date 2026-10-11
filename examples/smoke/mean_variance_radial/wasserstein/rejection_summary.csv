@@ -1,0 +1,13 @@
+"geometry","target","test_name","method","method_label","effect_id","family","effect_strength","width_fraction","n_eval_per_group","population_truth","population_estimand","population_applicability","population_label","mode","repetitions","rejections","rejection_rate","mc_standard_error","lower95","upper95","mean_method_seconds","max_optimizer_stationarity","max_optimizer_net_excess"
+"wasserstein","test1","Mean-variance","adjusted_dbrda","Adjusted dbRDA",1,"null",0,,20,"null","different","descriptive","null/different_estimand","smoke",2,0,0,0,0,0.657619772493347,0.0015,,
+"wasserstein","test1","Mean-variance","adjusted_dbrda","Adjusted dbRDA",5,"risk",0.2,,20,"null","different","not_fair_power_claim","null/different_estimand","smoke",2,0,0,0,0,0.657619772493347,0.002,,
+"wasserstein","test1","Mean-variance","adjusted_dbrda","Adjusted dbRDA",9,"location",0.8,,20,"alternative","different","descriptive","alternative/different_estimand","smoke",2,0,0,0,0,0.657619772493347,0.002,,
+"wasserstein","test1","Mean-variance","proposed_test1","Mean-variance",1,"null",0,,20,"null","same","primary","null","smoke",2,2,1,0,0.342380227506653,1,0.004,,
+"wasserstein","test1","Mean-variance","proposed_test1","Mean-variance",5,"risk",0.2,,20,"alternative","same","primary","alternative","smoke",2,1,0.5,0.353553390593274,0.0945312057342307,0.905468794265769,0.004,,
+"wasserstein","test1","Mean-variance","proposed_test1","Mean-variance",9,"location",0.8,,20,"alternative","same","primary","alternative","smoke",2,1,0.5,0.353553390593274,0.0945312057342307,0.905468794265769,0.0045,,
+"wasserstein","test2","Radial","proposed_test2","Radial",10,"null",0,,20,"null","same","primary","null","smoke",2,0,0,0,0,0.657619772493347,0.00700000000000001,,
+"wasserstein","test2","Radial","proposed_test2","Radial",14,"radial_local",1,0.2,20,"alternative","same","primary","alternative","smoke",2,0,0,0,0,0.657619772493347,0.00700000000000001,,
+"wasserstein","test2","Radial","proposed_test2","Radial",22,"radial_broad",1,0.5,20,"alternative","same","primary","alternative","smoke",2,0,0,0,0,0.657619772493347,0.00700000000000001,,
+"wasserstein","test2","Radial","residual_cvm","Same-score CvM",10,"null",0,,20,"null","same","primary","null","smoke",2,0,0,0,0,0.657619772493347,5e-04,,
+"wasserstein","test2","Radial","residual_cvm","Same-score CvM",14,"radial_local",1,0.2,20,"alternative","same","primary","alternative","smoke",2,0,0,0,0,0.657619772493347,5e-04,,
+"wasserstein","test2","Radial","residual_cvm","Same-score CvM",22,"radial_broad",1,0.5,20,"alternative","same","primary","alternative","smoke",2,0,0,0,0,0.657619772493347,5e-04,,

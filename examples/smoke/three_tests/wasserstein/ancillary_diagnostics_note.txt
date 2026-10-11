@@ -1,0 +1,7 @@
+ANCILLARY-DIAGNOSTIC NOTE
+The descriptive target/CDF/cap figures and held-out classification experiment do not determine critical values.
+Classification outputs contain no p-values or rejection decisions.
+Test 1 uses a conditional Gaussian influence-function law computed from each data set.
+Test 2 uses the projected Brownian-bridge limiting law and no data resampling.
+Tests 1--3 evaluate their stated limiting laws without observation-level random reweighting or data resampling.
+No DGM-specific exact-null reference is generated or used.

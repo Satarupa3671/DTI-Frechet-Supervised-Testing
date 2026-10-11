@@ -1,0 +1,8 @@
+source_id,study_id,geometry,kind,path,include_primary,notes
+full_wasserstein,three_test_full,wasserstein,full_proposed,studies/three_tests/results/wasserstein_theorem_aligned_output,TRUE,Expected after a completed default full run; not included in this code-and-smoke release
+full_spd,three_test_full,spd,full_proposed,studies/three_tests/results/spd_log_cholesky_positive_control_output,TRUE,Expected after a completed default full run; log-Cholesky metric
+full_composition,three_test_full,composition,full_proposed,studies/three_tests/results/compositional_sphere_positive_control_output,TRUE,Expected after a completed default full run; spherical qualifications retained
+full_competitors,three_test_full,all,full_competitors,studies/three_tests/results/competitors_full/competitor_raw.csv,TRUE,Aggregate competitor file from the completed full run only
+sensitivity_wasserstein,test12_v1,wasserstein,sensitivity,studies/mean_variance_radial/results/test12_full_v1/wasserstein/paired_raw_results.csv,TRUE,Expected completed Wasserstein sensitivity
+sensitivity_spd,test12_v1,spd,sensitivity,studies/mean_variance_radial/results/test12_full_v1/spd/paired_raw_results.csv,TRUE,Expected completed SPD sensitivity
+sensitivity_composition,test12_v2_fast,composition,sensitivity,studies/compositional_fast/results/test12_full_v2_fast/composition/paired_raw_results.csv,TRUE,Expected completed fast compositional sensitivity; actual count retained

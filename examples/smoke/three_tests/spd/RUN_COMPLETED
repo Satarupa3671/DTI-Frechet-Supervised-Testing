@@ -1,0 +1,9 @@
+status=complete
+run_mode=smoke
+script_md5=8122eb042ec33ed0ada4a42972fa1818
+limiting_law_helper_md5=375084bacfcb75b356f1b0cdf6069266
+comparison_helper_md5=154da52da553227481684a73c4f5812b
+simulation_design_helper_md5=9a306d8c888783fe02ff666d7a0b3220
+R_version=R version 4.4.2 (2024-10-31)
+RNG_kind=L'Ecuyer-CMRG,Inversion,Rejection
+NONFLAT_CAT0_SIM=0
