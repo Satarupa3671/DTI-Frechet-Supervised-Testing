@@ -1,7 +1,0 @@
-"geometry","target","test_name","effect_id","family","effect_strength","width_fraction","n_eval_per_group","mode","proposed_method","comparator_method","proposed_method_label","comparator_method_label","paired_repetitions","proposed_minus_comparator","paired_mc_standard_error","lower95","upper95","interpretation"
-"spd","test1","Mean-variance",1,"null",0,,20,"smoke","proposed_test1","adjusted_dbrda","Mean-variance","Adjusted dbRDA",2,0.5,0.5,-0.479981992270027,1,"different estimands: descriptive rejection-rate difference, not a power ranking"
-"spd","test1","Mean-variance",5,"risk",0.2,,20,"smoke","proposed_test1","adjusted_dbrda","Mean-variance","Adjusted dbRDA",2,1,0,1,1,"different estimands: descriptive rejection-rate difference, not a power ranking"
-"spd","test1","Mean-variance",9,"location",0.8,,20,"smoke","proposed_test1","adjusted_dbrda","Mean-variance","Adjusted dbRDA",2,0,0,0,0,"different estimands: descriptive rejection-rate difference, not a power ranking"
-"spd","test2","Radial",10,"null",0,,20,"smoke","proposed_test2","residual_cvm","Radial","Same-score CvM",2,0,0,0,0,"paired rejection-rate difference; interpret with null rejection rates"
-"spd","test2","Radial",14,"radial_local",1,0.2,20,"smoke","proposed_test2","residual_cvm","Radial","Same-score CvM",2,0,0,0,0,"paired rejection-rate difference; interpret with null rejection rates"
-"spd","test2","Radial",22,"radial_broad",1,0.5,20,"smoke","proposed_test2","residual_cvm","Radial","Same-score CvM",2,0,0,0,0,"paired rejection-rate difference; interpret with null rejection rates"

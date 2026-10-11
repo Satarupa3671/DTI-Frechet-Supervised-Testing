@@ -1,1 +1,0 @@
-Intrinsic supervised mean–variance, radial and angular tests for Wasserstein distributions, SPD matrices and compositions: simulation code, literature comparisons, Slurm scripts and smoke examples.

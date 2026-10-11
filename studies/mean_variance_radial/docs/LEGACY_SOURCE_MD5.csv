@@ -1,7 +1,0 @@
-"file","md5","verified_identical_to_original"
-"compositional_sphere_intrinsic_rigorous_final.R","fc1fefc48f036952efc83803b17d8ebe",TRUE
-"intrinsic_limit_critical_values.R","375084bacfcb75b356f1b0cdf6069266",TRUE
-"literature_comparators.R","154da52da553227481684a73c4f5812b",TRUE
-"simulation_design_helpers.R","9a306d8c888783fe02ff666d7a0b3220",TRUE
-"spd_log_cholesky_intrinsic_rigorous_final.R","8122eb042ec33ed0ada4a42972fa1818",TRUE
-"wasserstein_intrinsic_rigorous_final.R","8bf912cc9c8cba44731678730ecff386",TRUE
