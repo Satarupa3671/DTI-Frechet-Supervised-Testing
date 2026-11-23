@@ -71,11 +71,29 @@ main <- function() {
         run("R/run_competitor_benchmarks.R", geometry[stage])
       } else {
         fast <- stage == 6L
-        folder <- if (fast) "composition" else "sensitivity"
-        Sys.setenv(T12_OUTPUT_ROOT = file.path(output, folder))
+        Sys.setenv(T12_OUTPUT_ROOT = file.path(output, "sensitivity"))
         script <- if (fast) "run_compositional_sensitivity.R" else "run_mean_variance_radial.R"
         run(file.path("R", script), geometry[stage - 3L])
       }
+      # A driver can return normally after a deliberately partial run.
+      # Require its completion marker before declaring a stage finished.
+      if (stage <= 3L) {
+        object_names <- c("wasserstein_theorem_aligned", "spd_log_cholesky_positive_control",
+                   "compositional_sphere_positive_control")
+        suffix <- if (mode == "full") "_output" else "_smoke_output"
+        markers <- c(file.path(output, "three_tests", paste0(object_names[stage], suffix),
+                               "RUN_COMPLETED"),
+                     file.path(output, "three_tests", paste0("competitors_", mode),
+                               geometry[stage], "RUN_COMPLETED"))
+        complete <- all(file.exists(markers)) && all(vapply(markers, function(path)
+          any(readLines(path, warn = FALSE) == "status=complete"), logical(1L)))
+      } else {
+        markers <- file.path(output, "sensitivity", geometry[stage - 3L], "COMPLETE.rds")
+        complete <- file.exists(markers)
+      }
+      if (!complete) stop("Stage ", stage, " is incomplete. Resume it with the same settings; ",
+                           "remove T12_TASK_LIMIT if it was set. Expected marker(s): ",
+                           paste(markers, collapse = ", "))
       message("Finished stage ", stage, ". Results: ", output)
     }, finally = unlink(lock, recursive = TRUE))
   }

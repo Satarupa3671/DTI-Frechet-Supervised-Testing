@@ -1,140 +1,263 @@
 # DTI Fréchet Supervised Testing
 
-Code for reproducing the paper's mean-variance, radial and angular tests and comparisons for Wasserstein distributions, log-Cholesky SPD matrices and spherical compositions. Only the required code, this README and small smoke examples are included; full results are not bundled.
+Reproduction code for the simulation studies in **Supervised Homogeneity Testing for Random Objects: Mean–Variance, Residual and Angle-Based Geometric Methods**. We compare the mean–variance, radial and angular tests with existing methods for probability distributions, positive-definite matrices and compositions.
 
-## Which script does what?
+The repository contains the required R and C code, one Slurm launcher, this README and small smoke-run examples. Full simulation results, manuscript sources and generated publication files are excluded. This is the **simulation** repository; it does not contain ADNI participant data or the scripts for the real-data analysis.
 
-Use these **three entry points**; they load or launch the other files automatically. Do not run the helper files individually.
+## Start here
 
-| Script | Role | When to use it |
-|---|---|---|
-| `run_simulations.R` | Runs the six experiments below in `smoke` or `full` mode, sets output paths and worker counts, and prevents simultaneous writes to one stage. | Local smoke checks, or one selected experiment inside a compute allocation. |
-| `run_slurm.sh` | Submits stages 1–6 as a sequential Slurm array; each stage calls `run_simulations.R full STAGE`. | Full reproduction on HiPerGator with 40 allocated CPUs per stage. |
-| `reproduce_figures.R` | Collects and checks all completed full results, calculates summaries and Monte Carlo uncertainty, and writes the main/supplement figures and tables. It does not generate new simulation data. | After all six full stages have completed successfully. |
+Run commands from the repository root, where this README is located. There are only three entry scripts:
 
-The files below are all in `R/`. They are retained because the entry points depend on them.
-
-| File | What it implements |
-|---|---|
-| `wasserstein_intrinsic_rigorous_final.R` | Distribution-valued data generation under the quadratic Wasserstein metric; all three proposed tests; feature displays, evidence profiles, size/power, classification and unequal-predictor studies. |
-| `spd_log_cholesky_intrinsic_rigorous_final.R` | The corresponding three-test experiments for SPD matrices under the log-Cholesky metric. |
-| `compositional_sphere_intrinsic_rigorous_final.R` | The corresponding three-test experiments for square-root compositions with intrinsic spherical distances. |
-| `run_competitor_benchmarks.R` | Runs the existing-method benchmarks for a selected object, combines completed object results, and joins compatible proposed-method summaries for comparison. |
-| `literature_comparators.R` | Implements the comparison methods and their reference calculations. |
-| `intrinsic_limit_critical_values.R` | Shared Gaussian, projected Brownian-bridge and weighted chi-squared reference calculations for Tests 1–3. |
-| `simulation_design_helpers.R` | Shared reproducible task seeds, environment settings, Monte Carlo summaries and method-specific null/alternative labels. |
-| `run_mean_variance_radial.R` | Executes the paired mean-variance/radial sensitivity experiments used for Wasserstein and SPD; manages parallel tasks, checkpoints, summaries and comparison plots. |
-| `mean_variance_radial_methods.R` | Loads the original testing routines without executing their full drivers and applies the proposed and comparison methods to the paired sensitivity data. |
-| `sensitivity_generators.R` | Defines the prespecified sensitivity alternatives and generates the paired data for all three object types. |
-| `run_compositional_sensitivity.R` | Executes the faster compositional mean-variance/radial sensitivity experiment, including persistent workers, checkpoints and progress exports. |
-| `compositional_sensitivity_methods.R` | Connects the compositional sensitivity generator to the original tests and the faster numerical routines. |
-| `test12_fast_comparators.R` | Faster equivalent permutation calculations for the paired comparison methods. |
-| `test12_fast_sphere.R` | Compiles, loads and connects the native spherical optimizer used by the fast compositional sensitivity experiment. |
-| `t12_fast_sphere.c` | C implementation of that signed-weight spherical optimizer. It is compiled automatically, not run separately. |
-
-## Steps to reproduce the full outcome
-
-### 1. Extract the package and prepare R
-
-Upload the ZIP to HiPerGator and extract it into a fresh working directory. Then enter the repository root—the directory containing this README and `run_slurm.sh`:
-
-```bash
-unzip DTI-Frechet-Supervised-Testing_Minimal.zip
-cd DTI-Frechet-Supervised-Testing
-module load R
-Rscript --vanilla -e 'stopifnot(requireNamespace("ggplot2", quietly=TRUE)); cat(R.version.string, "\n")'
+```text
+DTI-Frechet-Supervised-Testing/
+├── README.md
+├── .gitignore
+├── run_simulations.R       # Run all six stages, or one selected stage
+├── run_slurm.sh            # Submit the six full stages to Slurm
+├── reproduce_figures.R     # Collect completed full runs and build paper outputs
+├── R/                      # Required methods, generators and driver code
+└── smoke_outputs/          # Small example CSVs and plots; no full results
 ```
 
-Requirements are R, `ggplot2`, and a C compiler/development toolchain compatible with `R CMD SHLIB`. R 4.4.2 was used for the saved runs. If `ggplot2` is missing, install it once for the same R module before proceeding:
+For a first check:
 
 ```bash
 Rscript --vanilla -e 'install.packages("ggplot2", repos="https://cloud.r-project.org")'
+SIM_CORES=2 Rscript --vanilla run_simulations.R smoke
 ```
 
-If the default R library is not writable, install to a personal library and export its path through `R_LIBS_USER` before submitting; the batch jobs must use that same library. No packages are installed by the simulation scripts. Linux/macOS support multi-worker execution; on Windows use `SIM_CORES=1` and a compatible compiler.
+The detailed instructions below cover dependencies, full runs, restarting jobs and producing the manuscript figures and tables.
 
-### 2. Run the small sanity check
+## Simulation protocols
 
-On a local machine or a small compute allocation, run:
+### Three complementary questions
+
+The **mean–variance test** compares adjusted Fréchet targets and minimised risks. The **radial test** compares the distributions of squared distances from the groupwise targets, divided by their conditional means. The **angular test** compares conditional distributions through regions defined by geodesic angles. They answer different questions: agreement of adjusted targets and risks still permits different radial shapes, and agreement of radial laws still permits different directional structure.
+
+The code uses two independent groups and a scalar predictor. In the main experiments both groups have a uniform predictor on `[0,1]`. Four scenarios are generated separately:
+
+| Scenario in the output | What changes between groups? |
+|---|---|
+| `null` | Neither conditional response distribution changes. |
+| `mean_risk` | The adjusted target and the amount of variation change. |
+| `radial` | Radial concentration and tails change while the generating targets and risks agree. |
+| `directional` | Directions change while the generating targets, risks and radial laws agree. |
+
+The unequal-predictor experiment uses a mixture of 10% uniform and 90% Beta(2,5) in group 1, and 10% uniform and 90% Beta(5,2) in group 2. This separates changes in predictor composition from changes in the conditional response distributions.
+
+| Object | Generation and metric | Functions containing the exact generator |
+|---|---|---|
+| Wasserstein distributions | Responses have 201 equally weighted ordered quantile values. Squared Wasserstein distance is their mean squared difference. Covariate-dependent quantile targets receive bounded, sign-symmetric perturbations; the code checks that generated quantiles remain ordered. | `simulate_wasserstein()` and `simulate_train_eval()` in `R/wasserstein_intrinsic_rigorous_final.R` |
+| Positive-definite matrices | Responses are `3 × 3` matrices generated in six log-Cholesky coordinates and mapped back to positive-definite matrices. Target, radial and directional changes are specified in this metric. | `make_spd_data()`, `mu_group_lc()` and `sigma_group()` in `R/spd_log_cholesky_intrinsic_rigorous_final.R` |
+| Compositions | Three-component compositions are represented by their square roots on the positive spherical orthant. The generator perturbs a covariate-dependent spherical centre along geodesics; distances and fitted targets use the spherical metric. | `simulate_compositional_data()`, `generate_one()` and `sample_direction()` in `R/compositional_sphere_intrinsic_rigorous_final.R` |
+
+The `full` defaults are:
+
+| Setting | Value |
+|---|---|
+| Evaluation observations per group | 50, 100, 200, 300, 400 |
+| Significance level | 0.05 |
+| Predictor values for mean–variance and angular testing | 0.25, 0.50, 0.75 |
+| Size/power repetitions | 1,000 per scenario and sample size, for each object |
+| Unequal-predictor study | 300 evaluation observations per group, 1,000 repetitions |
+| Independent radial training observations per group | `ceiling(m^1.6)`, where `m` is the evaluation sample size |
+| Descriptive profiles and classification experiments | 100 repetitions each; the profiles use 41 predictor values from 0.10 to 0.90 |
+| Mean–variance Gaussian draws | 1,200 |
+| Radial Brownian-bridge draws and intervals | 20,000 draws; 8,192 intervals |
+| Angular weighted chi-squared draws | 5,000 |
+| Permutations in the main competitor runner | 999 |
+
+The numerical draws approximate the test's null distribution; they are separate from the repetitions used to estimate size and power. Regression uses the fixed feature transformations defined in each object driver. The radial scale and angular probabilities are smoothed in the scalar predictor. Full radial experiments use independent training observations; the smaller smoke settings are software checks and do not satisfy the full study design.
+
+### Comparisons with existing methods
+
+| Proposed test or comparison question | Competitor and its role |
+|---|---|
+| Mean–variance | Covariate-adjusted distance-based redundancy analysis (`dbRDA`), which tests group differences in coordinate means. |
+| Radial | Cramér–von Mises (`CvM`) permutation test applied to the **same fitted residuals** as the proposed test. |
+| Angular / conditional distributions | Random-feature conditional independence testing (`RCIT`), using its published moment approximation. |
+| Marginal comparisons | Unadjusted Fréchet ANOVA and random-feature maximum mean discrepancy (`MMD`). The object drivers also retain their energy-test confounding summaries. |
+
+Mean-focused, radial, conditional and marginal procedures have different null hypotheses. For example, rejection by an unadjusted method under unequal predictor distributions is not evidence of a conditional difference. The output records the relevant scenario and method separately. `R/literature_comparators.R` contains the implementations and literature references; the RCIT settings use 5 response features and 100 predictor features, and MMD uses 64 random features.
+
+### Additional mean–variance and radial sensitivity experiments
+
+Stages 4–6 use paired data: each proposed test and its corresponding competitor receive the same evaluation observations, and both radial procedures use the same fitted residuals. All three objects follow the effect grid in `R/sensitivity_generators.R::t12_effect_grid()`:
+
+- Mean–variance: a null, risk strengths `0.025, 0.05, 0.10, 0.20`, and location strengths `0.10, 0.20, 0.40, 0.80`.
+- Radial: a null and strengths `0.25, 0.50, 0.75, 1.00` at widths `0.20, 0.40, 0.50`. Widths 0.20 and 0.40 give concentrated changes; width 0.50 gives a broader change. The baseline squared radius is uniform on `[0.7,1.3]`; the perturbed distributions retain mean one.
+
+There are 22 effect settings and five evaluation sample sizes per object. The saved full protocol uses **1,000 paired repetitions per cell for Wasserstein and matrices, and 200 for compositions**. They are collected together under `results/full/sensitivity/`; summaries retain the actual repetition counts, Wilson intervals and paired differences. The native C routine accelerates the compositional optimisation without replacing the statistical procedure. These stages add sensitivity comparisons for the first two tests; angular comparisons come from stages 1–3.
+
+## Which script does what?
+
+Only the three top-level scripts are intended as entry points. They locate and load the files in `R/` automatically.
+
+| Script | Responsibility |
+|---|---|
+| [`run_simulations.R`](run_simulations.R) | Selects `smoke` or `full`, runs stages 1–6, sets output locations and worker counts, prevents duplicate stage writers and checks completion markers. |
+| [`run_slurm.sh`](run_slurm.sh) | Runs the full stages as a Slurm array, with at most one active task. |
+| [`reproduce_figures.R`](reproduce_figures.R) | Reads completed full results, checks the required design and counts, and creates summary CSVs, LaTeX tables, and PNG/PDF figures. It does not simulate new data. |
+
+Every file below is in `R/` and is required by those entry points.
+
+| File | Responsibility |
+|---|---|
+| `wasserstein_intrinsic_rigorous_final.R` | Wasserstein generation, three tests, size/power, descriptive profiles, classification and unequal-predictor experiments. |
+| `spd_log_cholesky_intrinsic_rigorous_final.R` | The corresponding experiments for log-Cholesky matrices. |
+| `compositional_sphere_intrinsic_rigorous_final.R` | The corresponding experiments for spherical compositions. |
+| `intrinsic_limit_critical_values.R` | Shared Gaussian, projected Brownian-bridge and weighted chi-squared calculations. |
+| `simulation_design_helpers.R` | Task seeds, environment settings, rejection summaries and method-specific null/alternative labels. |
+| `literature_comparators.R` | Competitor methods and their critical values. |
+| `run_competitor_benchmarks.R` | Runs competitors for each object, then combines the completed objects and matching proposed-test results. |
+| `sensitivity_generators.R` | Effect grid, data generation and exact radial-distribution formulas for the paired sensitivity studies. |
+| `mean_variance_radial_methods.R` | Loads the original routines into an isolated environment and applies them to sensitivity data. |
+| `run_mean_variance_radial.R` | Wasserstein and matrix sensitivity tasks, parallel execution, checkpoints, paired summaries and plots. |
+| `compositional_sensitivity_methods.R` | Connects the compositional generator and original methods to the faster numerical routines. |
+| `run_compositional_sensitivity.R` | Compositional sensitivity tasks, persistent workers, checkpoints and partial-progress exports. |
+| `test12_fast_comparators.R` | Faster permutation calculations for the compositional sensitivity comparisons. |
+| `test12_fast_sphere.R` | Builds and loads the C optimiser using `R CMD SHLIB`. |
+| `t12_fast_sphere.c` | Signed-weight spherical optimisation; compiled automatically in R's temporary directory. |
+
+## Steps to reproduce the full outcome
+
+### 1. Obtain the code and prepare R
+
+Clone the repository, or extract the supplied ZIP, and enter its root:
+
+```bash
+git clone https://github.com/Satarupa3671/DTI-Frechet-Supervised-Testing.git
+cd DTI-Frechet-Supervised-Testing
+```
+
+Requirements are **R, ggplot2 and a C compiler compatible with R**. The smoke run supplied with this update used R 4.4.2. Cairo is preferred for PDF fonts; the reporting script falls back to the standard R PDF device when it is unavailable. No script installs packages automatically.
+
+```bash
+# On HiPerGator, first load the intended R module:
+module load R
+
+# Install once, if needed, using the same R installation as the batch jobs:
+Rscript --vanilla -e 'install.packages("ggplot2", repos="https://cloud.r-project.org")'
+
+# Check the R version and plotting package:
+Rscript --vanilla -e 'cat(R.version.string,"\n"); stopifnot(requireNamespace("ggplot2",quietly=TRUE)); print(packageVersion("ggplot2"))'
+```
+
+Omit `module load R` on a local machine without modules. If necessary, install packages in a personal library and export `R_LIBS_USER` for the batch jobs. The compositional smoke stage tests the C compiler. On Windows, use `SIM_CORES=1` and the Rtools version matching R; multi-worker runs use Linux/macOS process workers.
+
+### 2. Run the smoke check
 
 ```bash
 SIM_CORES=2 Rscript --vanilla run_simulations.R smoke
 ```
 
-This runs **all six stages**, including all three object types, the three proposed tests, the competitors and the fast C-backed compositional sensitivity study. Successful execution ends with `Finished stage 6.` and exit status zero. Fresh outputs go to `results/smoke/`; the saved files in `smoke_outputs/` are not changed. To check only the native compositional stage, use `SIM_CORES=2 Rscript --vanilla run_simulations.R smoke 6`.
-
-Smoke settings are deliberately small and are not publication-level size/power estimates. The compiler requirement concerns stage 6; the standard compositional three-test driver in stage 3 is an R implementation.
-
-### 3. Submit all full experiments
-
-From the same repository root:
+This runs all six stages and writes fresh output under `results/smoke/`, leaving `smoke_outputs/` unchanged. A successful run prints `Finished stage 1.` through `Finished stage 6.` and exits with status zero. To check one stage, append its number:
 
 ```bash
-SIM_CORES=40 sbatch run_slurm.sh
+SIM_CORES=2 Rscript --vanilla run_simulations.R smoke 6
 ```
 
-The submission prints an array job ID. The launcher requests **40 CPUs**, 320 GB and 68 hours per stage, with completion/failure email to `bhattacharjee.sa@ufl.edu`. The `%1` array setting runs one stage at a time. Each uses up to 40 process workers and one numerical-library thread per worker. Do not start full experiments directly on a cluster login node.
+Smoke runs use small, object-specific sizes and repetition counts. The comparator merger therefore skips proposed-result overlays with incompatible smoke settings; this is expected and does not skip execution of the proposed tests. The full settings agree across the main proposed and competitor experiments. Smoke rejection proportions are sanity-check examples, not size/power estimates for the paper.
 
-| Stage | Experiment | Drivers called, in order |
+### 3. Run all six full stages
+
+On Slurm:
+
+```bash
+sbatch run_slurm.sh
+```
+
+The launcher requests 40 CPUs, 320 GB and 68 hours **per array task**, with at most one task active at a time (`--array=1-6%1`). Each worker uses one numerical-library thread. Add the account/partition options required by your site; `R_MODULE` can select a different R module. For a smaller allocation, for example:
+
+```bash
+sbatch --cpus-per-task=8 --mem=64G run_slurm.sh
+```
+
+`SIM_CORES` defaults to the allocation and must not exceed it. Requested resources and the time limit do not guarantee completion; unfinished work can be resumed from checkpoints. Do not launch full simulations on a cluster login node.
+
+| Stage | Experiment | Drivers executed |
 |---|---|---|
-| 1 | Wasserstein: all three tests and competitors | Wasserstein driver, then competitor runner with `wasserstein` |
-| 2 | SPD: all three tests and competitors | SPD driver, then competitor runner with `spd` |
-| 3 | Composition: all three tests and competitors | Compositional driver, then competitor runner with `composition` |
-| 4 | Wasserstein: paired mean-variance/radial sensitivity | `run_mean_variance_radial.R wasserstein` |
-| 5 | SPD: paired mean-variance/radial sensitivity | `run_mean_variance_radial.R spd` |
-| 6 | Composition: fast paired mean-variance/radial sensitivity | `run_compositional_sensitivity.R composition` |
+| 1 | Wasserstein: three tests and competitors | Wasserstein driver, then `run_competitor_benchmarks.R wasserstein` |
+| 2 | Matrices: three tests and competitors | Matrix driver, then `run_competitor_benchmarks.R spd` |
+| 3 | Compositions: three tests and competitors | Compositional driver, then `run_competitor_benchmarks.R composition` |
+| 4 | Wasserstein sensitivity | `run_mean_variance_radial.R wasserstein` |
+| 5 | Matrix sensitivity | `run_mean_variance_radial.R spd` |
+| 6 | Compositional sensitivity | `run_compositional_sensitivity.R composition` |
 
-Stages 1–3 supply the directional comparisons as well as mean-variance and radial results. Stages 4–6 add the finer mean-variance/radial sensitivity comparisons; they do not replace the three-test experiments. The full outcome requires **all six stages**.
-
-### 4. Confirm completion or restart an interrupted stage
-
-Wait until all six array tasks finish successfully. Logs are `dti_JOBID_STAGE.log` and `.err`; look for `Finished stage N.` in each stage's log. Completion markers are `RUN_COMPLETED` in each proposed object output and the combined competitor folder, and `COMPLETE.rds` in each sensitivity output. The reporting step additionally checks the manifests and planned result rows, so a marker alone is not sufficient.
-
-To restart only stage 6, for example:
+On a sufficiently resourced local machine or an existing compute allocation:
 
 ```bash
-SIM_CORES=40 sbatch --array=6 run_slurm.sh
+SIM_CORES=8 Rscript --vanilla run_simulations.R full
+# Or run only one stage:
+SIM_CORES=8 Rscript --vanilla run_simulations.R full 4
 ```
 
-All study drivers support compatible checkpoints. Resubmitting an unchanged stage reuses them. Start fresh output directories for this streamlined release: older packages' checkpoint fingerprints are not compatible. Do not run one stage twice simultaneously. If a killed job leaves `results/full/.stage_N.lock`, remove **only that empty lock directory**, and only after confirming no matching job is running. Do not remove the checkpoints. Runtime depends on the cluster and experiment; the requested time limit is not a completion guarantee.
+Keep the default scientific settings for paper reproduction. `FULL_REJECTION_REPS`, `FULL_PROFILE_REPS`, `FULL_CLASSIFICATION_REPS`, `COMPETITOR_REFERENCE_DRAWS`, `COMPETITOR_PERMUTATIONS` and `T12_REPS` override counts if explicitly set. `T12_TASK_LIMIT` deliberately produces a partial compositional run. Unset these overrides before a standard full run; the reporting script rejects incomplete or reduced-count paper inputs.
 
-### 5. Generate the paper's figures and tables
+### 4. Confirm completion and resume if necessary
 
-After all six full stages succeed, run the following with the same R module/library on a suitable compute allocation:
+Slurm logs are `dti_JOBID_STAGE.log` and `.err` in the repository root. Each successful stage ends with `Finished stage N.`. The object and competitor folders have `RUN_COMPLETED` files; each sensitivity folder has `COMPLETE.rds`. The collector also checks planned rows and settings, so a completion marker alone does not establish that results match the paper protocol.
+
+To resubmit one interrupted stage:
+
+```bash
+sbatch --array=6 run_slurm.sh
+# Local equivalent:
+SIM_CORES=2 Rscript --vanilla run_simulations.R full 6
+```
+
+Unchanged runs reuse matching checkpoints. Do not edit method code or scientific settings during a run: checkpoints record the code and configuration and refuse incompatible resumes. Do not run the same stage twice simultaneously, or run competitor stages 1–3 concurrently because they update a shared combined table. If a killed process leaves an empty `results/full/.stage_N.lock` directory, remove that directory only after confirming the job has stopped. Keep the checkpoints. A partial stage is reported as incomplete, not successful.
+
+### 5. Collect full results and build figures and tables
+
+After all six full stages complete:
 
 ```bash
 Rscript --vanilla reproduce_figures.R
 ```
 
-This command reads the full results, checks completeness, and generates the collected main/supplement outputs under `publication/`. It does **not** rerun the simulations or edit the manuscript LaTeX files. A missing or incomplete study stops the reporting step; complete/resume the indicated stage and rerun this command. Smoke results are deliberately not accepted as paper inputs.
+This reads `results/full/`, verifies the required studies and creates `publication/`. It neither reruns simulations nor edits the manuscript. Missing or incomplete inputs cause a clear failure; finish the indicated stage and rerun the command. The final paper displays require full results; the collector deliberately does not promote smoke results to publication figures.
 
-For a full run outside Slurm, use `SIM_CORES=40 Rscript --vanilla run_simulations.R full` only on a machine/allocation with sufficient resources; append a stage number to run just that stage. Omit `40` or reduce it when fewer CPUs are available.
+## Where to find the results
 
-## Settings required for paper reproduction
+Generated files follow this structure for both `full` and `smoke` modes:
 
-Full three-test studies use group sizes 50, 100, 200, 300 and 400; 1,000 rejection-study repetitions per cell; 100 profile and 100 classification repetitions. Tests 1–3 use 1,200, 20,000 and 5,000 null-law draws respectively, with 8,192 bridge intervals. The separate paired sensitivity experiments use 1,000 repetitions for Wasserstein/SPD and 200 for compositions. Actual counts and Monte Carlo uncertainty are retained in the output.
+```text
+results/full/
+├── three_tests/
+│   ├── wasserstein_theorem_aligned_output/
+│   ├── spd_log_cholesky_positive_control_output/
+│   ├── compositional_sphere_positive_control_output/
+│   └── competitors_full/
+└── sensitivity/
+    ├── wasserstein/
+    ├── spd/
+    └── composition/
+```
 
-Explicit environment settings override defaults: `SIM_CORES`, `FULL_REJECTION_REPS`, `FULL_PROFILE_REPS`, `FULL_CLASSIFICATION_REPS`, `COMPETITOR_REFERENCE_DRAWS`, `COMPETITOR_PERMUTATIONS` and `T12_REPS`. Leave scientific settings unchanged for paper reproduction. Task seeds do not depend on worker scheduling; use the same R/package versions for closest numerical agreement. The paper reporting step requires the complete full design and manuscript repetition counts.
+The smoke object folders have `_smoke_output` suffixes and the competitor folder is `competitors_smoke`. All object drivers write `figures/` and `tables/`. Sensitivity folders contain `paired_raw_results.csv`, `rejection_summary.csv`, `paired_rejection_differences.csv`, `effect_grid.csv`, `task_grid.csv` and their figures. Run manifests record settings and code versions; raw rows retain task identifiers and seeds.
 
-## Where outputs go
+`publication/processed/` contains collected numerical results; `publication/tables/` contains CSV and LaTeX tables; `publication/figures/` contains general comparison plots. `publication/manuscript_assets/` contains the assembled manuscript assets. In its `comparisons/` subfolder, the key displays include:
 
-- `results/smoke/`: freshly generated sanity-check outputs.
-- `results/full/three_tests/wasserstein_theorem_aligned_output/`: Wasserstein three-test figures, tables and underlying results.
-- `results/full/three_tests/spd_log_cholesky_positive_control_output/`: SPD three-test outputs.
-- `results/full/three_tests/compositional_sphere_positive_control_output/`: compositional three-test outputs.
-- `results/full/three_tests/competitors_full/`: per-object and combined competitor results and comparison plots.
-- `results/full/sensitivity/{wasserstein,spd}/`: paired comparison summaries and figures.
-- `results/full/composition/composition/`: fast compositional comparison outputs.
-- `publication/`: collected CSV/LaTeX tables, PNG/PDF figures and manuscript assets; latest comparison displays are in `publication/manuscript_assets/comparisons/`.
+- `main_wasserstein_proposed_size_power.pdf`: all three proposed tests under the common null and feature-specific alternatives.
+- `main_wasserstein_risk_radial_sensitivity.pdf`: mean–variance and radial sensitivity, with the angular competitor comparison.
+- `supplement_spd_feature_progression.pdf` and `supplement_comp_feature_progression.pdf`: how the three tests respond across predictor values.
+- `supplement_spd_risk_radial_directional_comparison.pdf` and `supplement_comp_risk_radial_directional_comparison.pdf`: corresponding competitor comparisons.
 
-Inside each proposed object output, `figures/` contains the data-generation illustrations, evidence profiles, size/power and additional study figures; `tables/` contains numerical summaries and LaTeX tables. Sensitivity folders contain paired raw results, rejection summaries and comparison figures. The final `publication/` folder includes `processed/`, `figures/`, `tables/` and `manuscript_assets/`; latest main/supplement comparison displays are in `publication/manuscript_assets/comparisons/`. Use the generated PNG/PDF figures and CSV/LaTeX tables to populate the manuscript and supplement.
+Object figures are copied to `publication/manuscript_assets/{wass,spd,comp}/figures/`, retaining their filenames. This includes data-generation panels 1a–1c and additional size/power, profile, classification and unequal-predictor displays. The asset inventory is written to `publication/audits/manuscript_asset_inventory.csv`.
 
-The reporting script includes the expected input paths. If completed results are relocated, an optional root `source_registry.csv` can override them; paths must remain inside the repository. Keep manifests and completion markers with the corresponding results. Generated full outputs, logs and compiled objects are excluded from Git.
+To install the generated simulation assets in a separate manuscript folder, copy the contents of `publication/manuscript_assets/` into its `Figures_paper/` directory. The `comparisons/`, `wass/`, `spd/` and `comp/` paths then match the current main and supplementary LaTeX. For example, after setting `MANUSCRIPT_DIR` to the manuscript folder:
 
-## What is included
+```bash
+: "${MANUSCRIPT_DIR:?Set MANUSCRIPT_DIR to the manuscript folder first}"
+mkdir -p "$MANUSCRIPT_DIR/Figures_paper"
+cp -R publication/manuscript_assets/. "$MANUSCRIPT_DIR/Figures_paper/"
+```
 
-`R/` is the only code folder: three object simulation scripts, their shared helpers, the competitor runner, two sensitivity drivers and their required routines/C source. The top-level `reproduce_figures.R` combines the result collectors and all manuscript figure/table builders. There are no archived versions, duplicate core scripts, test folders or extra documentation folders.
+Review the regenerated figures before submission; this step updates simulation assets, not manuscript text or ADNI figures. Do not substitute the saved smoke examples. A root `source_registry.csv` can optionally redirect the collector to completed result folders **inside this repository**; preserve the results' manifests and completion files. Earlier layouts using `results/full/composition/composition/` must be relocated to the sensitivity path or registered explicitly before collection.
 
-Comparators include adjusted distance-based redundancy analysis, Fréchet ANOVA, same-score residual Cramér–von Mises permutation testing, RCIT with its published moment approximation, and marginal random-feature MMD. Their null hypotheses differ: mean-focused tests are not general distribution tests, and marginal comparisons do not establish conditional differences under predictor imbalance. Algorithm references and statistical roles are documented in the code. The positively curved spherical angular experiment remains outside the manuscript's CAT(0) guarantee; numerical signed-weight spherical fits do not certify a global minimum.
+## Saved smoke examples and reproducibility
 
-`smoke_outputs/` contains **seven small summary CSVs and five example plots**, covering all objects, all three tests and competitors. They are software sanity-check examples, not estimates of publication-level size or power. Run the smoke command above to generate complete fresh examples, including checkpoints, without changing these saved files.
+`smoke_outputs/` contains seven small CSV summaries and five plots covering the three objects, proposed tests, competitors and paired sensitivity studies. `sessionInfo.txt` records the software used for the refreshed examples. The smoke command above reproduces complete fresh runs; the saved examples are selected outputs, not the full checkpoint trees.
+
+Seeds are assigned to tasks independently of worker scheduling. The three-test drivers use L'Ecuyer-CMRG and the sensitivity generators use explicitly seeded Mersenne-Twister streams. Use matching R and package versions for closest numerical agreement; a different BLAS, compiler or platform can change floating-point results. Reports use actual counts and include Monte Carlo uncertainty. The `.gitignore` keeps generated results, logs, R session files and compiled objects out of Git, while retaining the small examples.

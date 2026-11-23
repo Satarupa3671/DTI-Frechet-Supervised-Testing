@@ -15,8 +15,6 @@
 
 report_abort <- function(...) stop(sprintf(...), call. = FALSE)
 
-`%||%` <- function(x, y) if (is.null(x) || length(x) == 0L) y else x
-
 trim_character <- function(x) trimws(as.character(x))
 
 parse_registry_logical <- function(x, field = "include_primary") {
@@ -332,7 +330,7 @@ validate_registry <- function(bundle_root) {
     registry <- utils::read.csv(registry_path, stringsAsFactors = FALSE, check.names = FALSE)
   } else {
     registry_path <- file.path(bundle_root, "reproduce_figures.R")
-    registry <- utils::read.csv(text = 'source_id,study_id,geometry,kind,path,include_primary,notes\nfull_wasserstein,three_test_full,wasserstein,full_proposed,results/full/three_tests/wasserstein_theorem_aligned_output,TRUE,Completed Wasserstein three-test study\nfull_spd,three_test_full,spd,full_proposed,results/full/three_tests/spd_log_cholesky_positive_control_output,TRUE,Completed log-Cholesky SPD three-test study\nfull_composition,three_test_full,composition,full_proposed,results/full/three_tests/compositional_sphere_positive_control_output,TRUE,Completed spherical compositional three-test study\nfull_competitors,three_test_full,all,full_competitors,results/full/three_tests/competitors_full/competitor_raw.csv,TRUE,Completed aggregate competitor study\nsensitivity_wasserstein,test12_v1,wasserstein,sensitivity,results/full/sensitivity/wasserstein/paired_raw_results.csv,TRUE,Completed Wasserstein sensitivity\nsensitivity_spd,test12_v1,spd,sensitivity,results/full/sensitivity/spd/paired_raw_results.csv,TRUE,Completed SPD sensitivity\nsensitivity_composition,test12_v2_fast,composition,sensitivity,results/full/composition/composition/paired_raw_results.csv,TRUE,Completed native compositional sensitivity',
+    registry <- utils::read.csv(text = 'source_id,study_id,geometry,kind,path,include_primary,notes\nfull_wasserstein,three_test_full,wasserstein,full_proposed,results/full/three_tests/wasserstein_theorem_aligned_output,TRUE,Completed Wasserstein three-test study\nfull_spd,three_test_full,spd,full_proposed,results/full/three_tests/spd_log_cholesky_positive_control_output,TRUE,Completed log-Cholesky SPD three-test study\nfull_composition,three_test_full,composition,full_proposed,results/full/three_tests/compositional_sphere_positive_control_output,TRUE,Completed spherical compositional three-test study\nfull_competitors,three_test_full,all,full_competitors,results/full/three_tests/competitors_full/competitor_raw.csv,TRUE,Completed aggregate competitor study\nsensitivity_wasserstein,test12_v1,wasserstein,sensitivity,results/full/sensitivity/wasserstein/paired_raw_results.csv,TRUE,Completed Wasserstein sensitivity\nsensitivity_spd,test12_v1,spd,sensitivity,results/full/sensitivity/spd/paired_raw_results.csv,TRUE,Completed SPD sensitivity\nsensitivity_composition,test12_v2_fast,composition,sensitivity,results/full/sensitivity/composition/paired_raw_results.csv,TRUE,Completed native compositional sensitivity',
                                stringsAsFactors = FALSE, check.names = FALSE)
   }
   needed <- c("source_id", "study_id", "geometry", "kind", "path", "include_primary", "notes")
@@ -764,7 +762,15 @@ pair_sensitivity <- function(state, x, row) {
 collect_sensitivity <- function(state, row) {
   path <- row$resolved_path
   x <- read_tracked_csv(state, row, path)
-  needed <- c("geometry", "target", "test_name", "method", "method_label", "p_value", "reject", "applicability", "n_eval_per_group", "method_seconds", "timing_scope", "population_truth", "population_label", "effect_id", "family", "effect_strength", "is_null", "effect_label", "task_id", "replicate", "mode", "evaluation_seed")
+  needed <- c(
+    "geometry", "target", "test_name", "method", "method_label", "p_value",
+    "reject", "applicability", "n_eval_per_group", "method_seconds",
+    "timing_scope", "score_pairing_md5", "score_pairing_verified",
+    "population_truth", "population_estimand", "population_applicability",
+    "population_label", "effect_id", "family", "effect_strength", "delta",
+    "lambda", "eta", "width_fraction", "is_null", "effect_label", "task_id",
+    "n_index", "replicate", "mode", "evaluation_seed"
+  )
   assert_columns(x, needed, paste0(row$source_id, " paired_raw_results"))
   sentinel <- file.path(dirname(path), "COMPLETE.rds")
   check_condition(state, file.exists(sentinel), "completion_sentinel", row$source_id,
@@ -803,6 +809,18 @@ collect_sensitivity <- function(state, row) {
                       row$source_id, "sensitivity_exact_manifest_tasks")
     check_condition(state, length(unique(tasks$effect_id)) == 22L && length(unique(tasks$n_index)) == 5L,
                     "sensitivity_22_by_5_design", row$source_id, "Sensitivity manifest must contain 22 effects and five sample sizes.")
+    expected_repetitions <- if (identical(row$geometry, "composition")) 200L else 1000L
+    observed_replicates <- sort(unique(as.integer(tasks$replicate)))
+    check_condition(
+      state,
+      identical(observed_replicates, seq_len(expected_repetitions)) &&
+        nrow(tasks) == 22L * 5L * expected_repetitions,
+      "sensitivity_publication_repetitions", row$source_id,
+      sprintf(
+        "Full %s sensitivity output must contain replicates 1 through %d in every one of the 22-by-5 design cells.",
+        row$geometry, expected_repetitions
+      )
+    )
     check_condition(state, all(x$geometry == row$geometry) && identical(manifest$definition$geometry, row$geometry),
                     "sensitivity_geometry_identity", row$source_id,
                     "Registry, manifest, and paired-result geometries must agree exactly.")
@@ -887,6 +905,10 @@ publication_theme <- function() {
                    panel.grid.minor = ggplot2::element_blank())
 }
 
+publication_pdf_device <- function() {
+  if (isTRUE(capabilities("cairo"))) grDevices::cairo_pdf else grDevices::pdf
+}
+
 method_palette <- c(
   "Mean–variance" = "#0072B2", "Radial" = "#D55E00", "Angular" = "#009E73",
   "Same-score CvM" = "#CC79A7", "Adjusted dbRDA" = "#E69F00",
@@ -896,8 +918,8 @@ method_palette <- c(
 
 save_both <- function(plot, stem, width, height) {
   ggplot2::ggsave(paste0(stem, ".png"), plot, width = width, height = height, dpi = 320, bg = "white")
-  pdf_device <- if (isTRUE(capabilities("cairo"))) grDevices::cairo_pdf else grDevices::pdf
-  ggplot2::ggsave(paste0(stem, ".pdf"), plot, width = width, height = height, device = pdf_device, bg = "white")
+  ggplot2::ggsave(paste0(stem, ".pdf"), plot, width = width, height = height,
+                  device = publication_pdf_device(), bg = "white")
 }
 
 method_shapes <- c(
@@ -1038,23 +1060,6 @@ make_figures <- function(full_op, sens_op, paired, classification, confounding, 
       ggplot2::labs(x = "Evaluation observations per group", y = "Null rejection probability",
                     color = "Method", shape = "Method") + publication_theme()
     save_both(psn, file.path(figure_dir, "supplement_t12_null_calibration"), 13, 8)
-    mw <- sens_op[sens_op$geometry == "wasserstein" & !sens_op$is_null, , drop = FALSE]
-    width <- ifelse(grepl("radial_local", mw$family), sub(".*(w[0-9.]+).*", "\\1", mw$effect_label), "")
-    mw$effect_panel <- ifelse(mw$target == "test1", paste("Mean–variance:", mw$family),
-                              ifelse(grepl("radial_local", mw$family), paste("Radial:", width), "Radial: broad"))
-    pmw <- ggplot2::ggplot(mw, ggplot2::aes(effect_strength, rejection_probability, color = method_display,
-                                            shape = method_display, linetype = factor(n_eval_per_group),
-                                            group = interaction(method_display, n_eval_per_group))) +
-      ggplot2::geom_line(linewidth = 0.75) + ggplot2::geom_point(size = 1.9) +
-      ggplot2::facet_wrap(~effect_panel, scales = "free_x", nrow = 2) +
-      ggplot2::scale_color_manual(values = method_palette) + ggplot2::scale_shape_manual(values = method_shapes) +
-      ggplot2::labs(x = "Prespecified effect strength", y = "Rejection probability",
-                    color = "Method", shape = "Method", linetype = "n per group") + publication_theme() +
-      ggplot2::guides(color = ggplot2::guide_legend(nrow = 1, byrow = TRUE),
-                      shape = ggplot2::guide_legend(nrow = 1, byrow = TRUE),
-                      linetype = ggplot2::guide_legend(nrow = 1, byrow = TRUE)) +
-      ggplot2::theme(legend.box = "vertical", legend.spacing.y = grid::unit(0.05, "cm"))
-    save_both(pmw, file.path(figure_dir, "main_wasserstein_test12_sensitivity"), 10, 7.5)
   }
   if (nrow(paired)) {
     pd <- paired[!grepl("null", paired$effect_label), , drop = FALSE]
@@ -1126,6 +1131,58 @@ select_main_table <- function(full_op) {
   x[c("study_id", "scenario", "method", "truth_status", "replicate_count", "reject_count", "rejection_probability", "mcse", "ci_lower", "ci_upper")]
 }
 
+export_object_manuscript_figures <- function(result, output_dir) {
+  index <- result$figure_index
+  assert_columns(index, c("source_id", "geometry", "figure_file", "source_path", "md5"),
+                 "source figure index")
+  tags <- c(wasserstein = "wass", spd = "spd", composition = "comp")
+  index <- index[index$geometry %in% names(tags), , drop = FALSE]
+  required <- list(
+    wasserstein = c(
+      "figure1a_wasserstein_mean_risk_quantiles.png",
+      "figure1b_radial_residual_cdfs.png",
+      "figure1c_angle_cap_contrasts.png"
+    ),
+    spd = c(
+      "figure1a_spd_mean_risk_ellipses.png",
+      "figure1b_radial_residual_cdfs.png",
+      "figure1c_direction_clouds.png"
+    ),
+    composition = c(
+      "figure1a_compositional_mean_risk_simplex.png",
+      "figure1b_radial_residual_cdfs.png",
+      "figure1c_direction_clouds.png"
+    )
+  )
+  for (geometry in names(required)) {
+    available <- index$figure_file[index$geometry == geometry]
+    missing <- setdiff(required[[geometry]], available)
+    if (length(missing)) {
+      report_abort(
+        "Completed %s output is missing manuscript figure(s): %s",
+        geometry, paste(missing, collapse = ", ")
+      )
+    }
+  }
+  map <- lapply(seq_len(nrow(index)), function(i) {
+    row <- index[i, , drop = FALSE]
+    source <- safe_source_path(result$bundle_root, row$source_path)
+    relative <- file.path(tags[[row$geometry]], "figures", row$figure_file)
+    destination <- file.path(output_dir, "manuscript_assets", relative)
+    dir.create(dirname(destination), recursive = TRUE, showWarnings = FALSE)
+    copied <- file.copy(source, destination, overwrite = TRUE, copy.mode = TRUE)
+    if (!isTRUE(copied)) report_abort("Could not export manuscript figure: %s", destination)
+    data.frame(
+      source_id = row$source_id, geometry = row$geometry, asset_type = "core figure",
+      source_path = row$source_path, manuscript_relative_path = relative,
+      md5 = unname(tools::md5sum(destination)), stringsAsFactors = FALSE
+    )
+  })
+  out <- do.call(rbind, map)
+  rownames(out) <- NULL
+  out
+}
+
 write_outputs <- function(result, output_dir) {
   processed <- file.path(output_dir, "processed")
   audits <- file.path(output_dir, "audits")
@@ -1151,6 +1208,8 @@ write_outputs <- function(result, output_dir) {
   atomic_write_csv(result$findings, file.path(audits, "validation_findings.csv"))
   atomic_write_csv(result$registry_snapshot, file.path(audits, "source_registry_snapshot.csv"))
   atomic_write_csv(result$figure_index, file.path(audits, "source_figure_index.csv"))
+  manuscript_map <- export_object_manuscript_figures(result, output_dir)
+  atomic_write_csv(manuscript_map, file.path(audits, "manuscript_asset_map.csv"))
   session_lines <- c(sprintf("ggplot2 version: %s", as.character(utils::packageVersion("ggplot2"))),
                      "", capture.output(utils::sessionInfo()))
   atomic_write_lines(session_lines, file.path(audits, "report_session_info.txt"))
@@ -1302,44 +1361,7 @@ collect_and_report_simulations <- function(bundle_root,
   invisible(result)
 }
 
-report_usage <- function() {
-  paste(
-    "Usage:",
-    "  Rscript R/report_simulations.R --root PATH [--output PATH] [--strict true|false]",
-    "",
-    "The script reads only sources explicitly enabled in config/source_registry.csv.",
-    sep = "\n"
-  )
-}
-
-parse_cli <- function(args) {
-  out <- list(root = NULL, output = NULL, strict = TRUE)
-  i <- 1L
-  while (i <= length(args)) {
-    arg <- args[[i]]
-    if (arg %in% c("-h", "--help")) return(list(help = TRUE))
-    if (!arg %in% c("--root", "--output", "--strict")) report_abort("Unknown CLI argument: %s\n%s", arg, report_usage())
-    if (i == length(args)) report_abort("Missing value after %s.", arg)
-    value <- args[[i + 1L]]
-    if (arg == "--root") out$root <- value
-    if (arg == "--output") out$output <- value
-    if (arg == "--strict") out$strict <- parse_registry_logical(value, "strict")
-    i <- i + 2L
-  }
-  if (is.null(out$root)) report_abort("--root is required.\n%s", report_usage())
-  out
-}
-
-report_cli_main <- function(args = commandArgs(trailingOnly = TRUE)) {
-  parsed <- parse_cli(args)
-  if (isTRUE(parsed$help)) { cat(report_usage(), "\n"); return(invisible(0L)) }
-  output <- parsed$output %||% file.path(parsed$root, "publication")
-  collect_and_report_simulations(parsed$root, output, parsed$strict)
-  cat("Publication report written to:", normalizePath(output, mustWork = TRUE), "\n")
-  invisible(0L)
-}
-
-# source("reproduce_figures.R") defines functions and never runs the CLI.
+# source("reproduce_figures.R") defines functions; Rscript executes reproduce_main().
 
 
 # ======================================================================
@@ -1985,7 +2007,8 @@ make_wasserstein_interpretation_displays <- function(bundle, output) {
     ggplot2::theme(legend.position = "bottom", panel.grid.minor = ggplot2::element_blank(),
                    strip.background = ggplot2::element_rect(fill = "grey95"))
   ggplot2::ggsave(file.path(output, "main_wasserstein_feature_progression.pdf"),
-                 figure, width = 9, height = 3.65, device = grDevices::cairo_pdf)
+                 figure, width = 9, height = 3.65,
+                 device = publication_pdf_device())
   ggplot2::ggsave(file.path(output, "main_wasserstein_feature_progression.png"),
                  figure, width = 9, height = 3.65, dpi = 220)
   write.csv(plotted, file.path(output, "main_wasserstein_feature_progression.csv"),
@@ -2040,20 +2063,22 @@ make_supplement_object_displays <- function(bundle, output) {
   }
   save_plot <- function(p, stem, width, height) {
     ggplot2::ggsave(file.path(output, paste0(stem, ".pdf")), p,
-      width = width, height = height, device = grDevices::cairo_pdf)
+      width = width, height = height, device = publication_pdf_device())
     ggplot2::ggsave(file.path(output, paste0(stem, ".png")), p,
       width = width, height = height, dpi = 220)
   }
 
-  for (geometry in c("spd", "composition")) {
-    tag <- if (geometry == "spd") "spd" else "comp"
-    repetitions <- if (geometry == "spd") 1000L else 200L
+  for (geometry in c("wasserstein", "spd", "composition")) {
+    tag <- c(wasserstein = "wass", spd = "spd", composition = "comp")[[geometry]]
+    repetitions <- if (geometry == "composition") 200L else 1000L
+    methods <- c("Mean\u2013variance", "Radial", "Angular")
 
     # Display 1: interpret all three proposed statistics on their OWN scales.
     # These are medians/IQRs, not confidence bands, effect sizes, or power.
+    # The Wasserstein version is written by make_wasserstein_interpretation_displays().
+    if (geometry != "wasserstein") {
     d <- profiles[profiles$geometry == geometry, , drop = FALSE]
     scenarios <- c("Mean-risk", "Radial", "Directional")
-    methods <- c("Mean\u2013variance", "Radial", "Angular")
     stopifnot(setequal(unique(d$scenario), scenarios),
       setequal(unique(d$test), methods), all(is.finite(d$q25)),
       all(d$q25 > 0), all(d$q25 <= d$median), all(d$median <= d$q75))
@@ -2098,6 +2123,7 @@ make_supplement_object_displays <- function(bundle, output) {
     stem <- paste0("supplement_", tag, "_feature_progression")
     save_plot(p, stem, 9, 3.65)
     write.csv(d, file.path(output, paste0(stem, ".csv")), row.names = FALSE)
+    }
 
     # Display 2: shared axes for scientifically specified comparison questions.
     # Risk/radial rows use the sensitivity study at m=400; directional rows
@@ -2156,21 +2182,27 @@ make_supplement_object_displays <- function(bundle, output) {
         strip.background = ggplot2::element_rect(fill = "grey95")) +
       ggplot2::guides(colour = ggplot2::guide_legend(nrow = 2),
         linetype = ggplot2::guide_legend(nrow = 1))
-    stem <- paste0("supplement_", tag, "_risk_radial_directional_comparison")
+    stem <- if (geometry == "wasserstein") {
+      "main_wasserstein_risk_radial_sensitivity"
+    } else {
+      paste0("supplement_", tag, "_risk_radial_directional_comparison")
+    }
     save_plot(p, stem, 10.5, 4.4)
     write.csv(plotted, file.path(output, paste0(stem, ".csv")), row.names = FALSE)
 
     # Preserve adjustment summaries, but replace the displayed table with
     # feature-specific median/IQR evidence. Rejection curves remain separate.
-    selected <- c(methods, "Adjusted dbRDA", "RCIT (published HBE)",
-      "Random-feature MMD", "Fr\u00e9chet ANOVA")
-    t <- full[full$geometry == geometry & full$scenario == "Null" &
-      full$n_eval_per_group == 300 & full$method %in% selected, ]
-    stopifnot(nrow(t) == 14L, !anyDuplicated(t[c("method", "design")]))
-    check_rates(t, 1000L)
-    stem <- paste0("supplement_", tag, "_covariate_adjustment")
-    write.csv(t, file.path(output, paste0(stem, ".csv")), row.names = FALSE)
-    write_simulation_evidence_table(profiles, geometry, output)
+    if (geometry != "wasserstein") {
+      selected <- c(methods, "Adjusted dbRDA", "RCIT (published HBE)",
+        "Random-feature MMD", "Fr\u00e9chet ANOVA")
+      t <- full[full$geometry == geometry & full$scenario == "Null" &
+        full$n_eval_per_group == 300 & full$method %in% selected, ]
+      stopifnot(nrow(t) == 14L, !anyDuplicated(t[c("method", "design")]))
+      check_rates(t, 1000L)
+      stem <- paste0("supplement_", tag, "_covariate_adjustment")
+      write.csv(t, file.path(output, paste0(stem, ".csv")), row.names = FALSE)
+      write_simulation_evidence_table(profiles, geometry, output)
+    }
     message("Produced matched profiles, competitor comparisons, and evidence table for ", geometry, ".")
   }
   invisible(NULL)
@@ -2231,10 +2263,48 @@ make_main_wasserstein_size_power <- function(bundle, output) {
   dir.create(output, recursive = TRUE, showWarnings = FALSE)
   stem <- file.path(output, "main_wasserstein_proposed_size_power")
   ggplot2::ggsave(paste0(stem, ".pdf"), p, width = 9, height = 2.8,
-    device = grDevices::cairo_pdf)
+    device = publication_pdf_device())
   ggplot2::ggsave(paste0(stem, ".png"), p, width = 9, height = 2.8, dpi = 240)
   write.csv(d, paste0(stem, ".csv"), row.names = FALSE)
   invisible(d)
+}
+
+write_manuscript_asset_inventory <- function(bundle) {
+  manuscript_root <- file.path(bundle, "publication", "manuscript_assets")
+  required_comparisons <- c(
+    "main_wasserstein_proposed_size_power.pdf",
+    "main_wasserstein_risk_radial_sensitivity.pdf",
+    "main_wasserstein_feature_progression.pdf",
+    "supplement_spd_feature_progression.pdf",
+    "supplement_comp_feature_progression.pdf",
+    "supplement_all_geometries_all_methods.pdf",
+    "supplement_t12_null_calibration.pdf",
+    "supplement_t12_mean_variance_sensitivity.pdf",
+    "supplement_t12_radial_sensitivity.pdf"
+  )
+  missing <- required_comparisons[!file.exists(
+    file.path(manuscript_root, "comparisons", required_comparisons)
+  )]
+  if (length(missing)) {
+    report_abort("Missing current-manuscript comparison asset(s): %s",
+                 paste(missing, collapse = ", "))
+  }
+  files <- list.files(manuscript_root, recursive = TRUE, full.names = TRUE)
+  files <- files[!dir.exists(files)]
+  root_prefix <- paste0(normalizePath(manuscript_root, mustWork = TRUE),
+                        .Platform$file.sep)
+  relative <- substring(normalizePath(files, mustWork = TRUE),
+                        nchar(root_prefix) + 1L)
+  inventory <- data.frame(
+    manuscript_relative_path = relative,
+    bytes = unname(file.info(files)$size),
+    md5 = unname(tools::md5sum(files)),
+    stringsAsFactors = FALSE
+  )
+  inventory <- inventory[order(inventory$manuscript_relative_path), , drop = FALSE]
+  atomic_write_csv(inventory, file.path(bundle, "publication", "audits",
+                                        "manuscript_asset_inventory.csv"))
+  invisible(inventory)
 }
 
 
@@ -2250,6 +2320,7 @@ reproduce_main <- function() {
   make_wasserstein_interpretation_displays(root, output)
   make_supplement_object_displays(root, output)
   make_main_wasserstein_size_power(root, output)
+  write_manuscript_asset_inventory(root)
   message("Figures and tables: ", file.path(root, "publication"))
 }
 
